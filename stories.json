@@ -1,42 +1,171 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T07:47:43.935380+07:00",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T06:53:47.434128+07:00",
   "stories": [
     {
       "t": "movies",
-      "kind": "Interview",
-      "h": "Fincher on directing Tarantino's Cliff Booth script",
-      "why": "Two auteurs, one film, streaming soon",
+      "kind": "News",
+      "h": "Toei pitches five Indonesia-Japan horror projects in Yogyakarta",
+      "why": "Indonesian horror going international, pitched on home turf",
       "sum": [
-        "Letterboxd sits down with David Fincher about The Further Mis-Adventures of Cliff Booth, the 1977-set spin-off of Once Upon a Time… in Hollywood that Quentin Tarantino wrote but handed over to him. Fincher describes the screenplay as a frame he filled in, reshaping scenes around the actors he cast, and says Tarantino welcomed the changes.",
-        "Some details, such as Cliff's projectionist job and the racing and film-argument material, came from Fincher's own life or from Tarantino's abandoned project The Movie Critic. He also praises Brad Pitt's generosity on set and explains why he would rather direct than write. The film is in IMAX now and reaches Netflix on 23 December."
+        "Japanese studio Toei used the final day of JAFF Market in Yogyakarta to unveil five film and TV projects built with Indonesian partners, with horror as the clear priority. They include Blood Pact, a teen series about a jenglot prank gone wrong, and Genius Loci, a samurai ghost story rooted in 17th-century Indonesian history.",
+        "Toei says it wants original stories co-developed with Indonesian creators and is open to thrillers and action too, offering script development, co-financing and Japanese distribution. It is also hunting for an Indonesian partner to remake the Japanese hit All Our Tomorrows and hopes to adapt Junji Ito for local audiences."
       ],
       "pts": [
-        "Tarantino wrote it, Fincher reshaped it around his cast",
-        "Leftover ideas from The Movie Critic ended up in the film",
-        "IMAX now, Netflix from 23 December"
+        "Five projects: Blood Pact, Genius Loci, Unraveling, Devourer, The Vessel",
+        "Toei co-financed The Rope Curse 4: Kuntilanak, released in Indonesia in October",
+        "Very few Indonesian films currently reach Japanese cinemas"
       ],
-      "src": "Letterboxd Journal",
-      "site": "letterboxd.com",
-      "url": "https://letterboxd.com/journal/david-fincher-interview-further-mis-adventures-cliff-booth/",
-      "min": 12,
-      "q": "The Further Mis-Adventures of Cliff Booth",
-      "img": "img/2026-11-30/s01.jpg",
-      "published": "2026-11-28"
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/toei-reveals-indonesia-japan-development-slate-at-jaff-market/5222911.article",
+      "min": 4,
+      "img": "img/2026-12-01/s01.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Hunger Games prequel passes $400m as Focker In-Law and Hexed open",
+      "why": "What's filling cinemas this week, including in Indonesia",
+      "sum": [
+        "The Hunger Games: Sunrise on the Reaping stayed on top of the global chart for a second weekend, adding an estimated $111.3m for $419.2m worldwide. That already beats the full run of 2023's The Ballad of Songbirds and Snakes, though catching Mockingjay Part 2 looks unlikely with December's big releases coming.",
+        "Two newcomers landed close together: comedy sequel Focker In-Law with $47.4m and Disney's animated Hexed with $45m. Hexed was the top US film in Indonesia, China, South Korea and Vietnam. David Fincher's Cliff Booth spin-off made a modest start from a limited IMAX-only Netflix release."
+      ],
+      "pts": [
+        "Sunrise on the Reaping: $419.2m worldwide after two weekends, down 51%",
+        "Hexed was the number one US film in Indonesia",
+        "Ebenezer passed $100m; Ramayana is nearing $200m"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-passes-400m-at-global-box-office-focker-in-law-hexed-open-near-50m/5222891.article",
+      "min": 4,
+      "img": "img/2026-12-01/s02.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Netflix hires ex-Warner Bros chiefs Abdy and De Luca to run a film label",
+      "why": "Could mean more Netflix films on the big screen",
+      "sum": [
+        "Pam Abdy and Mike De Luca, who ran Warner Bros' film group through last season's Oscar wins for One Battle After Another and Sinners, are joining Netflix to launch a new production label. They start on 7 December, report to chief content officer Peter Rice, and will make about five films a year across all sizes and budgets.",
+        "The pair are known for championing cinema releases, and Netflix says the label's films will carry no fixed distribution rule, while insisting it remains a streaming-first company. The move follows longer theatrical windows for recent Netflix titles, with Greta Gerwig's Narnia film due a 50-day run from February."
+      ],
+      "pts": [
+        "New label, not yet named, targeting five films a year",
+        "No prescribed release model for its films",
+        "Narnia: The Magician's Nephew opens in cinemas 12 February 2027"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/pam-abdy-mike-de-luca-to-head-netflix-film-production-label/5222909.article",
+      "min": 5,
+      "img": "img/2026-12-01/s03.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Cameroonian debut House of the Wind wins Marrakech's top prize",
+      "why": "Festival winners to add to the watchlist",
+      "sum": [
+        "Auguste Bernard Kouemo Yanghu's House of the Wind took the Étoile d'Or at the Marrakech International Film Festival. The Cameroonian drama casts the director's own mother as a version of herself: a woman living alone in Yaoundé who longs to bring her six children back from abroad, until a new friendship shifts her view of family. It had already won two prizes at Venice.",
+        "Marion Cotillard's jury gave its jury prize to Mexican teen-friendship drama Sad Girlz, a special mention to Rwanda's Ben'imana, and best director to Rafiki Fariala for Congo Boy. Acting awards went to the leads of Lebanese thriller Furies and Haiti's Marie Madeleine."
+      ],
+      "pts": [
+        "Étoile d'Or: House of the Wind (Cameroon)",
+        "Jury prize: Sad Girlz; best director: Rafiki Fariala, Congo Boy",
+        "74 films from 38 countries, nearly 50,000 attendees"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/house-of-the-wind-wins-top-prize-at-marrakech-film-festival/5222878.article",
+      "min": 4,
+      "q": "House of the Wind",
+      "img": "img/2026-12-01/s04.jpg",
+      "published": "2026-11-30"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Buddy: a kids' TV show turns into a nightmare",
-      "why": "Weird, colourful, niche horror-comedy",
+      "h": "The World Before: a tender Korean island coming-of-age romance",
+      "why": "Quiet Korean drama with festival momentum",
       "sum": [
-        "Casper Kelly's horror-comedy takes place inside a relentlessly cheerful children's programme hosted by Buddy, a giant orange unicorn who presides over a sealed-off world of kids who can't recall how they arrived. Keegan-Michael Key, Cristin Milioti and Topher Grace star.",
-        "Little White Lies enjoyed it a lot: the fake show is built with convincing nostalgic detail, the costumes are properly uncanny, and Kelly directs with rare confidence in his own odd vision. The catch is that it is funnier than it is scary, a few surreal detours go too far, and the tone wobbles. It opened in UK cinemas on 27 November and runs 96 minutes."
+        "Yoon Dan-bi's The World Before is set on a small South Korean island, where a 17-year-old girl's routine is shaken when a childhood friend comes back from Seoul for his grandmother's funeral. Screen's critic Dave Calhoun finds it gentle, observant and emotionally pulling, praising its compassion and the performances, especially lead Sim Su-bin.",
+        "The film premiered in Toronto's Platform section, played Busan, picked up awards at San Sebastián and Taipei, and has just screened in competition at Marrakech. Screen Daily does not give star ratings, so there is no score, but the verdict is clearly warm."
       ],
       "pts": [
-        "Sundance horror-comedy set inside a children's show",
-        "Funnier than frightening, but boldly made",
-        "96 minutes, out 27 November in the UK"
+        "Written, directed and produced by Yoon Dan-bi",
+        "Stars Sim Su-bin and Kim Eo-jin",
+        "Awards at San Sebastián and Taipei"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/reviews/the-world-before-review-a-remote-korean-island-plays-host-to-tender-coming-of-age-romance/5222876.article",
+      "min": 3,
+      "q": "The World Before Yoon Dan-bi",
+      "img": "img/2026-12-01/s05.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "David Fincher on making a Tarantino script his own for Cliff Booth",
+      "why": "Fincher plus Tarantino, with a Netflix date to mark",
+      "sum": [
+        "David Fincher talks through The Further Mis-Adventures of Cliff Booth, which brings back Brad Pitt's stuntman from Once Upon a Time in Hollywood in a script by Quentin Tarantino. Fincher calls it a spin-off rather than a sequel, and describes his job as turning a fairly schematic screenplay into something three-dimensional, reshaping roles around the cast. He says Tarantino was open to changes.",
+        "He also praises Pitt as an underrated actor with strong instincts for restraint, explains why he prefers shaping scripts with writers over writing himself, and argues that an audience's patience should be repaid with real surprise. The film is in IMAX now and reaches Netflix on 23 December."
+      ],
+      "pts": [
+        "Borrows material from Tarantino's unmade The Movie Critic",
+        "Cast: Brad Pitt, Elizabeth Debicki, Scott Caan, Carla Gugino",
+        "On Netflix from 23 December"
+      ],
+      "src": "Letterboxd Journal",
+      "site": "letterboxd.com",
+      "url": "https://letterboxd.com/journal/david-fincher-interview-further-mis-adventures-cliff-booth/",
+      "min": 14,
+      "q": "The Further Mis-Adventures of Cliff Booth",
+      "img": "img/2026-12-01/s06.jpg",
+      "published": "2026-11-28"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "Hamaguchi on care, capitalism and listening in All of a Sudden",
+      "why": "New film from the Drive My Car director",
+      "sum": [
+        "Ryusuke Hamaguchi's All of a Sudden follows the new head of a nursing home near Paris, played by Virginie Efira, who pushes a more personal style of care against staff resistance, and a terminally ill Japanese theatre director, played by Tao Okamoto. The two bond over long late-night talks. It is adapted from a real exchange of letters, and the leads shared Cannes' best actress prize.",
+        "Hamaguchi says an economy built on efficiency makes care hard, and that showing people truly listening is a form of resistance. He also discusses having his actors perform in each other's languages. The film is Japan's Oscar submission and is now in US cinemas."
+      ],
+      "pts": [
+        "Leads learned each other's languages for the roles",
+        "Japan's entry for best international feature",
+        "US release 25 November; UK 5 February 2027"
+      ],
+      "src": "Letterboxd Journal",
+      "site": "letterboxd.com",
+      "url": "https://letterboxd.com/journal/ryusuke-hamaguchi-all-of-a-sudden-interview/",
+      "min": 16,
+      "q": "All of a Sudden Hamaguchi",
+      "img": "img/2026-12-01/s07.jpg",
+      "published": "2026-11-25"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Buddy: a gleefully strange horror-comedy inside a kids' TV show",
+      "why": "Offbeat genre pick for a weird-movie night",
+      "sum": [
+        "Casper Kelly's Buddy imagines a children's programme hosted by a giant orange unicorn, except there are no cameras or sets, and the kids living in its closed world cannot remember how they arrived. Little White Lies' Patrick Sproull calls it playfully absurd, with worldbuilding that feels like a half-remembered show from childhood and a script that cares about its characters.",
+        "His reservations: the jokes land harder than the scares, a few detours get too odd, and the tone wobbles. Still, he admires how fully Kelly commits to the idea, and singles out young lead Delaney Quinn. The cast includes Keegan-Michael Key, Cristin Milioti and Topher Grace."
+      ],
+      "pts": [
+        "Funnier than it is frightening",
+        "96 minutes; released 27 November",
+        "Patton Oswalt voices a talking backpack"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
@@ -44,22 +173,23 @@
       "min": 3,
       "q": "Buddy Casper Kelly",
       "score": "4/5",
-      "scoreNote": "LWLies enjoyment",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-01/s08.jpg",
       "published": "2026-11-26"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "The World of Love: a Korean teen drama with a twist",
-      "why": "Asian indie with an outsider heroine",
+      "h": "The World of Love: a fresh Korean twist on the high-school drama",
+      "why": "Smart Korean teen drama with a breakout performance",
       "sum": [
-        "Yoon Ga-eun's film follows Ju-in, a loud, unconventional high-schooler who already stands apart from her classmates. When she refuses to sign a petition the rest of the group backs, the friction with her peers grows into something bigger.",
-        "Little White Lies calls it an eccentric and fresh take on the school drama that treats a delicate subject with wit and grace, led by a standout, lively performance from Seo Su-bin. It does meander, with side plots weaker than the main thread, one scene that leans on cliché and a slightly hazy ending. It runs 119 minutes and opened in a handful of UK cinemas on 27 November."
+        "Yoon Ga-eun's The World of Love centres on a loud, funny, defiant schoolgirl who becomes a source of friction among her classmates. The film looks at how people carry trauma, and how others react when someone appears to treat a painful past lightly. Critic David Jenkins finds that idea, a kind of resentment from peers, the most interesting thing here.",
+        "He rates Seo Su-bin's lead performance as the big draw, confident and hard to look away from. The side plots are weaker, the last stretch drifts, and one scene leans on cliché, but overall he sees a modern, careful update of the outsider story."
       ],
       "pts": [
-        "Outsider story led by newcomer Seo Su-bin",
-        "Fresh and witty, if a little meandering",
-        "119 minutes, limited UK release 27 November"
+        "Standout lead turn from Seo Su-bin",
+        "Loses some focus near the end",
+        "119 minutes; UK release 27 November"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
@@ -67,118 +197,232 @@
       "min": 2,
       "q": "The World of Love Yoon Ga-eun",
       "score": "4/5",
-      "scoreNote": "LWLies enjoyment",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-01/s09.jpg",
       "published": "2026-11-25"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Minotaur: Zvyagintsev's bleak portrait of wartime Russia",
-      "why": "Political arthouse about war and complicity",
+      "h": "Hexed: Disney's witchy adventure is charming but familiar",
+      "why": "Now showing, and the top US film in Indonesia",
       "sum": [
-        "Andrey Zvyagintsev returns with a stern drama set in an unnamed Russian city in 2022. A wealthy businessman is told to hand over employees for conscription into the war on Ukraine while he suspects his wife of an affair. The story loosely reworks Claude Chabrol's La Femme infidèle.",
-        "Little White Lies admires the patient, carefully composed long takes, a Hitchcock-style stretch of suspense, and an unexpectedly layered view of a rich elite shown as vulnerable. Its reservations: the mood of decay sometimes tips into sluggishness, and the first hour is heavy with philosophical talk that signals what's coming. Mubi released it in UK cinemas on 27 November; it runs 142 minutes."
+        "Disney's new animated feature follows Billie, a misfit teenager whose talent for trouble turns out to be magic, pulling her into a hidden realm of witches and wizards where she learns about her powers and her family. Little White Lies' Anna Stafford finds it colourful and heartfelt, with lovely animation and a mother-daughter bond that gives it real warmth.",
+        "The catch is that little of it feels new: the self-acceptance message is well-worn, the plot is easy to predict, and its allegory about power is laid on thick. She judges it a pleasant festive outing that lacks the spark of Frozen and will not linger long."
       ],
       "pts": [
-        "Domestic collapse mirrors a society at war",
-        "Slow and talky early on, gripping later",
-        "142 minutes, Mubi release, France's Oscar entry"
+        "Voices: Hailee Steinfeld, Rashida Jones, Jodie Foster",
+        "Directed by Fawn Veerasunthorn and Jason Hand",
+        "109 minutes; in cinemas since 27 November"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
-      "url": "https://www.lwlies.com/reviews/minotaur",
-      "min": 4,
-      "q": "Minotaur Andrey Zvyagintsev",
-      "score": "4/5",
-      "scoreNote": "LWLies enjoyment",
-      "published": "2026-11-23"
-    },
-    {
-      "t": "movies",
-      "kind": "Review",
-      "h": "His Weakest Creatures: a warm, silly Egyptian zoo caper",
-      "why": "Arab-world crowd-pleaser with a social edge",
-      "sum": [
-        "Omar Hilal's comedy-drama, which premiered as a gala at the Marrakech film festival, stars Ahmed Helmy as a Cairo zoologist whose marriage to Hend Sabry's character is buckling under money worries. When animals begin vanishing from the zoo, he is pulled into an illegal wildlife-trading scheme. It is loosely inspired by real disappearances at Giza Zoo in the mid-2000s.",
-        "Screen Daily finds it big-hearted and easy to like, with good chemistry between the leads and a thoughtful streak about ordinary people pushed to desperate acts. But the plot is hard to believe, the characters are broad, the score is overwrought and, at 118 minutes, it runs long."
-      ],
-      "pts": [
-        "Marrakech gala premiere with two Arab-cinema stars",
-        "Likeable leads, far-fetched plotting",
-        "No release date announced yet"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/reviews/his-weakest-creatures-review-ahmed-helmy-and-hend-sabry-star-in-omar-hilals-warm-far-fetched-egyptian-comedy/5222862.article",
-      "min": 4,
-      "q": "His Weakest Creatures Omar Hilal",
-      "img": "img/2026-11-30/s05.jpg",
-      "published": "2026-11-27"
-    },
-    {
-      "t": "movies",
-      "kind": "Review",
-      "h": "Hexed: Disney's teen-witch original falls flat",
-      "why": "Big colourful release, worth knowing before you go",
-      "sum": [
-        "Disney Animation's new original follows Billie, a rebellious teenager voiced by Hailee Steinfeld, who takes off a mysterious bracelet and lands in a magical realm run by sorceresses, where she learns she descends from powerful witches. Rashida Jones voices her mother and Jodie Foster the icy villain.",
-        "Screen Daily is unimpressed. It likes the focus on three generations of women, Steinfeld's mix of sarcasm and sincerity, and the playful switching between screen shapes. But the story leans on worn chosen-one tropes, the jokes are childish, the world feels crowded yet unimaginative, and the emotional beats are easy to predict. The critic suspects it will fare better on streaming than in cinemas."
-      ],
-      "pts": [
-        "Mother-daughter-grandmother story is the best part",
-        "Familiar plot, flat humour",
-        "In cinemas since 25 November, 103 minutes"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/reviews/hexed-review-uninspiring-disney-animation-about-a-teen-witch-fails-to-generate-a-great-deal-of-magic/5222730.article",
-      "min": 3,
+      "url": "https://www.lwlies.com/reviews/hexed",
+      "min": 2,
       "q": "Hexed Disney",
-      "img": "img/2026-11-30/s06.jpg",
+      "score": "3/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-01/s10.jpg",
       "published": "2026-11-24"
     },
     {
-      "t": "movies",
-      "kind": "Review",
-      "h": "Focker In-Law: Ariana Grande can't save a strained sequel",
-      "why": "The week's big comedy, with a pop star",
+      "t": "music",
+      "kind": "News",
+      "h": "Joyland Sessions 2026: Slowdive and Caribou make their Indonesian debuts",
+      "why": "Jakarta indie festival, shoegaze headliner",
       "sum": [
-        "The fourth Meet the Parents film sends Ben Stiller's Greg Focker to his father-in-law Jack's 80th birthday, where he meets his son's girlfriend Olivia, played by Ariana Grande. To Greg's dismay, Robert De Niro's famously suspicious Jack takes to her straight away.",
-        "Screen Daily calls it hit-and-miss. Flipping the in-law dynamic is a smart idea, the film is livelier than the last two sequels, and Grande is game and quietly assured. Still, De Niro's gruff act is now predictable, Stiller gets thin material, and the plot depends on people lying when honesty would fix everything. It opened worldwide from 25 November and runs 105 minutes."
+        "Pophariini recaps the two-day Joyland Sessions at GBK City Park, Senayan (28–29 November). Saturday ran from Love as Punishment and Sunlotus through Efek Rumah Kaca, who played \"Desember\" just as rain started, to Fazerdaze, Motorama and a first-ever Indonesian set by Slowdive, performed with a stand-in bassist while Nick Chaplin was unwell.",
+        "Sunday had Mondo Gascaro marking ten years of Rajakelana, Float bringing children on stage as a choir, an intimate Ichiko Aoba set, DOMi & JD Beck, and Caribou closing the festival with their own Indonesian debut."
       ],
       "pts": [
-        "Role reversal: Greg is now the wary in-law",
-        "Better than parts two and three, still contrived",
-        "In cinemas since 25 November"
+        "Slowdive and Caribou both played Indonesia for the first time",
+        "Efek Rumah Kaca's \"Desember\" landed with the rain",
+        "Fazerdaze dedicated part of her set to her mother in the crowd"
       ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/reviews/focker-in-law-review-ariana-grande-joins-ben-stiller-and-robert-de-niro-for-strained-fourth-instalment-of-comedy-franchise/5222711.article",
-      "min": 3,
-      "q": "Focker In-Law",
-      "img": "img/2026-11-30/s07.jpg",
-      "published": "2026-11-23"
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/joyland-sessions-2026-hujan-saat-efek-rumah-kaca-hingga-dansa-bersama-caribou/",
+      "min": 5,
+      "img": "img/2026-12-01/s11.jpg",
+      "published": "2026-11-30"
     },
     {
-      "t": "movies",
-      "kind": "Festival",
-      "h": "Doha Film Festival hands top prize to A Girl Unknown",
-      "why": "Global South cinema, with Southeast Asian winners",
+      "t": "music",
+      "kind": "Album review",
+      "h": "Lael Neale leaves Sub Pop and makes her sharpest record yet",
+      "why": "Lo-fi indie songwriter, strong score",
       "sum": [
-        "The second Doha Film Festival closed by giving out awards worth more than $300,000. A jury led by Japanese director Naomi Kawase named Zou Jing's Chinese drama A Girl Unknown best narrative feature, a prize worth $75,000. Asmahan Bkerat's Concrete Land took both best documentary and the critics' FIPRESCI prize.",
-        "Rafael Manuel's Filipiñana won the $45,000 artistic achievement award for a narrative film, and Thai director Sompot Chidgasornpongse's 9 Temples To Heaven received a special mention. The best performance award went posthumously to Josette Kwanya for House of the Wind. Kohei Kadowaki's We Are Aliens won the youth-judged Ajyal competition, and the Qatari film Jodari Meno took the audience award."
+        "The Line of Best Fit gives As Killers Do an 8. Released 20 November on Neale's own Consensual Sound imprint after three albums on Sub Pop, the 28-minute record was taped on an 8-track in an Echo Park kitchen with long-time collaborator Guy Blakeslee, built around omnichord, Mellotron strings, church organ and his guitar.",
+        "The reviewer hears an arc from anxiety to renewal: the uneasy opener \"I Wanna Be Unwound\", the psychedelic \"Joan of Arc\", the urgent \"Slip Away\" and a requiem-like closer. The verdict is a hopeful, grounded album that finds optimism in a chaotic world."
       ],
       "pts": [
-        "A Girl Unknown wins best narrative feature",
-        "Concrete Land takes documentary and FIPRESCI prizes",
-        "Southeast Asian titles Filipiñana and 9 Temples To Heaven recognised"
+        "8/10 from The Line of Best Fit",
+        "Self-released on her new label, recorded on 8-track",
+        "Key tracks: \"Slip Away\", \"Joan of Arc\", \"Picasso's Wife\""
       ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/doha-film-festival-awards-prizes-worth-over-300000-at-second-edition/5222873.article",
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/lael-neale-turns-brutality-into-tenderness-on-as-killers-do",
+      "min": 3,
+      "q": "Lael Neale As Killers Do",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "published": "2026-11-26"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "Grouper's Liz Harris scores two films about water",
+      "why": "Ambient/slowcore favourite of the indie world",
+      "sum": [
+        "Music for Two Films About Water, out 27 November under Liz Harris's own name, earns an 8 from The Line of Best Fit. Arriving about a month after her fuzzy grunge band Linda's Head, it returns to the ambient, slowcore side of Grouper: two long, officially untitled soundtrack pieces for arthouse films by Tanja Engelberts and Takashi Makino, around 40 minutes in total.",
+        "Field recordings, improvisation and tape loops carry the first piece from droplets to strong currents; the second buries a hypnotic Mellotron figure in static that slowly clears. The reviewer calls it immersive, beautiful and worth slowing down for."
+      ],
+      "pts": [
+        "8/10 from The Line of Best Fit",
+        "Two extended pieces, about 40 minutes",
+        "Reviewer's favourite is the Makino piece, \"Constellation\""
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/grouper-liz-harris-lets-the-current-carry-us-on-music-for-two-films-about-water",
       "min": 2,
-      "img": "img/2026-11-30/s08.jpg",
+      "q": "Liz Harris Music for Two Films About Water",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
       "published": "2026-11-27"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "Desperate Journalist's sixth album is a confident post-punk return",
+      "why": "Guitar-driven UK post-punk",
+      "sum": [
+        "The Line of Best Fit scores Gilding the Lily, released 20 November, a 7. The London band's sixth album sticks to what they do well: jangly guitars, a restless Bunnymen-style bass and Jo Bevan's unaffected, resonant voice, with Rob Hardy finding a new guitar texture for each song.",
+        "Lyrics circle anxiety, dislocation and damaged relationships against bleak suburban and housing-estate scenery, lightened by self-deprecating humour. Highlights include jagged opener \"Empire\", the archetypal \"Melancholia\", the pivotal \"Landfill\", the clanking musique-concrète experiment \"Ink\" and the shimmering \"Dust\"."
+      ],
+      "pts": [
+        "7/10 from The Line of Best Fit",
+        "Dark themes, but funnier than before",
+        "Start with \"Empire\", \"Melancholia\" and \"Landfill\""
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/desperate-journalist-mine-suburbia-for-gold-on-gilding-the-lily",
+      "min": 3,
+      "q": "Desperate Journalist Gilding the Lily",
+      "score": "7/10",
+      "scoreNote": "The Line of Best Fit",
+      "published": "2026-11-26"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Endah N Rhesa release five-song mini album Menyambut Matahari",
+      "why": "Indonesian indie stalwarts, new release",
+      "sum": [
+        "The duo's first release since The Artwork four years ago documents two years of loss: friends who died, colleagues who moved on, and a pet cat Endah buried in her yard. The five songs move from sadness to acceptance to a fresh outlook, running \"Hilang Kini\", the earlier singles \"Merelakanmu\" and \"Terang Bulan\", focus track \"Matahari\" and \"Aku yang Baru\".",
+        "They wrote and played everything themselves over roughly a year, with Rhesa recording, mixing and mastering at their Earspace studio in Pamulang. \"Matahari\" is slow, led by a melancholic electric guitar, and arranged a little differently from their usual style."
+      ],
+      "pts": [
+        "Five tracks tracing grief through to renewal",
+        "Fully self-produced at Earspace, Pamulang",
+        "Focus track: \"Matahari\""
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/endah-n-rhesa-rilis-album-mini-menyambut-matahari-rekam-perjalanan-menghadapi-kehilangan/",
+      "min": 2,
+      "q": "Endah N Rhesa Menyambut Matahari",
+      "img": "img/2026-12-01/s15.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Julia Jacklin covers Lankum at Other Voices Dingle",
+      "why": "Indie songwriter covering indie-folk favourites",
+      "sum": [
+        "Julia Jacklin played three sets at Ireland's Other Voices Dingle festival over the weekend, all with guitarist Jacob Diamond: the Dingle Skellig Hotel on Friday, St. James Church on Saturday and a secret bonus show at the Marina Inn on Sunday.",
+        "At the Sunday set she sang the traditional song \"Newcastle\" in the arrangement Lankum recorded for 2023's False Lankum. It joins a run of covers she has done while promoting September's album The Gem, including Sugar Ray and Hunters & Collectors songs. Stereogum embeds a clip and links the full church performance."
+      ],
+      "pts": [
+        "Cover of \"Newcastle\", via Lankum's version",
+        "Three sets across the festival weekend",
+        "Her album The Gem came out in September"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2523240/julia-jacklin-covers-lankum-at-other-voices-dingle-2026/news/",
+      "min": 1,
+      "q": "Julia Jacklin Newcastle Lankum cover Other Voices",
+      "img": "img/2026-12-01/s16.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Legss return with slowcore single \"Angels Hide (Their Faces)\"",
+      "why": "Rising UK art-rock band, new track",
+      "sum": [
+        "London art-rock four-piece Legss, one of Stereogum's best new artists of 2025 on the strength of debut album Unreal, have shared their first music since that record. \"Angels Hide (Their Faces)\" leans into slowcore and was written, rehearsed and recorded entirely by the band in a home studio that drummer and producer Louis Grace built beneath an abandoned crypt in Bethnal Green.",
+        "Singer Ned Green frames it as a celebration of the joys and strains of working in such a closed, collaborative way. It is effectively a duet, the first Legss song where he and Grace share lead vocals. No album or tour was announced."
+      ],
+      "pts": [
+        "First new song since debut album Unreal",
+        "Self-recorded in a studio under a crypt",
+        "Ned Green and Louis Grace share lead vocals"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2521577/legss-angels-hide-their-faces/music/",
+      "min": 1,
+      "q": "Legss Angels Hide (Their Faces)",
+      "img": "img/2026-12-01/s17.jpg",
+      "published": "2026-11-26"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "GTA VI is the first game soundtrack to top the Billboard 200",
+      "why": "Big chart story with a D'Angelo rarity",
+      "sum": [
+        "The Grand Theft Auto VI tie-in album debuted at No. 1 with about 165,000 units, roughly 85,000 of them sales, helped by 11 vinyl variants. Atlantic released 34 tracks the day after the game launched and added 23 more on a deluxe edition. It is the first soundtrack of any kind to lead the chart since KPop Demon Hunters last year.",
+        "A previously unheard D'Angelo song, \"Kamikazi\", is the single. Justice's score is still unreleased, and some in-game highlights are missing from the album, including an Overmono remix of Carly Rae Jepsen's \"Run Away With Me\" that has revived interest in the original."
+      ],
+      "pts": [
+        "165,000 first-week units, 11 vinyl variants",
+        "Unreleased D'Angelo track \"Kamikazi\" is the single",
+        "Only the fourth game soundtrack ever in the top 50"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2523231/gta-vi-becomes-first-game-soundtrack-to-top-album-chart/news/",
+      "min": 3,
+      "q": "Grand Theft Auto VI soundtrack D'Angelo Kamikazi",
+      "img": "img/2026-12-01/s18.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Beach Boys co-founder Mike Love dies at 85",
+      "why": "Major rock history news",
+      "sum": [
+        "Mike Love died on the evening of 28 November with family around him, his representative said. No cause was given; he had bronchitis and then COVID-19 earlier this year. Al Jardine and John Stamos were among those paying tribute.",
+        "A cousin of the Wilson brothers, Love co-founded the Beach Boys in 1961, sang lead on and co-wrote many of their biggest hits, and is credited with naming Pet Sounds. \"Kokomo\" in 1988 was the band's only chart-topper without Brian Wilson. Later decades brought long legal fights over credits and the band name, and constant touring; his last show was 11 October in Nashville."
+      ],
+      "pts": [
+        "Died 28 November, cause not announced",
+        "Longest-serving Beach Boy, co-writer of many hits",
+        "Final concert was 11 October at the Ryman"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
+      "min": 5,
+      "img": "img/2026-12-01/s19.jpg",
+      "published": "2026-11-29"
     },
     {
       "t": "music",
@@ -195,621 +439,401 @@
       "min": 0
     },
     {
-      "t": "music",
-      "kind": "News",
-      "h": "Lambrini Girls take on abortion politics in a furious new single",
-      "why": "Loud, political punk for an alt-rock ear",
-      "sum": [
-        "Brighton punk duo Lambrini Girls have shared another preview of their second album, No Refunds, due January 15 on City Slang. The new song is a sneering, sarcastic attack on the religious arguments used to restrict abortion, and on the idea that a woman's body is anyone else's moral business.",
-        "The single arrives with a fundraiser for ARC Southeast, a US group that helps people reach abortion care. The band's 2025 debut won fans including Iggy Pop, Kathleen Hanna and, more recently, U2's The Edge."
-      ],
-      "pts": [
-        "Second album No Refunds lands January 15 via City Slang",
-        "Single doubles as a fundraiser for ARC Southeast",
-        "Several album tracks are already out"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2521215/lambrini-girls-dont-talk-to-me-until-ive-had-my-abortion/music/",
-      "min": 2,
-      "q": "Lambrini Girls Don't Talk To Me Until I've Had My Abortion",
-      "img": "img/2026-11-30/s10.jpg",
-      "published": "2026-11-24"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Legss return with a slowcore duet recorded under a crypt",
-      "why": "UK art-rock with a slow, moody turn",
-      "sum": [
-        "London art-rock four-piece Legss have released \"Angels Hide (Their Faces)\", their first new music since last year's debut album Unreal. It is a slowcore-leaning song the band wrote, rehearsed and recorded entirely on their own, in a home studio that drummer and producer Louis Grace built beneath a disused crypt in Bethnal Green.",
-        "Singer Ned Green says it reflects the pleasures and strain of working in such a closed, tight-knit way. It is also the first Legss song where he and Grace share lead vocals. No album or tour is attached yet."
-      ],
-      "pts": [
-        "First new song since debut album Unreal",
-        "Self-recorded in a studio under a Bethnal Green crypt",
-        "Green and drummer Louis Grace trade lead vocals"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2521577/legss-angels-hide-their-faces/music/",
-      "min": 1,
-      "q": "Legss Angels Hide (Their Faces)",
-      "img": "img/2026-11-30/s11.jpg",
-      "published": "2026-11-25"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Helena Deland previews Eternity Shrugs with the hushed \"Whole Life\"",
-      "why": "Quiet indie folk for a slower moment",
-      "sum": [
-        "Canadian songwriter Helena Deland has shared \"Whole Life\", a short, gentle acoustic song about finding real meaning in a connection while knowing it may not last. Deland describes it as weighing the denial and wishful thinking needed to keep something fragile alive.",
-        "It is the third preview of Eternity Shrugs, her follow-up to 2023's Goodnight Summerland, out January 22 on Chivi Chivi. Two earlier singles, \"How Do You Like Me Now\" and \"Tip Of My Tongue\", are already out. No tour dates have been announced."
-      ],
-      "pts": [
-        "Third single from Eternity Shrugs, out January 22",
-        "Stripped-back acoustic song about a fragile bond",
-        "First album since 2023's Goodnight Summerland"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2521527/helena-deland-whole-life/music/",
-      "min": 1,
-      "q": "Helena Deland Whole Life",
-      "img": "img/2026-11-30/s12.jpg",
-      "published": "2026-11-25"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "October And The Eyes pairs \"Itch To Scratch\" with a vinyl-only Madonna cover",
-      "why": "Goth-glam with a playful, niche streak",
-      "sum": [
-        "New Zealand-born, London-based goth-glam artist October And The Eyes (Emma Logan) has released a double single on 7-inch through Kartel Music Group. The lead track, \"Itch To Scratch\", is about vanity as a kind of addiction and her unease with chasing validation; it is pitched as a bridge between her earlier work and what comes next.",
-        "The flip side is a cover of Madonna's \"Beautiful Stranger\", chosen for its psychedelic lean and available only on the vinyl. Logan wrote and produced both, in a style she calls collage-rock. She plays London on 3 December."
-      ],
-      "pts": [
-        "7-inch out via Kartel Music Group",
-        "Madonna cover is exclusive to the vinyl",
-        "London headline show on 3 December"
-      ],
-      "src": "The Line of Best Fit",
-      "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/news/october-and-the-eyes-shares-itch-to-scratch-and-vinyl-only-madonna-cover",
-      "min": 1,
-      "q": "October And The Eyes Itch To Scratch",
-      "img": "img/2026-11-30/s13.jpg",
-      "published": "2026-11-27"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Bogor's Falaci release \"Sonder\" on the road to a debut album",
-      "why": "Local alt-electronic rock, close to home",
-      "sum": [
-        "Falaci, a five-piece alternative electronica rock band from Bogor, have put out \"Sonder\", their second single of the year after September's \"Another Cycle\". Vocalist Naufal Dzaky says it is about someone who gives up so much for other people that they drift away from their own goals, a feeling tied to the band's experience of becoming adults in a big city.",
-        "The song was produced by Afiandi D. Lacborra with Aryo Adhianto as co-producer. A first full-length album is planned for early 2027, and the band were on the Joyland Sessions bill at GBK Senayan last weekend."
-      ],
-      "pts": [
-        "Second single of 2026, released 27 November",
-        "Debut album planned for early 2027",
-        "Played Joyland Sessions at GBK Senayan"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/news/falaci-sambut-album-perdana-dengan-singel-sonder/",
-      "min": 2,
-      "q": "Falaci Sonder",
-      "img": "img/2026-11-30/s14.jpg",
-      "published": "2026-11-29"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Dongker's Delpi revives solo project softtrauma with a two-track release",
-      "why": "Indonesian indie side project worth a listen",
-      "sum": [
-        "Delpi Suharyanto, guitarist and vocalist of Dongker, has brought back his solo project softtrauma after roughly a year of silence. The new maxi single holds two songs written while Dongker were making their album Melankolia Radikal, which came out in August.",
-        "softtrauma stays in the electronic, experimental-rap lane of the 2025 mixtape Sorry, I Made Mixtake. Radya Henggar Azarya, known as Roi, co-produced, mixed and mastered. Beyond streaming, the release is also sold as a cassette with a zine, pin and sticker."
-      ],
-      "pts": [
-        "Two-song maxi single out since 27 November",
-        "Electronic and experimental rap, far from Dongker's sound",
-        "Cassette, zine, pin and sticker bundle available"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/di-tengah-pengerjaan-album-dongker-delpi-kembali-aktif-dengan-softtrauma/",
-      "min": 2,
-      "q": "softtrauma Delpi Dongker",
-      "img": "img/2026-11-30/s15.jpg",
-      "published": "2026-11-28"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Medan psych-rockers Yoko City Ghost team with rapper Pangalo! on \"Mukadimah\"",
-      "why": "Adventurous Indonesian psych rock",
-      "sum": [
-        "Medan psychedelic rock band Yoko City Ghost have released \"Mukadimah\", a five-minute collaboration with rapper Pangalo! on the demajors label. It mixes neo-psychedelia, Anatolian rock and funk with hardcore rap, and Pangalo!'s verse brings in traditional Malay touches that play against the band's arrangement.",
-        "The song deals with nihilism and urban alienation: people doubting values they once took as certain and feeling cut off from their surroundings. It opens the band's second album, 1001 Malam, planned for late 2026, following the 2024 debut Sputnik-1."
-      ],
-      "pts": [
-        "Opening track of second album 1001 Malam",
-        "Psych rock meets rap with Malay elements",
-        "Lyric video out now via demajors"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/yoko-city-ghost-dan-pangalo-angkat-keterasingan-hidup-perkotaan-lewat-mukadimah/",
-      "min": 2,
-      "q": "Yoko City Ghost Pangalo! Mukadimah",
-      "img": "img/2026-11-30/s16.jpg",
-      "published": "2026-11-25"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "The Lantis look back at family warmth on new single \"Padu Lara\"",
-      "why": "Indonesian indie pop with heart",
-      "sum": [
-        "Five-piece The Lantis have released \"Padu Lara\" through Universal Music Indonesia. It is an intimate, nostalgic indie pop song built on memories of a mother and grandmother, and on the mix of happiness and ache that comes with realising those moments have passed or changed. The title blends the words for hurt and happiness.",
-        "The band say it comes from personal experience but is left open for listeners. Ahead of release the members shared their own childhood photos, and they encourage fans to call home or share a meal with family."
-      ],
-      "pts": [
-        "Out since 27 November on Universal Music Indonesia",
-        "Warm indie pop about family and longing",
-        "Follows \"Lampu Merah\" and \"Bunga Maaf\""
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/the-lantis-ajak-pendengar-mengingat-kehangatan-keluarga-dalam-padu-lara/",
-      "min": 2,
-      "q": "The Lantis Padu Lara",
-      "img": "img/2026-11-30/s17.jpg",
-      "published": "2026-11-29"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Beach Boys co-founder Mike Love dies at 85",
-      "why": "A big chapter of rock history closes",
-      "sum": [
-        "Mike Love, who co-founded the Beach Boys in 1961 with his cousins Brian, Dennis and Carl Wilson and Al Jardine, has died aged 85, surrounded by family, according to his representative. No cause was given; he had been ill earlier this year and last performed with the band in Nashville on October 11.",
-        "Love sang lead on and co-wrote hits including \"I Get Around\" and \"Good Vibrations\", and fronted the touring Beach Boys for decades. His legacy is complicated by long legal fights with bandmates over credits and the band name."
-      ],
-      "pts": [
-        "Longest-serving Beach Boy, died on 28 November",
-        "Co-wrote many of the band's biggest hits",
-        "Won credits on 35 songs after suing"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
-      "min": 5,
-      "img": "img/2026-11-30/s18.jpg",
-      "published": "2026-11-28"
-    },
-    {
       "t": "fashion",
       "kind": "News",
-      "h": "Telfar's Black Friday sale is live: bags up to 50% off, apparel up to 70%",
-      "why": "Telfar, direct from the source",
+      "h": "Telfar's Cyber Monday sale is live, with bags up to half off",
+      "why": "Telfar bags in bright colours, discounted",
       "sum": [
-        "Telfar's own store is running its Black Friday/Cyber Monday 2026 sale. Shopping Bags, Circle Bags and the Eastpak and other collab pieces go up to 50% off; plastic, sequin bags and wallets up to 40%; duffles, tie and leather bags up to 30%; apparel up to 70%.",
-        "Examples seen on the sale page: the Large Carry Bag drops from $670 to $430, wallets (including glitter, mirror and foil finishes) from $144 to $80, and the Thermal Jumpsuit from $285 to about $107. Spend $250 and a Baby Bag Charm can be added for $50. No end date is shown."
+        "Telfar's own site is running a Cyber Monday sale across most of the range. Shopping Bags, Circle Bags, String Bags, Eastpak pieces and collabs go up to 50% off; a Small Shopping Bag drops from $150 to $100. Plastic and Sequin Bags and wallets are up to 40% off, Duffles, Tie Bags and leather up to 30%, and apparel as much as 70%.",
+        "Loud colours are in the mix, including Highlighter Yellow, Greenscreen, Painter's Tape and Lavender. Spending $250 unlocks a Baby Bag Charm for $50. No end date is posted, and some items are already sold out."
       ],
       "pts": [
-        "Shopping Bags and collabs up to 50% off",
-        "Wallets $144 → $80, many bright colours",
-        "No end date listed; some styles already sold out"
+        "Small Shopping Bag $150 → $100; Small Duffle $155 → $109",
+        "Bright shades like Highlighter Yellow and Greenscreen included",
+        "No end date shown; some styles sold out"
       ],
       "src": "Telfar",
       "site": "telfar.net",
       "url": "https://telfar.net/collections/bfcm-2026",
       "min": 2,
-      "img": "img/2026-11-30/s19.jpg",
+      "img": "img/2026-12-01/s21.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Dr. Martens and Slipknot drop a metal-heavy boot collection",
+      "why": "Rock-influenced boots, tomboy staple",
+      "sum": [
+        "Dr. Martens has teamed up with Slipknot on four shoes and five accessories, out now. The 1460 Jungle Zip comes in smooth black leather with a debossed S and a removable logo zip; the platform Jadon adds star and barcode debossing plus a buckled padded guard. A 1461 Zip arrives in rub-off cherry red leather.",
+        "A distressed dark khaki 1490 ten-eye boot with wrap-around heel lacing is exclusive to the band's webstore. Red welt stitching replaces the usual yellow throughout. A leather backpack, card holder and three pairs of socks round it out, with prices from $16 to $250."
+      ],
+      "pts": [
+        "Four styles: 1460 Jungle Zip, Jadon, 1461 Zip, 1490",
+        "Red welt stitching instead of yellow",
+        "Available now, $16–$250, at Dr. Martens and Slipknot's store"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/11/dr-martens-x-slipknot-collaboration-release-info",
+      "min": 2,
+      "img": "img/2026-12-01/s22.jpg",
       "published": "2026-11-30"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "Nike Dunk Low \"Christmas\" arrives in glossy pine green patent",
-      "why": "Colourful sneaker, out this week",
+      "h": "Nike Mind 001 'Electric Green' pairs lemon yellow with a neon sole",
+      "why": "Colourful, playful sneaker at a low price",
       "sum": [
-        "Nike's holiday Dunk Low for 2026 keeps the 1985 shape untouched and lets colour do the work. The overlays are a shiny Pine Green patent leather, set against white underlays and a white midsole.",
-        "Varsity Red takes over the Swooshes, laces, heel tabs and the rubber outsole, so the shoe reads like a wrapped present without any novelty graphics. It is a women's-only release, priced at $115, landing on nike.com on 4 December."
+        "Official images are out for a new Nike Mind 001 colourway. The outside is a soft Lemon Twist yellow with Metallic Platinum Swooshes, while the loudest shade, Electric Green, is kept for the lining, the outsole and every cushioning node underneath.",
+        "Grooved detailing along the lower sides lets the yellow fade into the green rather than splitting them with a hard line. The pair is priced at $90 and slated for Holiday 2026; no retailers or regions have been named yet."
       ],
       "pts": [
-        "Pine Green patent, white base, Varsity Red accents",
-        "Women's sizing only, $115",
-        "Releases 4 December on Nike"
+        "Lemon Twist upper, Electric Green lining and sole",
+        "$90, Holiday 2026 release",
+        "Stockists not confirmed"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
+      "min": 2,
+      "img": "img/2026-12-01/s23.jpg",
+      "published": "2026-11-28"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike Air Rift 'Camo' lands in Japan with vivid orange hits",
+      "why": "Odd, niche silhouette with a colour pop",
+      "sum": [
+        "Nike's split-toe Air Rift returns in a women's woodland camo version. A tan woven upper carries olive, brown and black print, broken up by a plain tan panel, black trim and black webbing straps over the instep and heel.",
+        "The pop comes from a Vivid Orange Swoosh by the toe and mismatched orange insoles, one with a Swoosh and one with lettering. It sits on a cream midsole and gum outsole. It is on sale now in Japan at ¥12,100 (about $75); US pricing and date are still to be confirmed."
+      ],
+      "pts": [
+        "Women's pair, woodland camo with orange accents",
+        "Out now in Japan at ¥12,100",
+        "US release still TBC"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
+      "min": 2,
+      "img": "img/2026-12-01/s24.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike Dunk Low 'Christmas' arrives 4 Dec in glossy pine green",
+      "why": "Bold two-colour sneaker dropping this week",
+      "sum": [
+        "This year's festive Dunk Low is a women's exclusive that keeps the classic 1985 shape and changes the finish. The overlays are shiny Pine Green patent leather over white underlays and a white midsole.",
+        "Varsity Red covers the Swooshes, laces, heel tabs and the rubber outsole, so the whole shoe reads like wrapping paper without any novelty graphics. It releases on 4 December through Nike at $115."
+      ],
+      "pts": [
+        "Pine green patent, red Swoosh and sole",
+        "Women's exclusive, $115",
+        "Drops 4 December on nike.com"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
       "url": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
       "min": 2,
-      "img": "img/2026-11-30/s20.jpg",
+      "img": "img/2026-12-01/s25.jpg",
       "published": "2026-11-29"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "Nike Mind 001 \"Electric Green\" pairs lemon yellow with a neon sole",
-      "why": "Playful, colourful, easy to wear",
+      "h": "JW Anderson launches its first sneaker, the Anchor",
+      "why": "Whimsical details on a casual runner",
       "sum": [
-        "Nike's slip-on Mind 001 gets one of its brightest outings yet. The outside is a soft Lemon Twist yellow, while Electric Green is tucked into the lining, the outsole and the cushioning nodes underfoot, so the loudest colour mostly shows when you walk.",
-        "Grooves along the lower sides blend the two shades rather than splitting them cleanly, and the Swooshes are finished in Metallic Platinum. It is priced at $90 and due during the holiday 2026 season; no exact date or retailer list has been given."
+        "JW Anderson has released its first-ever sneaker. The Anchor borrows from vintage running shoes: slim, low and light, with a slightly asymmetric shape. It is made in Italy from nylon and calf suede on a cushioned EVA rubber sole.",
+        "An anchor motif runs across the upper, taken from the designer's grandfather's coat of arms, and a small rabbit charm hangs from the laces. It comes in blue, tan, off white and brown, and is available from the brand's site and stores. The article gives no price."
       ],
       "pts": [
-        "Lemon yellow upper, neon green underfoot",
-        "$90, holiday 2026 release",
-        "Exact date not yet announced"
+        "Retro runner shape in nylon and suede",
+        "Four colours, with a rabbit lace charm",
+        "On sale now; price not stated"
       ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
-      "min": 1,
-      "img": "img/2026-11-30/s21.jpg",
-      "published": "2026-11-29"
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/11/jw-anderson-anchor-sneaker-vintage-running-release-date",
+      "min": 2,
+      "img": "img/2026-12-01/s26.jpg",
+      "published": "2026-11-26"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "Martine Rose and Nike preview the MR Trax SP, a track spike for the office",
-      "why": "Tomboy tailoring meets odd sneakers",
+      "h": "Clarks and OpéraSPORT stretch the Wallabee to the knee",
+      "why": "Playful twist on a casual classic",
       "sum": [
-        "Martine Rose's next Nike shoe is the MR Trax SP, a low, pointed-toe women's sneaker that borrows from track spikes and Nike's old Skylon runners. The upper is heavily layered and the outsole has moulded spike-like studs.",
-        "Two colourways have been shown: a muted olive with black details, and a much louder Volt, black and red mix. The campaign, shot by Roxy Lee, has suited models sprinting through an office lobby. It is reported at $200 for December 2026; Nike has not confirmed, and Martine Rose's site lists it as coming soon."
+        "Clarks Originals and Copenhagen label OpéraSPORT have made their first shoes together, part of OpéraSPORT's Fall/Winter 2026 collection. The headline piece is the Wallabee OS, the first knee-high take on the Wallabee, laced up the front of the leg on a subtle platform sole.",
+        "Alongside it is the Godney OS, a black recycled-suede boat shoe with ivory contrast stitching, tassels and detachable pearls. Both have co-branded leather tags, swappable laces and removable trims. They go on sale 3 December on Clarks' website; no prices were given."
       ],
       "pts": [
-        "Pointed toe, spike-style sole",
-        "Olive/black and Volt/black/red versions",
-        "Reported $200, December, unconfirmed by Nike"
+        "First knee-high Wallabee, with platform sole",
+        "Boat shoe with detachable pearls and tassels",
+        "Releases 3 December at Clarks"
       ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/martine-rose-nike-mr-trax-sp-release-date",
-      "min": 2,
-      "img": "img/2026-11-30/s22.jpg",
-      "published": "2026-11-27"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "FREE THE YOUTH's Air Jordan 16 goes full Evangelion purple and green",
-      "why": "Loud colour, niche collective",
-      "sum": [
-        "Ghana-based collective FREE THE YOUTH has revealed a Friends & Family Air Jordan 16 coloured after Evangelion's Unit-01. The upper mixes glossy purple patent leather, pebbled leather and neon green mesh, with orange lace tags.",
-        "The 16's removable shroud is done in black pony hair with three silver studs; flip it back and a blue and orange feathered wing graphic appears. It is a gift-only pair for now, with no price and no word on a public release. Hypebeast notes the piece was machine-translated from its Japanese edition."
-      ],
-      "pts": [
-        "Purple patent, neon green mesh, orange details",
-        "Pony-hair shroud hides a wing graphic",
-        "Friends & Family only, no public release announced"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/free-the-youth-air-jordan-16-friesnds-family-model-release-info",
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/11/clarks-originals-operasport-collaboration-shoes-footwear-wallabee-godney-release-date-where-to-buy",
       "min": 1,
-      "img": "img/2026-11-30/s23.jpg",
-      "published": "2026-11-27"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Kith x United Arrows & Sons x New Balance 990v3 brings back purple-and-pink grey",
-      "why": "Grey runner with colour pops",
-      "sum": [
-        "For Kith's 15th anniversary, Kith, UNITED ARROWS & SONS and New Balance have made two 990v3 Made in USA pairs. The idea goes back to a 2008 Japanese 997.5 in grey suede with purple and pink, a colourway Ronnie Fieg has long called his favourite.",
-        "The first pair repeats that recipe: light grey suede, purple toe and collar panels, pink N logo and midsole. The second is black and dark grey with neon green hits. Each costs ¥59,400 and went on sale 27 November at Kith Tokyo and Osaka, Kith online and app, and the Shibuya UNITED ARROWS & SONS store."
-      ],
-      "pts": [
-        "Grey/purple/pink and black/neon green pairs",
-        "¥59,400 each, out since 27 November",
-        "Kith Japan stores, Kith online, UA&S Shibuya"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/kith-united-arrows-sons-new-balance-990v3-made-in-usa-release-info",
-      "min": 2,
-      "img": "img/2026-11-30/s24.jpg",
-      "published": "2026-11-27"
-    },
-    {
-      "t": "fashion",
-      "kind": "Accessories",
-      "h": "Comme des Garçons x Marimekko: four archive prints on everyday bags",
-      "why": "Whimsical prints, cult label",
-      "sum": [
-        "COMME des GARÇONS and Finnish print house Marimekko have a small bag capsule out on 1 December. There are two shapes, each in Medium and Large: a Shopper with sloped, angled sides, and a wide landscape Tote.",
-        "Four prints come from Marimekko's archive. The Shoppers get a bright fruit pattern with a single onion hidden in it, and stacked geometric bands; the Totes get the looping floral \"Seppel\" garlands and a loose hand-drawn dot. Prices were not given, and the launch is limited to COMME des GARÇONS stores in Japan."
-      ],
-      "pts": [
-        "Shopper and Tote, two sizes each",
-        "Fruit, geometric, Seppel floral and dot prints",
-        "From 1 December, Japan CDG stores only"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
-      "min": 2,
-      "img": "img/2026-11-30/s25.jpg",
-      "published": "2026-11-29"
+      "img": "img/2026-12-01/s27.jpg",
+      "published": "2026-11-30"
     },
     {
       "t": "fashion",
       "kind": "Style note",
-      "h": "Street style from kwn's London homecoming: jorts, gilets, grillz and Yankees caps",
-      "why": "Tomboy-casual street style",
+      "h": "Dazed: neon is back, led by small underground labels",
+      "why": "Colourful, niche labels to look up",
       "sum": [
-        "Dazed photographed the crowd at R&B singer kwn's sold-out homecoming at London's Eventim Apollo, two nights at the 5,000-capacity venue that closed her 2026 run. Her audience skews heavily towards queer women, and the 28-image gallery reads like a tomboy style guide.",
-        "Women mostly went slouchy: jorts, gilets and combat trousers, while many men dressed up in shirts and ties. Three things kept recurring on night one: New York Yankees logos on caps, hoodies and even nails; grillz as the accessory of choice; and merch tied to her hit \"Good Girl\". kwn herself wore a maroon military-style two-piece."
+        "Dazed argues neon has returned in 2026, moving from pop and beauty into clothes. Tyla's day-glo heels and body paint and a wave of highlighter-pink hair set the tone, while Hunter Schafer wore a neon hooded top by New York label NIHL on a press tour.",
+        "The push comes from niche names rather than big houses: GATTO, Roy Is A Mess, and young designers Malene Specht, Hamish Gordon and Ang Kiriakos. The piece links it to nostalgia for the 2010s indie-sleaze years and to a wish for escapism in a heavy political moment."
       ],
       "pts": [
-        "Slouchy jorts, gilets, combat trousers",
-        "Yankees logos and grillz everywhere",
-        "28 portraits by Alegria Ponce"
+        "Labels to know: NIHL, GATTO, Roy Is A Mess",
+        "Rooted in 2010s indie-sleaze nostalgia",
+        "Driven by indie designers, not major brands"
       ],
       "src": "Dazed",
       "site": "dazeddigital.com",
-      "url": "https://www.dazeddigital.com/fashion/article/71402/1/-street-style-from-kwns-london-homecoming-gig-eventim-apollo",
-      "min": 2,
-      "img": "img/2026-11-30/s26.jpg",
-      "published": "2026-11-23"
-    },
-    {
-      "t": "fashion",
-      "kind": "Style note",
-      "h": "Rico Akhtar mixes 2010s streetwear, snapbacks and spiked heels",
-      "why": "Rock-leaning, colourful, self-made style",
-      "sum": [
-        "Dazed profiles Rico Akhtar, a 23-year-old from Oldham whose TikTok and Instagram outfits have won him a cult following. His formula collides early-2000s pieces, 2010s streetwear and heels: YMCMB snapbacks with Jeffrey Campbell spike heels, cut-up BOY London tees with Jeremy Scott-era Moschino.",
-        "He shoots on an old iPhone 6 with the Valencia filter, finds heels on Vinted and credits his older sister for introducing him to labels like Hood By Air and Thrasher. His current reference is Balmain from 2010 to 2015, which he reads as glam rock, and he argues the real 2016 was less colourful than nostalgia suggests."
-      ],
-      "pts": [
-        "Snapbacks, band-style tees and spike heels",
-        "Thrifts on Vinted, shoots on an iPhone 6",
-        "Inspired by early-2010s rock-glam Balmain"
-      ],
-      "src": "Dazed",
-      "site": "dazeddigital.com",
-      "url": "https://www.dazeddigital.com/fashion/article/71425/1/rico-akhtar-tiktok-baddie-with-a-closet-full-of-heat-dazed-fashion-network",
+      "url": "https://www.dazeddigital.com/fashion/article/71432/1/neon-so-hot-right-now-tyla-hunter-schafer",
       "min": 4,
-      "img": "img/2026-11-30/s27.jpg",
-      "published": "2026-11-27"
+      "img": "img/2026-12-01/s28.jpg",
+      "published": "2026-11-30"
     },
     {
       "t": "fashion",
       "kind": "New label",
-      "h": "Briah Artemis, the New York label behind Charli xcx's sash dress, shows SS27",
-      "why": "Niche label with a punk sense of humour",
+      "h": "Briah Artemis: the New York label turning butcher uniforms into fringe",
+      "why": "Playful niche label with workwear edge",
       "sum": [
-        "Briah Taubman, a 2021 Parsons graduate who launched Briah Artemis in 2025 from her apartment, broke through when Charli xcx wore her pageant-sash dress to a Coachella afterparty with a cheeky slogan about headlining. Green Day's Tré Cool even parodied it in toilet paper.",
-        "Her SS27 collection starts from a visit to a butcher and old butchers' uniforms, turned into an idea of emotional armour. Expect utilitarian workwear: layered tanks crossed with straps, blouson jackets with thick leather gloves, sheer pieces buttoned to the neck, heavy fringe and ripped transparent taffeta. No stockists or prices are mentioned."
+        "Dazed profiles Briah Taubman, the Parsons graduate behind Briah Artemis, which she started in 2025 from her apartment with one intern. The label broke through when Charli xcx wore one of its pageant sashes to a Coachella afterparty, setting off online debate.",
+        "Her SS27 collection began with a trip to a butcher's shop. Early-1900s butchers' workwear shows up as crisscross straps, blouson jackets and thick leather gloves, set against heavy fringe and torn sheer taffeta that she treats as a kind of emotional armour."
       ],
       "pts": [
-        "Young NY label, launched 2025",
-        "SS27 riffs on butchers' workwear",
-        "Straps, fringe, sheer layers, leather gloves"
+        "Launched 2025; first full production was SS26",
+        "Known for the sash Charli xcx wore",
+        "SS27 mixes workwear shapes with heavy fringe"
       ],
       "src": "Dazed",
       "site": "dazeddigital.com",
       "url": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise",
       "min": 3,
-      "img": "img/2026-11-30/s28.jpg",
+      "img": "img/2026-12-01/s29.jpg",
       "published": "2026-11-24"
     },
     {
       "t": "politics",
-      "kind": "Indonesia",
-      "h": "DPR finally drafts the Indigenous Peoples Bill",
-      "why": "DPR, land rights, indigenous struggle",
+      "kind": "Investigation",
+      "h": "Billions for influencers while critics face takedowns and threats",
+      "why": "State propaganda spending versus shrinking civil liberties",
       "sum": [
-        "The DPR's Legislation Body (Baleg) began drafting the Masyarakat Adat Bill on 18 November after five factions signed on. Deputy chair Martin Manurung promised the draft, now 16 chapters and 62 articles, will be done by year's end, with a Baleg decision planned for Monday 30 November before it goes to plenary. The bill has sat on the legislative agenda for close to two decades.",
-        "A civil society coalition is watching five points: how communities get recognised, their rights, protection, customary institutions, and the return of customary land that overlaps with company permits. Advocates warn that heavy paperwork could block recognition altogether."
+        "Konde.co combed 2026 procurement records and found 474 entries worth about Rp412.5 billion for influencers, buzzers and digital communications across central and regional government. The Defence Ministry accounts for roughly half, mostly a Rp199 billion AI profiling system for the Air Force awarded without tender. Komdigi spent about Rp58 billion, including crawling servers. ICW also flagged a Rp14.7 billion dataset linked to a company connected to presidential envoy Raffi Ahmad.",
+        "Meanwhile critics interviewed describe threats, doxing, sexualised abuse and removed posts. Remotivi and SAFEnet logged 127 moderation cases, 74 percent at Komdigi's request. Komdigi had not replied by publication, and Konde notes the data is not the full picture."
       ],
       "pts": [
-        "Recognition would run in three stages, decided by regent, governor or central government",
-        "Courts could only hear a dispute after customary deliberation is tried",
-        "Coalition: rights are inherited, not granted by the state"
+        "474 procurement entries, about Rp412.5 billion in 2026",
+        "Rp199 billion Air Force AI profiling contract, no tender",
+        "74% of 127 logged content takedowns requested by Komdigi"
+      ],
+      "src": "Konde.co",
+      "site": "konde.co",
+      "url": "https://www.konde.co/2026/11/pemerintah-bayar-influencer-milyaran-kritik-warga-hadapi-takedown-dan-kekerasan/",
+      "min": 20,
+      "img": "img/2026-12-01/s30.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Creator dies after pressure over post on village co-op eviction",
+      "why": "Civil liberties and intimidation of government critics",
+      "sum": [
+        "Dhoni Ikhsan Ramadhani, 36, a Facebook content creator in West Bandung, died on 21 November. He had publicised the demolition of an honorary teacher's home, cleared for a Koperasi Desa Merah Putih, and raised donations for him. His brother says that the day before, Dhoni received messages from the village head and a Babinsa asking him to clarify and delete the post. Cimahi police say initial findings indicate suicide; the family declined an autopsy and the motive is still being investigated.",
+        "Magdalene places the case in a wider pattern of threats and doxing against critics. Amnesty International Indonesia wants an investigation, revisions to vague ITE Law and criminal code articles, and a data protection agency."
+      ],
+      "pts": [
+        "Post concerned a home demolished for a Merah Putih village co-op",
+        "Family says officials asked him to delete it",
+        "Amnesty Indonesia calls for a full investigation"
+      ],
+      "src": "Magdalene",
+      "site": "magdalene.co",
+      "url": "https://magdalene.co/story/kematian-kreator-konten-facebook/",
+      "min": 7,
+      "img": "img/2026-12-01/s31.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "DPR finally drafting the Indigenous Peoples Bill, promises it this year",
+      "why": "DPR and land rights for Indigenous communities",
+      "sum": [
+        "After about two decades on the legislative agenda, the DPR's Legislation Body (Baleg) began drafting the Indigenous Peoples Bill on 18 November with five factions signed on. Deputy chair Martin Manurung says the 16-chapter, 62-article draft is nearly done, expected a decision on 30 November to send it to plenary, and guarantees completion by year-end.",
+        "The civil society coalition tracking the bill flags five sticking points, including a three-stage state recognition process and what happens to customary land overlapping corporate permits. BRWA's Kasmita Widodo argues Indigenous rights are inherited, not granted by the state; advocates warn against heavy administrative hurdles."
+      ],
+      "pts": [
+        "Draft: 16 chapters, 62 articles; drafting began 18 Nov",
+        "Recognition would sit with regents, governors or Jakarta",
+        "Coalition fears red tape and weak land restitution"
       ],
       "src": "Mongabay Indonesia",
       "site": "mongabay.co.id",
       "url": "https://mongabay.co.id/2026/11/29/baleg-susun-ruu-masyarakat-adat-akankah-pengesahan-tahun-ini/",
       "min": 5,
-      "img": "img/2026-11-30/s29.jpg",
-      "published": "2026-11-29"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Can FSC's 'remedy' repair Riau's forest conflicts?",
-      "why": "Land conflict, corporate accountability in Riau",
-      "sum": [
-        "Mongabay opens a series on the Forest Stewardship Council's remedy framework, which lets companies that broke its rules return to certification if they repair environmental and social harm. Pulp giants APRIL and APP signed up in November 2023 and May 2024. FSC Indonesia frames it as a second chance that does not erase past wrongs.",
-        "Villagers are sceptical. On Pulau Padang, Riau, residents protested more than 50 times against a 2009 concession held by APRIL's PT RAPP. Village head Isnadi Esman doubts remedy will cover long-running community losses, and Riau groups such as Jikalahari say social recovery must come from communities, not box-ticking outreach."
-      ],
-      "pts": [
-        "Proposed cut-off for forest conversion moves from 1994 to end of 2020",
-        "RAPP's Pulau Padang concession was cut to about 32,000 hectares in 2013",
-        "Part one of a series; implementation in Riau comes next"
-      ],
-      "src": "Mongabay Indonesia",
-      "site": "mongabay.co.id",
-      "url": "https://mongabay.co.id/2026/11/29/remedi-fsc-perubahan-kebijakan-untuk-perbaikan-hutan/",
-      "min": 9,
-      "img": "img/2026-11-30/s30.jpg",
-      "published": "2026-11-29"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Israel approves first foreign troops for Gaza",
-      "why": "Major Gaza development with an Indonesia angle",
-      "sum": [
-        "Israel's caretaker cabinet approved a pilot entry of the US-backed International Stabilization Force into Gaza on Sunday. The first contingent is about 200 troops in a zone in Rafah, and each later contingent needs separate Israeli approval. Israel's Foreign Ministry says the force's sole mission is disarming Hamas and that no reconstruction starts before that. Only Itamar Ben-Gvir voted against.",
-        "The force was authorised by a UN Security Council resolution in November 2025 and is meant to grow to 20,000 foreign troops plus 12,000 Palestinian police. Indonesia pledged troops in February but paused its deployment in March. Gaza's Health Ministry says at least 1,720 Palestinians have been killed since the October 2025 ceasefire."
-      ],
-      "pts": [
-        "Pilot of about 200 troops in Rafah; no US troops inside Gaza",
-        "Indonesia's pledged deployment remains paused",
-        "Board of Peace envoy Mladenov briefs the Security Council Monday"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
-      "min": 3,
-      "img": "img/2026-11-30/s31.jpg",
-      "published": "2026-11-30"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "MSF says Israeli strike on its Gaza clinic killed two staff",
-      "why": "Attacks on aid workers during the ceasefire",
-      "sum": [
-        "Doctors Without Borders (MSF) says an Israeli strike on Friday hit a building at its clinic compound in Gaza City, killing two employees it describes as unarmed watchmen. MSF says the site was clearly marked and its location known to the Israeli military. Israel confirmed the strike and said the two men were Hamas members, without presenting evidence.",
-        "MSF says 17 of its staff have now been killed in Gaza and calls such accusations against aid workers a pattern. The WHO chief condemned the attack. Gaza's Health Ministry counts at least 1,705 people killed since the October 2025 ceasefire and at least 74,772 since October 2023."
-      ],
-      "pts": [
-        "Strike came during a ceasefire that is formally still in place",
-        "Earlier in the week a veteran UNRWA worker was killed in Jabalia",
-        "MSF says Israel has blocked its supplies and foreign staff all year"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
-      "min": 3,
-      "img": "img/2026-11-30/s32.jpg",
-      "published": "2026-11-28"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Israeli army data: settler attacks up 78% since 2024",
-      "why": "Israel's own numbers on settler violence",
-      "sum": [
-        "Israeli military figures reported by Ynet count at least 1,200 attacks by settlers on Palestinians in the occupied West Bank in 2026, up 78 percent on 2024. The army's own tally for this year is seven Palestinians killed and 260 injured. Over a third of the attacks were in the Nablus area.",
-        "Ynet reports that since Defence Minister Israel Katz took office, administrative detention is no longer used against Israeli Jews, only Palestinians, limiting arrests of settlers. A military official told the outlet that the army, police and Shin Bet are failing to protect Palestinians. Rights group B'Tselem says fewer than one percent of complaints against soldiers end in indictment."
-      ],
-      "pts": [
-        "2,720 attacks, 17 killed, 609 injured since the start of 2024, per army data",
-        "Administrative detention now applies only to Palestinians",
-        "Nablus governorate saw over 34% of this year's attacks"
-      ],
-      "src": "Middle East Eye",
-      "site": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/israeli-army-figures-reveal-sharp-rise-jewish-terrorism-across-occupied-west-bank",
-      "min": 4,
-      "img": "img/2026-11-30/s33.jpg",
-      "published": "2026-11-28"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Settlers assault Spanish reporter as soldiers look on",
-      "why": "West Bank violence, press freedom",
-      "sum": [
-        "Spanish network Telecinco published video showing its reporter Laura de Chiclana surrounded by Israeli settlers and shoved into a wall in Jericho while she was reporting on violence against Palestinians. Soldiers standing a few metres away did not appear to step in. Israeli police said Sunday they had opened an investigation and were trying to identify suspects.",
-        "The same weekend, Palestinian news agency Wafa reported settlers torching about 30 vehicles in Surif near Hebron and attacking homes in Beita, plus army raids and detentions around Jericho. The UN's OCHA logged 467 settler incidents in October, the highest monthly total since its records began in 2006."
-      ],
-      "pts": [
-        "Incident filmed about a week before the video's release",
-        "October was the worst month for settler attacks in UN records",
-        "Coincided with the UN day of solidarity with Palestinians"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by",
-      "min": 2,
-      "img": "img/2026-11-30/s34.jpg",
+      "img": "img/2026-12-01/s32.jpg",
       "published": "2026-11-29"
     },
     {
       "t": "politics",
       "kind": "Investigation",
-      "h": "How settler industrial zones squeeze the West Bank economy",
-      "why": "The economics behind annexation; BDS-relevant exports",
+      "h": "Kendal special economic zone: coal traces and sick children",
+      "why": "Environment conflict around a national strategic project",
       "sum": [
-        "A feature from Ramallah maps 28 Israeli settler industrial zones across the West Bank and East Jerusalem, covering about 884 hectares according to the Palestinian Colonization and Wall Resistance Commission. In Umm Safa, the council head says a new zone would take 150 hectares, leaving roughly 10 hectares for 750 residents.",
-        "Researchers say Israel treats the zones as national priority areas, with investment grants, a halved corporate tax rate and cheap rent, while Palestinian factories face permit, import and transport limits. Palestinian institutes also warn of hazardous waste reaching farmland and water. Goods from the zones are exported to Germany, the Netherlands, France and Belgium, per a EUobserver report."
+        "Project Multatuli reports from villages beside the 1,000-hectare Kendal Industrial Park in Central Java, a national strategic project and special economic zone. Families describe dust, odour and heat since fishponds were filled for factories; one three-year-old has been hospitalised three times with pneumonia. Local health data show pneumonia rising from 2022 to 2025, highest in the subdistrict nearest the zone, and CREA's tracker recorded PM2.5 above the national daily limit in August.",
+        "The zone's management says coal is banned and power comes from PLN. Sources told the reporter three factories still burn coal, and no emissions approvals were found for two of them. WALHI Central Java calls the no-coal claim deceptive."
       ],
       "pts": [
-        "Three zones, Mishor Adumim, Atarot and Barkan, hold over half the area",
-        "Corporate tax 6% in the zones versus 12% inside Israel",
-        "New zones planned along the West Bank's western edge"
+        "PM2.5 hit 68.68 μg/m³ on 18 Aug; limit is 55",
+        "Three factories allegedly still use coal",
+        "Official monitor sits 9 km from the zone"
       ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy",
-      "min": 5,
-      "img": "img/2026-11-30/s35.jpg",
-      "published": "2026-11-29"
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/petaka-senyap-di-pesisir-kendal-jejak-energi-fosil-di-kawasan-ekonomi-khusus-kendal/",
+      "min": 17,
+      "img": "img/2026-12-01/s33.jpg",
+      "published": "2026-11-27"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "NBC reportedly pulls ad against US military aid to Israel",
-      "why": "Solidarity messaging reaching US prime time, and the pushback",
+      "h": "Israel clears 'pilot' foreign force for Gaza, limited to disarming Hamas",
+      "why": "Major Gaza development with an Indonesian angle",
       "sum": [
-        "A 30-second ad from the Palestinian rights group IMEU Policy Project aired during NBC's Saturday Night Live Thanksgiving special, urging viewers to tell Congress to end US military aid to Israel. It features a nine-year-old girl from Gaza who lost a leg in an Israeli strike. Variety, Deadline and the New York Times report NBC has since dropped it and will review how ads are approved.",
-        "The Anti-Defamation League and B'nai B'rith had attacked the spot. IMEU says the ad passed NBC's fact-checking and that it has heard nothing directly from the network, which has not confirmed the move. The Trump administration is reportedly negotiating a new five-year aid deal to follow the current one in 2028."
+        "Israel says it has approved a pilot deployment of the US-led International Stabilization Force in Gaza, with a single mission: disarming Hamas, not the wider UN-mandated tasks such as protecting civilians. No start date or size was given, and Israel keeps a veto over contributing countries. The force is meant to reach 20,000 troops, but only six countries have pledged; Indonesia paused its deployment in March.",
+        "Hamas says the pilot must not distract from Israel's obligations to stop attacks, let aid in and lift the blockade. Al Jazeera reports more than 1,700 Palestinians killed since the October 2025 ceasefire and a new Israeli ground offensive in central Gaza since 18 November."
       ],
       "pts": [
-        "NBC has not publicly confirmed pulling the ad",
-        "Current US-Israel aid deal is $38bn over ten years",
-        "IMEU says the ad cleared the network's own fact-check"
+        "Mandate narrowed to disarmament only",
+        "Indonesia's troop deployment has been paused since March",
+        "Analysts doubt many states will join the Board of Peace force"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
-      "min": 3,
-      "img": "img/2026-11-30/s36.jpg",
-      "published": "2026-11-28"
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+      "min": 5,
+      "img": "img/2026-12-01/s34.jpg",
+      "published": "2026-11-30"
     },
     {
       "t": "politics",
-      "kind": "World",
-      "h": "Costa Rica bars UN rapporteur Francesca Albanese",
-      "why": "Pressure on a leading UN voice on Gaza",
+      "kind": "Free Palestine",
+      "h": "Israel to seek first death sentence under law aimed at Palestinians",
+      "why": "West Bank: unequal legal system hardens",
       "sum": [
-        "Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory, was refused entry to Costa Rica on Thursday when she arrived to receive an honorary doctorate from the University of Costa Rica. The government cited national security and an alleged international alert linking her to terrorism, which she rejects as defamation.",
-        "She spent two nights at the airport and says her passport was taken. A Constitutional Court order let her move to a hotel on Saturday, and she left for Mexico City that day. UN rights chief Volker Türk said he was deeply concerned; Israel's UN ambassador praised the ban. The US has already sanctioned her."
+        "Israeli military prosecutors say they will seek the death penalty against Qadri Samara, a Palestinian accused of fatally shooting a settler in the occupied West Bank in September. It is the first case under a law passed by the Knesset in March, 62 to 48, and a May amendment making death the default sentence in military courts for Palestinians convicted of killing Israelis in attacks labelled terrorism.",
+        "Israelis who kill Palestinians do not face the same penalty, and settlers are tried in civilian courts. UN rights chief Volker Turk has called the law discriminatory. B'Tselem says about 96 percent of Palestinians tried in military courts are convicted. Ministers Katz and Ben-Gvir welcomed the move."
       ],
       "pts": [
-        "Held at San José's airport for two nights before a court intervened",
-        "Albanese is seeking an apology from Costa Rica",
-        "She was in Jakarta for interviews in October"
+        "First indictment under the March 2026 law",
+        "Applies in military courts that try only Palestinians",
+        "UN rights chief says it breaches international law"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict",
-      "min": 3,
-      "img": "img/2026-11-30/s37.jpg",
-      "published": "2026-11-28"
-    },
-    {
-      "t": "politics",
-      "kind": "World",
-      "h": "Eight states press Abbas to hold elections by March",
-      "why": "Palestinian self-determination and who gets to represent it",
-      "sum": [
-        "The foreign ministers of Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK jointly urged the Palestinian Authority to hold elections in the first quarter of 2027, tying the vote to keeping a two-state solution alive and to continued support for the PA.",
-        "President Mahmoud Abbas, 90, postponed legislative elections that were due this past Saturday, the first since 2006, to 11 September 2027, alongside a presidential vote. The PLO Executive Committee said conditions in the West Bank, East Jerusalem and Gaza do not allow a vote, noting Israel has not let election materials or observers into Gaza. Abbas was last elected in 2005."
-      ],
-      "pts": [
-        "No national Palestinian election in twenty years",
-        "Abbas promised both votes in writing when France recognised Palestine",
-        "PLO blames Israeli restrictions for the delay"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law",
       "min": 2,
-      "img": "img/2026-11-30/s38.jpg",
-      "published": "2026-11-29"
+      "img": "img/2026-12-01/s35.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "At COP31, activists press Turkey to stop oil flowing to Israel",
+      "why": "Palestine solidarity meets climate movement",
+      "sum": [
+        "A People's Climate Summit held in Antalya alongside COP31 drew activists from about 80 countries, many targeting host Turkey's role in fuelling Israel. Azerbaijani crude reaches Israel via the Baku-Tbilisi-Ceyhan pipeline and Turkey's Ceyhan port. Energy Embargo for Palestine cites a report counting at least 77 crude shipments from Ceyhan between May 2024 and June 2026, despite Ankara's declared trade embargo.",
+        "Erdoğan condemned Israel and did not invite it to the summit, which activists called insufficient. Several Turkish left and solidarity groups boycotted COP31, and organisers say protests inside were restricted, with signs needing approval a week ahead. A campaign on military emissions is planned next."
+      ],
+      "pts": [
+        "At least 77 crude shipments from Ceyhan, activists' report says",
+        "Turkish groups boycotted the official summit",
+        "Demand: an embargo covering the whole supply chain"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/11/activists-demand-turkey-cut-oil-shipments-to-israel-during-cop31/",
+      "min": 5,
+      "img": "img/2026-12-01/s36.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "How AI targeting made the scale of Gaza's destruction possible",
+      "why": "Deep read on the machinery behind Gaza's toll",
+      "sum": [
+        "A long +972 analysis argues that algorithmic targeting let Israel's army strike Gaza at a pace no human staff could manage. It revisits earlier +972 and Local Call reporting on Gospel, which marks buildings, and Lavender, which scores people: up to 37,000 flagged, roughly one in ten wrongly by an internal check, about 20 seconds of human vetting, and permitted civilian deaths of 15 to 20 per junior operative.",
+        "The author says legal doctrine that judges attacks as a whole enabled mass bombing with little accountability. The army maintains humans make final decisions. Gaza's Health Ministry had recorded over 72,000 killed by February 2026."
+      ],
+      "pts": [
+        "Lavender flagged up to 37,000 people",
+        "Human review reportedly took about 20 seconds",
+        "Army insists humans make the final call"
+      ],
+      "src": "+972 Magazine",
+      "site": "972mag.com",
+      "url": "https://www.972mag.com/artificial-intelligence-israel-gaza-genocide/",
+      "min": 14,
+      "img": "img/2026-12-01/s37.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Costa Rica holds UN rapporteur Albanese at airport for two nights",
+      "why": "Reach of US sanctions on Palestine advocates",
+      "sum": [
+        "Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory, was refused entry to Costa Rica, where a university had invited her to receive an honorary doctorate. She says she spent two nights at San José airport in poor conditions and joined the ceremony by video. The immigration chief cited an international alert for alleged terrorism links without naming its source.",
+        "Albanese calls that defamatory and points to UN immunity under a convention Costa Rica signed. She suspects the trigger was her listing under US sanctions, though she says she has no direct evidence of US involvement. Costa Rica's Supreme Court later let her enter briefly before leaving. The university's rector called her treatment shameful."
+      ],
+      "pts": [
+        "Denied entry over an unnamed international alert",
+        "She links it to US sanctions imposed last year",
+        "Supreme Court later allowed brief entry"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/11/30/costa_rica_refuses_entry_francesca_albanese",
+      "min": 8,
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "Duterte goes on trial at the ICC over drug war killings",
+      "why": "Accountability for state violence in Southeast Asia",
+      "sum": [
+        "The International Criminal Court opened the trial of former Philippine president Rodrigo Duterte in The Hague. He pleaded not guilty to three counts of crimes against humanity, murder and attempted murder, covering killings from 2011 to 2019 when he was Davao mayor and then president. Prosecutors say he named targets publicly and backed death squads with money and logistics.",
+        "Rights groups estimate up to 30,000 people died in the drug war; the case covers only a fraction. Prosecutor Reed Brody told Democracy Now! it is a landmark because the court has never convicted a state official. Former police chief Ronald dela Rosa remains at large, and guests condemned US sanctions on the court."
+      ],
+      "pts": [
+        "Three counts of crimes against humanity; not guilty plea",
+        "Rights groups estimate up to 30,000 killed",
+        "ICC has never convicted a state official before"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc",
+      "min": 12,
+      "published": "2026-11-30"
     }
   ]
 }
