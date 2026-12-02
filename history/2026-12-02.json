@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T09:33:18.892043+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Hunger Games holds on as Focker In-Law and Hexed open near $50m",
+      "why": "Weekend numbers, including what is winning in Indonesia",
+      "sum": [
+        "Sunrise on the Reaping took $111.3m in its second weekend, a 51% drop, lifting its worldwide total to $419.2m. It has already passed the previous prequel's final tally, though catching Mockingjay Part 2 looks hard with big December openers ahead.",
+        "Focker In-Law debuted second with $47.4m worldwide, well below earlier franchise entries. Disney's Hexed made about $45m, topping US releases in Indonesia, China, South Korea and Vietnam. Ebenezer crossed $100m, and Netflix's Cliff Booth opened with $5.8m from IMAX screens."
+      ],
+      "pts": [
+        "Hunger Games prequel at $419.2m worldwide",
+        "Hexed was number one among US films in Indonesia",
+        "Focker In-Law opens soft at $47.4m"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-passes-400m-at-global-box-office-focker-in-law-hexed-open-near-50m/5222891.article",
+      "min": 4,
+      "q": "Hexed",
+      "img": "img/2026-12-02/s01.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Willem Dafoe to lead the Berlinale 2027 jury",
+      "why": "Festival season heads-up",
+      "sum": [
+        "Willem Dafoe will preside over the competition jury at the Berlin International Film Festival, which runs 10 to 21 February 2027. He called it an honour to return.",
+        "Dafoe has a long Berlin history, from 1986 premieres through two Wes Anderson openers and an honorary Golden Bear in 2018. Festival director Tricia Tuttle praised his range and openness to different voices."
+      ],
+      "pts": [
+        "Berlinale runs 10-21 Feb 2027",
+        "Dafoe got an honorary Golden Bear in 2018"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/willem-dafoe-to-head-competition-jury-for-berlinale-2027/5222912.article",
+      "min": 2,
+      "img": "img/2026-12-02/s02.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Buddy: a gleefully uncomfortable kids-TV horror-comedy",
+      "why": "Offbeat genre pick in cinemas now",
+      "sum": [
+        "Casper Kelly's film is set inside a creepy children's show ruled by a giant unicorn host, in a closed artificial world where the kids cannot recall how they arrived. Keegan-Michael Key, Cristin Milioti and Topher Grace star.",
+        "The reviewer admires the strange worldbuilding and unease, and finds it funnier than it is scary, with an occasionally wobbly tone. Overall a bold, rewarding oddity."
+      ],
+      "pts": [
+        "Horror-comedy with confident weirdness",
+        "Jokes land better than the scares"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/buddy",
+      "min": 3,
+      "q": "Buddy",
+      "score": "4/5",
+      "scoreNote": "Little White Lies, enjoyment",
+      "img": "img/2026-12-02/s03.jpg",
+      "published": "2026-11-26"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "The World of Love: a fresh spin on the high-school drama",
+      "why": "Character-driven world cinema",
+      "sum": [
+        "Yoon Ga-eun's film follows a brash, unconventional teenager who masks a painful past with cheerfulness, while classmates struggle to read her. It is a look at how people process trauma.",
+        "David Jenkins enjoys the eccentric take and a lively lead performance, though the story drifts a bit near the end."
+      ],
+      "pts": [
+        "Standout lead performance",
+        "Slightly meandering finish"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/the-world-of-love",
+      "min": 3,
+      "q": "The World of Love",
+      "score": "4/5",
+      "scoreNote": "Little White Lies, enjoyment",
+      "published": "2026-11-25"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Hexed: Disney's pleasant but predictable festive fantasy",
+      "why": "Family pick that is topping Indonesian charts",
+      "sum": [
+        "Disney's animated Hexed follows misfit teen Billie, who discovers she may have magic and is pulled into a hidden world ruled by a tyrannical queen.",
+        "Anna Stafford likes the colourful animation and the mother-daughter bond, but finds the story familiar and short of Frozen's spark. A decent holiday watch rather than a memorable one."
+      ],
+      "pts": [
+        "Appealing animation and mother-daughter bond",
+        "Story rarely surprises"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/hexed",
+      "min": 3,
+      "q": "Hexed",
+      "score": "3/5",
+      "scoreNote": "Little White Lies, enjoyment",
+      "img": "img/2026-12-02/s05.jpg",
+      "published": "2026-11-24"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "In Waves: animated surf romance wipes out in earnestness",
+      "why": "Animation fan check before you go",
+      "sum": [
+        "Phuong Mai Nguyen adapts AJ Dungo's autobiographical graphic novel about a skater-artist's on-off romance with a surfer, voiced by Will Sharpe and Stephanie Hsu.",
+        "David Jenkins finds a playful start that turns heavy and sentimental, with animation that adds little. Likely for fans of the book and surf culture only."
+      ],
+      "pts": [
+        "Based on a 2019 graphic novel",
+        "Second half grows sentimental"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/in-waves",
+      "min": 3,
+      "q": "In Waves",
+      "score": "2/5",
+      "scoreNote": "Little White Lies, enjoyment",
+      "img": "img/2026-12-02/s06.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "David Fincher on directing Tarantino's Cliff Booth spin-off",
+      "why": "Big name director, big streaming event",
+      "sum": [
+        "Fincher describes The Further Mis-Adventures of Cliff Booth as a spin-off about Cliff, not a sequel. He treated Tarantino's script as a framework and tailored scenes to the actors, with Tarantino accepting many changes.",
+        "He praises Brad Pitt as a collaborator who lifts others and knows when to hold back, and defends imperfect takes for feeling real. The film is in IMAX now and reaches Netflix on 23 December."
+      ],
+      "pts": [
+        "Spin-off, not a sequel",
+        "Netflix release 23 December"
+      ],
+      "src": "Letterboxd Journal",
+      "site": "letterboxd.com",
+      "url": "https://letterboxd.com/journal/david-fincher-interview-further-mis-adventures-cliff-booth/",
+      "min": 8,
+      "q": "The Further Mis-Adventures of Cliff Booth",
+      "img": "img/2026-12-02/s07.jpg",
+      "published": "2026-11-27"
+    },
+    {
+      "t": "movies",
+      "kind": "Streaming",
+      "h": "Twenty Christmas horror films for the season",
+      "why": "Watchlist fodder for the holidays",
+      "sum": [
+        "Katie Rife argues Christmas can be as chilling as Halloween, noting the old tradition of festive ghost stories and the killer-Santa subgenre.",
+        "Her list runs from The Curse of the Cat People and Black Christmas to Gremlins, Krampus, Rare Exports and Inside, with a nod to recent entries like The Leech."
+      ],
+      "pts": [
+        "Mix of classics and recent picks",
+        "Includes Gremlins, Krampus, Rare Exports"
+      ],
+      "src": "Letterboxd Journal",
+      "site": "letterboxd.com",
+      "url": "https://letterboxd.com/journal/christmas-horror-starter-pack/",
+      "min": 5,
+      "img": "img/2026-12-02/s08.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Cloud Nothings share grunge-tinged \"That's Life\"",
+      "why": "Classic alt-rock noise from a band you'd likely love",
+      "sum": [
+        "Cloud Nothings have put out \"That's Life,\" the second single from their ninth album, What Kind Of Hell Did You Survive?, following the lead single \"Death Keeps Me Alive.\"",
+        "Dylan Baldi says he wanted a bare, minimal sound shaped by the Pacific Northwest. The hard part was keeping the tempo slow while making it still hit heavy. The result is a grunge-leaning rocker with the same energy as its predecessor."
+      ],
+      "pts": [
+        "Second single from album number nine",
+        "Stripped-back, slow and heavy",
+        "Grunge-leaning alt-rock"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524117/cloud-nothings-thats-life/music",
+      "min": 3,
+      "q": "Cloud Nothings That's Life",
+      "img": "img/2026-12-02/s10.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "LCD Soundsystem hit 100 residency shows with a star-studded night",
+      "why": "Indie royalty in one night",
+      "sum": [
+        "LCD Soundsystem marked their 100th New York residency show at Brooklyn Steel with a run of guests. Dave Grohl drummed on two songs, Norah Jones joined for \"American Dream,\" and David Byrne and Oscar Isaac closed the second set.",
+        "The third set brought back saxophonist Stuart Bogie, a Laurie Anderson cover and a live debut of Suicide's \"Dream Baby Dream.\" \"Disco Infiltrator\" also returned for the first time in 21 years."
+      ],
+      "pts": [
+        "Grohl, Byrne and Norah Jones guested",
+        "Live debut of a Suicide cover",
+        "\"Disco Infiltrator\" revived after 21 years"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524007/lcd-soundsystem-bring-out-david-byrne-dave-grohl-debut-new-covers-at-100th-nyc-residency-show/news",
+      "min": 3,
+      "img": "img/2026-12-02/s11.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Hurray For The Riff Raff announce Utopian Impulse",
+      "why": "Thoughtful indie songwriting",
+      "sum": [
+        "Alynda Segarra's Hurray For The Riff Raff will release Utopian Impulse on March 5 via Nonesuch, the follow-up to 2024's The Past Is Still Alive. Brad Cook produced it in Durham and plays several instruments.",
+        "The record draws on a book about pursuing utopia even if it may never arrive. The six-minute title track builds from quiet to intense, with an eight-minute, three-part video of people at different life stages."
+      ],
+      "pts": [
+        "Out March 5 on Nonesuch",
+        "Produced by Brad Cook",
+        "Title track and video out now"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524101/hurray-for-the-riff-raff-announces-new-album-utopian-impulse-hear-the-title-track/music",
+      "min": 3,
+      "q": "Hurray For The Riff Raff Utopian Impulse",
+      "img": "img/2026-12-02/s12.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Soul Glo unleash \"The Hardest R\"",
+      "why": "Loud, abrasive and exciting",
+      "sum": [
+        "Soul Glo have shared \"The Hardest R,\" from their album NA I'M GON GRAB ALLAT, due January 15 on Epitaph.",
+        "The track is introspective, about feeling you've wrecked your own life, set to frantic garage-punk that's likened to a swarm of bees. Pierce Jordan says putting yourself first makes everyone colder, so balance matters."
+      ],
+      "pts": [
+        "Album due January 15 on Epitaph",
+        "Frantic garage-punk sound",
+        "Lyrics about self-inflicted damage"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524161/soul-glo-the-hardest-r/music",
+      "min": 3,
+      "q": "Soul Glo The Hardest R",
+      "img": "img/2026-12-02/s13.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Day Residue announce debut album Atrophia",
+      "why": "Fresh noisy indie-punk",
+      "sum": [
+        "Detroit punk band Day Residue will release debut album Atrophia on February 12 via Final Decline. They record lean, tracking core guitars and drum machines on a four-track before bandmates add parts.",
+        "Lead single \"Celebrate Me\" is a noisy, abrasive track about time's relentless passing. Its jagged intensity makes it worth a listen despite the bleak theme."
+      ],
+      "pts": [
+        "Debut album out February 12",
+        "Four-track recording approach",
+        "Abrasive lead single \"Celebrate Me\""
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524118/day-residue-announce-new-album-atrophia-hear-celebrate-me/music",
+      "min": 3,
+      "q": "Day Residue Atrophia",
+      "img": "img/2026-12-02/s14.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Best Fit ranks the best albums of 2026",
+      "why": "Year-end catch-up for indie fans",
+      "sum": [
+        "The Line of Best Fit has published its ranked countdown of 2026's best albums, with a short review of each entry and a companion playlist on Spotify, Qobuz and YouTube.",
+        "The visible lower entries include Tara Clerkin Trio's Somewhere Good at 8, Cameron Winter's Live at Carnegie Hall at 9 and Amanda Bergman at 10. The list spans indie rock, electronic, jazz, folk, pop and rap."
+      ],
+      "pts": [
+        "Ranked list with short reviews",
+        "Companion playlist included",
+        "Wide genre spread"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "min": 10,
+      "img": "img/2026-12-02/s15.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike Book 2 goes Christmas in crimson and green",
+      "why": "Loud, colorful sneaker drop this month",
+      "sum": [
+        "Nike's Book 2 basketball shoe gets a festive colorway landing this December. A translucent zippered shroud mixes black with bright crimson, while the outsoles are solid crimson rubber.",
+        "Metallic electric green lettering on the tongues adds the holiday pop. It retails for $155 at Nike.com and select basketball retailers, in men's sizing."
+      ],
+      "pts": [
+        "Colorway: Bright Crimson/Black-Electric Green",
+        "$155, December 2026",
+        "Nike.com and select retailers"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/11/nike-book-2-christmas-io7943-600-release-info",
+      "min": 2,
+      "img": "img/2026-12-02/s16.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "247 by Represent x PUMA running collab lands Dec 12",
+      "why": "Sporty sneaker drop for casual wear",
+      "sum": [
+        "London label Represent's 247 line teams up with PUMA on two running shoes: the Deviate Pure NITRO in black and the Deviate NITRO Elite 4 in Alpine Snow and PUMA Black.",
+        "Early access runs at a pop-up clubhouse in East London on December 2, with the full release on December 12 via both brands' sites and select retailers."
+      ],
+      "pts": [
+        "Two Deviate models",
+        "Early access Dec 2, release Dec 12",
+        "Price not listed"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/11/247-by-represent-puma-running-shoe-collab-deviate-pure-nitro-elite-4-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-02/s17.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Jacquemus and Moon Boot make felt snow boots",
+      "why": "Playful, chunky winter footwear",
+      "sum": [
+        "Jacquemus and Moon Boot are back for a third collaboration, remaking the Icon Low snow boot in soft felt. It comes in a red Cardinal and a brown Java, with beige felt laces and gold-tone hardware.",
+        "Past favorites, the Icon Yeti and the striped felt Icon Low, are restocked too. It is already on sale on both brands' sites, Jacquemus boutiques and select retailers."
+      ],
+      "pts": [
+        "Two colorways: Cardinal red, Java brown",
+        "Restocks of Icon Yeti and striped Icon Low",
+        "Available now"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/11/jacquemus-moon-boot",
+      "min": 2,
+      "img": "img/2026-12-02/s18.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Alpha Industries x Cecilie Bahnsen round two",
+      "why": "Rock-edge bomber meets whimsical florals",
+      "sum": [
+        "Alpha Industries and Danish designer Cecilie Bahnsen return with two new takes on the MA-1 bomber: one in her patchwork style, one revisiting the floral laser-cut look from their first collab.",
+        "New bags join the line, and rose motifs drawn from old garden books run through it. Skater Georgia Martin fronts the campaign. It releases December 7 on both brands' websites."
+      ],
+      "pts": [
+        "Two MA-1 bomber designs plus bags",
+        "Release Dec 7",
+        "Skater Georgia Martin in campaign"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/alpha-industries-cecilie-bahnsen-collaboration-bomber-jacket-bags-accessories-release-date-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-02/s19.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "Style note",
+      "h": "Why fashion is obsessed with witches",
+      "why": "Whimsical, alt, niche-label energy",
+      "sum": [
+        "Witch imagery has moved past Halloween into a wider embrace of the occult. The piece ties it to a generation seeking control and community amid job and money anxiety, helped along by TikTok.",
+        "It points to Chopova Lowena, Miista and Dilara Findikoglu's book on the subject, and frames reclaiming the witch as empowerment."
+      ],
+      "pts": [
+        "Chopova Lowena and Miista named",
+        "TikTok makes witchcraft accessible",
+        "Reclaiming the witch as empowerment"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/fashions-witches-spirituality-dilara-findikoglu-chopova-lowena-campaigns-collections-trend-spotlight",
+      "min": 4,
+      "img": "img/2026-12-02/s20.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "New label",
+      "h": "Sinead O'Dwyer's SS27 pop-up opens in London",
+      "why": "Niche, bold designer to watch",
+      "sum": [
+        "London designer Sinead O'Dwyer is releasing her SS27 Notice Me collection in stages, starting with the Siren dress, a set of sequin slip gowns. The line spans soft tailoring, sheer organza lingerie and curve-hugging denim.",
+        "A three-day pop-up runs December 4 to 6 at APOC Store in London, and the dress is also on her website. More pieces follow over four months."
+      ],
+      "pts": [
+        "Pop-up Dec 4-6, APOC Store London",
+        "Siren dress first",
+        "More drops over four months"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/sinead-odwyer-ss27-campaign-collection-notice-me-london-pop-up-apoc-store-release-date-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-02/s21.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "weber turns Titanic scenes into vintage-style merch",
+      "why": "Playful niche label with quirky merch",
+      "sum": [
+        "Japanese label weber reimagines imagery from Titanic ahead of the film's 30th anniversary in 2027. Nine items: four tees, a sweatshirt, a tote, a cup and saucer, playing cards and a whistle keychain.",
+        "It goes on sale December 5 at noon (Japan time) on weber's online store. The sweatshirt is the first weber piece offered in XS."
+      ],
+      "pts": [
+        "Tees from 8,800 yen",
+        "Online on Dec 5",
+        "Sweatshirt includes XS"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/weber-titanic-30th-anniversary-collaboration-release-info",
+      "min": 2,
+      "img": "img/2026-12-02/s22.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "New label",
+      "h": "HBX adds 18 new Cav Empt pieces",
+      "why": "Niche, graphic street staples",
+      "sum": [
+        "HBX has restocked its Cav Empt lineup with 18 new pieces. The Tokyo label, founded in 2011, mixes Japanese streetwear with sci-fi, skate and underground music.",
+        "The drop covers tees, shirts, knits, zip hoodies, jackets, pants, a cap, a cardigan and a shoulder bag, priced from $60 to $595."
+      ],
+      "pts": [
+        "18 pieces, $60-$595",
+        "Tokyo label founded 2011",
+        "Includes tees, hoodies, bag"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-cav-empt-2",
+      "min": 2,
+      "img": "img/2026-12-02/s23.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Settlers torch West Bank churches near Ramallah",
+      "why": "Settler violence and Palestinian dispossession",
+      "sum": [
+        "Israeli settlers attacked two Palestinian Christian towns near Ramallah in the early hours of 1 December. In Taybeh, the centuries-old St George church was set on fire and daubed with slogans; residents put out the blaze. In Aboud, the Latin church was targeted and a car burned. No injuries were reported.",
+        "Condemnation came from Italy, which floated tougher sanctions on violent settlers, from US ambassador Mike Huckabee, and from Israel's caretaker PM Netanyahu. The Latin Patriarchate called the attacks acts of terror within a wider pattern of settler violence."
+      ],
+      "pts": [
+        "Taybeh and Aboud churches attacked on 1 Dec; no injuries reported",
+        "Italy raises more EU sanctions on settlers",
+        "Israeli military says suspects fled before troops arrived"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages",
+      "min": 4,
+      "img": "img/2026-12-02/s24.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Record settler violence behind church attacks",
+      "why": "Occupation and settler impunity",
+      "sum": [
+        "Middle East Eye reports on the same arson attacks, citing local priests and officials who say the timing and pattern suggest coordination. The Taybeh priest tied the attack to what graffiti called a religious war, hours after a European delegation visited.",
+        "The piece gives wider figures: a Palestinian official body counted 3,133 attacks by forces and settlers in October, and the UN's humanitarian office recorded 467 settler attacks causing injury or damage, its highest monthly count since 2006."
+      ],
+      "pts": [
+        "UN OCHA: 467 settler attacks in October, a record",
+        "Local figures call for an international investigation",
+        "Roughly 50,000 Palestinian Christians live in West Bank and Jerusalem, per a bishop"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/israeli-settlers-torch-churches-and-target-christian-communities-west-bank",
+      "min": 4,
+      "img": "img/2026-12-02/s25.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "UN General Assembly backs end to Israel's occupation",
+      "why": "Diplomatic isolation of Israel",
+      "sum": [
+        "The UN General Assembly voted 151 to 8, with 17 abstentions, for a resolution calling Israel's presence in Palestinian territory unlawful and backing self-determination and a state on pre-1967 lines. Israel, the US and Argentina voted against; opposition fell from 11 last year.",
+        "Palestine's envoy thanked states for their clarity, while Israel's ambassador dismissed the process as biased. Al Jazeera also notes Gaza's health ministry counts at least 1,705 killed since the October 2025 ceasefire, and the WHO warned fuel shortages threaten hospitals."
+      ],
+      "pts": [
+        "Vote 151-8-17; Senegal introduced the text",
+        "Builds on the 2024 ICJ opinion",
+        "WHO warns of fuel shortages in Gaza"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "min": 4,
+      "img": "img/2026-12-02/s26.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "UK under Burnham: settlement steps, same Israel policy",
+      "why": "Solidarity movement and civil liberties",
+      "sum": [
+        "Mondoweiss argues that Andy Burnham's Labour government has made limited moves on settlements, including sanctions on firms and a settlement import ban, but not changed the basic direction of UK policy toward Israel.",
+        "The author points to continued arrests under terrorism law of people backing the banned Palestine Action group, more than 4,000 since July 2025 by the article's count, ongoing military ties, and a rejected inquiry bill. BDS co-founder Omar Barghouti calls the measures performative."
+      ],
+      "pts": [
+        "Palestine Action ban upheld; Supreme Court ruling expected early 2027",
+        "Government avoids the word genocide",
+        "Opinion piece, advocacy view"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/uk-policy-toward-israel-shows-no-signs-of-meaningful-change-under-new-labour-government",
+      "min": 8,
+      "img": "img/2026-12-02/s27.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Stealing back their olives under settler watch",
+      "why": "Land dispossession and resistance",
+      "sum": [
+        "A photo essay from the West Bank follows young Palestinian men slipping into family olive groves to harvest in small groups, watching for settlers and army jeeps. The author says settlers, often teenagers, can arrive within seconds, and harvesters often flee rather than risk being beaten or detained.",
+        "Photos show spent tear gas casings, a destroyed tractor and olive oil pressing. A commenter notes the UN considers this year's harvest the most violent on record."
+      ],
+      "pts": [
+        "Families fear returning to groves",
+        "Harvest framed as defiance",
+        "First-person opinion piece"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
+      "min": 5,
+      "img": "img/2026-12-02/s28.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Civil society says Indonesia failed on forest fires",
+      "why": "Environmental conflict and corporate accountability",
+      "sum": [
+        "Mongabay Indonesia reports that environmental and policy groups accuse the government of failing to prevent this year's forest and peat fires. CREA estimates haze may have caused about 3,560 deaths in September, and Celios puts January-October losses at Rp359-565 trillion.",
+        "Pantau Gambut counts over 525,000 hectares of peatland burned. Ten firefighting personnel died, including in two helicopter crashes. Critics cite the revoked palm oil moratorium and weak monitoring; the disaster agency says it is evaluating and admits gaps."
+      ],
+      "pts": [
+        "Peat burned: 525,653 ha in 22 provinces (Pantau Gambut)",
+        "Critics call for peat rewetting and concession oversight",
+        "Disaster agency admits gaps"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/01/antisipasi-kebakaran-hutan-dan-lahan-dorong-pemerintah-perkuat-mitigasi/",
+      "min": 6,
+      "img": "img/2026-12-02/s29.jpg",
+      "published": "2026-12-01"
+    }
+  ]
+}
