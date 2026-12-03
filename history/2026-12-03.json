@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T09:29:12.659631+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Godzilla Minus Zero returns in black-and-white",
+      "why": "Creature-feature craft and Japanese cinema",
+      "sum": [
+        "Toho's monster sequel comes back to cinemas on 11 December in a monochrome version overseen by director Takashi Yamazaki, evoking the 1950s originals. Anime Limited handles the UK and Ireland, GKids North America.",
+        "The film, set in 1949 and pitting post-war Japan against King Ghidorah, has passed $120m worldwide, a record for a Japanese Godzilla film. The team, visiting London, also said they reject using AI on the franchise, arguing it feels too perfect and lacks humanity."
+      ],
+      "pts": [
+        "B&W re-release on 11 Dec",
+        "Over $120m worldwide",
+        "Team rules out AI"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/godzilla-minus-zero-set-for-black-and-white-re-release-as-team-talk-sequel-challenges-and-rejecting-ai/5223004.article",
+      "min": 4,
+      "q": "Godzilla Minus Zero",
+      "img": "img/2026-12-03/s01.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Violent Night 2 review: a hollow bad-Santa sequel",
+      "why": "Seasonal action-comedy pick",
+      "sum": [
+        "David Harbour's brawling Santa is back four years on. This time he is stuck in a Christmas Eve shopping mall that crime boss Bob Mason, played by Jared Harris, plans to destroy, while hunting for the spirit that restores his magic.",
+        "Screen's critic finds it follows the first film's formula but has lost the novelty: gory, repetitive, with forced sentiment. Harbour's charm and physical presence and a late burst of energy from Kristen Bell are the bright spots."
+      ],
+      "pts": [
+        "Harbour returns as brawling Santa",
+        "Repetitive and mean-spirited, says critic",
+        "Kristen Bell adds late energy"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/reviews/violent-night-2-review-david-harbour-returns-as-the-ultimate-bad-santa-in-hollow-action-sequel/5223005.article",
+      "min": 4,
+      "q": "Violent Night 2",
+      "score": "Negative",
+      "scoreNote": "Screen Daily",
+      "img": "img/2026-12-03/s02.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Above the Below review: Idris Elba's undersea thriller",
+      "why": "Sci-fi thriller with a star lead",
+      "sum": [
+        "Three astronauts escape an exploding space station, only for their pod to sink about 250 feet to the ocean floor with water rising and no working beacon. Idris Elba co-directs with Martin Owen and stars with Caitlin FitzGerald and Hero Fiennes Tiffin.",
+        "Screen's critic calls it predictable and underdeveloped, leaning on familiar survival beats, clichéd characters, clunky exposition and weak effects on a small budget. Elba's grounded performance is the main plus."
+      ],
+      "pts": [
+        "Survival thriller, Elba co-directs",
+        "Familiar beats, weak effects",
+        "Elba's performance praised"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/reviews/above-the-below-review-idris-elba-co-directs-and-stars-in-mundane-predictable-undersea-survival-thriller/5223007.article",
+      "min": 4,
+      "q": "Above the Below",
+      "score": "Negative",
+      "scoreNote": "Screen Daily",
+      "img": "img/2026-12-03/s03.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Project Hail Mary tops National Board of Review awards",
+      "why": "Awards-season frontrunners",
+      "sum": [
+        "The National Board of Review named Project Hail Mary best film of 2026 and gave it three awards in all, including best director for Phil Lord and Christopher Miller and best adapted screenplay for Drew Goddard.",
+        "Wild Horse Nine also took three, with acting wins for John Malkovich and Steve Buscemi and best original screenplay for Martin McDonagh. Sandra Hüller and Scarlett Johansson won the actress prizes, and Minotaur was best international film. The gala is on 12 January 2027."
+      ],
+      "pts": [
+        "Best film: Project Hail Mary",
+        "Wild Horse Nine also wins three",
+        "Gala on 12 Jan 2027"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/project-hail-mary-wins-three-nbr-awards-including-best-film/5223019.article",
+      "min": 3,
+      "q": "Project Hail Mary",
+      "img": "img/2026-12-03/s04.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Hunger Games holds top spot in UK-Ireland again",
+      "why": "Cinema release tracking",
+      "sum": [
+        "The Hunger Games: Sunrise On The Reaping stayed number one for a second weekend with £4.7m, down 52%, for a £21.5m total. Paramount's Focker In-Law was the best new entry with £2.7m, roughly £3.7m including previews.",
+        "Disney's Hexed opened at £1.9m, Ebenezer added £1.7m for £10.9m total, and A24's You Can See Everything took £1.5m for £5.4m. The top five made £12.4m, down 20% week on week."
+      ],
+      "pts": [
+        "Hunger Games £21.5m total",
+        "Focker In-Law £2.7m opening",
+        "Hexed opens at £1.9m"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-holds-off-focker-in-law-hexed-at-uk-ireland-box-office/5222903.article",
+      "min": 3,
+      "q": "Hunger Games Sunrise on the Reaping",
+      "img": "img/2026-12-03/s05.jpg",
+      "published": "2026-11-30"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Nolan urges Congress to pass federal film incentive",
+      "why": "Industry news around Nolan",
+      "sum": [
+        "Christopher Nolan, now president of the Directors Guild of America, has asked US lawmakers to pass a federal production incentive during the current lame-duck session, calling it a top priority for middle-class film workers as productions move abroad.",
+        "The proposed credit is 20% on above-the-line labor, up to 30% with uplifts, and stackable with state incentives. Supporters see slim odds before the session ends, and experts warn of safeguards against inflated fees."
+      ],
+      "pts": [
+        "20-30% transferable tax credit",
+        "Slim odds this session",
+        "Nolan leads DGA push"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/christopher-nolan-urges-us-congress-to-pass-highest-priority-federal-incentive/5223020.article",
+      "min": 4,
+      "img": "img/2026-12-03/s06.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Stereogum's 50 best songs of 2026",
+      "why": "Alt and indie year-end listening",
+      "sum": [
+        "Stereogum has published its year-end songs ranking, pitched as a mixtape-style cross-section of the year, with streaming links and short critic write-ups for each entry.",
+        "L'Rain takes the top spot, followed by Charli XCX's rock-leaning turn and a dance track from Jump Source featuring Helena Deland and Ross Meen."
+      ],
+      "pts": [
+        "L'Rain is No. 1",
+        "Charli XCX is No. 2",
+        "Companion albums list already out"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review",
+      "min": 8,
+      "q": "L'Rain soulless cycle",
+      "img": "img/2026-12-03/s08.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "The Line of Best Fit ranks 2026's best albums",
+      "why": "Indie-leaning year-end picks",
+      "sum": [
+        "The Line of Best Fit has unveiled its albums of the year, counting down from 50. The visible stretch includes Cameron Winter's Carnegie Hall live album, Aldous Harding, Nia Archives and Olivia Rodrigo.",
+        "The very top entries sit further down the long page, so the number one pick is not confirmed here."
+      ],
+      "pts": [
+        "Cameron Winter at No. 9",
+        "Aldous Harding at No. 14",
+        "Olivia Rodrigo at No. 11"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "min": 10,
+      "img": "img/2026-12-03/s09.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Death From Above 1979 announce Private Lives",
+      "why": "Loud alt-rock returns",
+      "sum": [
+        "The Canadian duo will release Private Lives on 29 January 2027 through their own Last Gang label with MNRK, their first album since 2021's Is 4 Lovers.",
+        "A second preview, Escape From Steeltown, follows the title track. Sebastien Grainger describes it as a late-industrial, film-like dreamscape. Pre-orders are open."
+      ],
+      "pts": [
+        "Album due 29 Jan 2027",
+        "New song: Escape From Steeltown",
+        "First record since 2021"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524877/death-from-above-1979-escape-from-steeltown/music",
+      "min": 2,
+      "q": "Death From Above 1979 Escape From Steeltown",
+      "img": "img/2026-12-03/s10.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "This Is The Kit share Lamp Post",
+      "why": "Literate indie folk-rock",
+      "sum": [
+        "Kate Stables' band has released Lamp Post, the third single from Ghost Coat, due 15 January on Memphis Industries. She frames it as being about the spaces we live in, home and longing.",
+        "The video, made with Jesse Vernon, follows her climbing around Paris. It follows Skim A Stone and Safety Valve, the latter featuring Richard Dawson."
+      ],
+      "pts": [
+        "Ghost Coat out 15 Jan",
+        "Third single",
+        "Video shot in Paris"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524854/this-is-the-kit-lamp-post/music",
+      "min": 2,
+      "q": "This Is The Kit Lamp Post",
+      "img": "img/2026-12-03/s11.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "En Attendant Ana announce Glitch Out",
+      "why": "Jangly indie pop",
+      "sum": [
+        "The Paris band's fourth album, Glitch Out, arrives 12 March on Felte, their first since 2023's Principia.",
+        "Lead single The Writer Of It All - II reworks a song first made for a record-shop compilation. The lyrics tackle authorship and detaching from your own work, and Margaux Bouchaudon also speaks on women's underrepresentation in art."
+      ],
+      "pts": [
+        "Album due 12 March",
+        "First since Principia",
+        "Lead single is a reworked track"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524780/en-attendant-ana-announce-new-album-glitch-out-hear-the-writer-of-it-all-ii/music",
+      "min": 2,
+      "q": "En Attendant Ana The Writer Of It All II",
+      "img": "img/2026-12-03/s12.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Jawbox, Shiner and Four Hundred Years members form Opt Out",
+      "why": "90s-rooted alt-rock lineage",
+      "sum": [
+        "A new post-hardcore four-piece, Opt Out, features Daron Hollowell and Ash Bruce, Shiner guitarist Josh Newton and J. Robbins of Jawbox, who plays bass and produced.",
+        "Their six-track debut EP Equanimity lands 22 January. First single The Compromise is built on a heavy, churning groove, and the band says it wants hardcore urgency to carry messages of connection."
+      ],
+      "pts": [
+        "EP Equanimity due 22 Jan",
+        "J. Robbins produced",
+        "Single: The Compromise"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2524782/four-hundred-years-shiner-jawbox-members-announce-launch-new-band-opt-out/music",
+      "min": 2,
+      "q": "Opt Out The Compromise",
+      "img": "img/2026-12-03/s13.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Lafa Pratomo teams Hindia and Banda Neira on Sampaikan ke Kawan",
+      "why": "Indonesian indie scene",
+      "sum": [
+        "Producer Lafa Pratomo released Sampaikan ke Kawan with Hindia and Banda Neira via KithLabo. It reflects on Indonesia's social climate, fatigue, and moving forward without neglecting yourself.",
+        "The pairing began when Baskara Putra suggested Banda Neira. Hindia drafted the first lyrics and Banda Neira started on piano. The song closes the mini album Garis Tegak, and a video is set for 8 December."
+      ],
+      "pts": [
+        "Closes mini album Garis Tegak",
+        "Video due 8 Dec",
+        "Recorded at Syaip Studio, Jakarta"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/lafa-pratomo-gandeng-hindia-dan-banda-neira-dalam-singel-sampaikan-ke-kawan/",
+      "min": 4,
+      "q": "Lafa Pratomo Hindia Banda Neira Sampaikan ke Kawan",
+      "img": "img/2026-12-03/s14.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike x Martine Rose MR Trax SP lands in black and Volt",
+      "why": "Quirky, colorful sneaker from a niche-leaning designer",
+      "sum": [
+        "Nike and Martine Rose are back with the MR Trax SP, a sneaker that mashes up a 2005 track spike and a 2008 Triax design into one sleek everyday shoe. The look is early-2000s running: stretched toe, layered panels and a nearly hidden sole.",
+        "It comes in a dressy black and a loud Volt colorway, and the campaign was filmed in an office stairwell around the idea of running vertically. For now it can only be bought on Martine Rose's own website, with no price listed."
+      ],
+      "pts": [
+        "Merges two archival Nike track silhouettes",
+        "Black and bright Volt colorways",
+        "Sold only via Martine Rose's site for now"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/nike-martine-rose-mr-trax-sp-sneaker-shox-release-date-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-03/s15.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "Guide",
+      "h": "Eight drops to catch this week, from Palace to GYAKUSOU",
+      "why": "Weekly cheat sheet with niche labels and sneakers",
+      "sum": [
+        "Hypebeast's weekly roundup leads with Palace's Holiday 2026 collection, built around the N2-B Parka and a plush teddy bear, landing December 4. Nike and UNDERCOVER also revive the GYAKUSOU running line for the first time since 2021, with the Alphafly 4 SP and Vomero Plus SP.",
+        "Further picks include a safety-pin capsule from BAJOWOO with COMME des GARCONS in Tokyo, a patchwork plaid nonnative x Pendleton set, a weber x Titanic collection and mastermind WORLD x Dickies workwear."
+      ],
+      "pts": [
+        "GYAKUSOU returns: select stores Dec 3, global Dec 11",
+        "Palace Holiday 2026 drops Dec 4",
+        "Several niche Japanese collabs release through mid-December"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover",
+      "min": 4,
+      "img": "img/2026-12-03/s16.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Dr. Martens and LABRUM debut a West African-inspired boot and loafer",
+      "why": "Rock-rooted boots with a storytelling niche label twist",
+      "sum": [
+        "Dr. Martens teams up with London label LABRUM, founded by Foday Dumbuya, for its first footwear collaboration and the fourth in the Statements in Craft series. Two Made in England styles get the treatment: the 1460 boot and the Delapre loafer.",
+        "Both use chestnut oiled leather meant to patina with wear, and carry West African details such as an Olokun flower appliqué on the toe, Nomoli lace charms and custom heel loops. They are on sale now."
+      ],
+      "pts": [
+        "First LABRUM x Dr. Martens footwear collab",
+        "1460 boot and Delapre loafer, made in England",
+        "Available now online and at select retailers"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/dr-martens-labrum-collaboration-1460-boot-delapre-loafer-west-africa-info-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-03/s17.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Studio Nicholson and ASICS rework the HYPERSYNC in tonal colors",
+      "why": "Subtle, casual sneaker from a niche London label",
+      "sum": [
+        "Studio Nicholson's third collaboration with ASICS strips the low-profile HYPERSYNC down to tonal basics, in Black/Brown and Cream/Cream. The upper pairs soft leather with breathable mesh, echoing old ASICS track spikes.",
+        "The signature detail is a leather lattice appliqué that follows the ASICS Stripes. It has ORTHOLITE cushioning and costs 195 pounds. It launches globally December 4, with Asia-Pacific following in mid-December."
+      ],
+      "pts": [
+        "Two tonal colorways: Black/Brown and Cream/Cream",
+        "Leather lattice appliqué over the stripes",
+        "Global launch Dec 4, APAC mid-December"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+      "min": 3,
+      "img": "img/2026-12-03/s18.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "New label",
+      "h": "Sinéad O'Dwyer's SS27 campaign and a London pop-up",
+      "why": "Bold, playful niche designer to know",
+      "sum": [
+        "Designer Sinéad O'Dwyer argues you don't need an occasion to dress up. Her SS27 collection, first shown as Notice Me at the V&A, returns in a campaign shot in a Georgian townhouse in north London.",
+        "The range mixes daytime tailoring, sheer silk lingerie, fitted denim and a bridal gown, led by the Siren dress, a set of sequin slip gowns. It is the first of several ready-to-wear releases over four months. A pop-up runs December 4 to 6 at APOC Store in London, and it is also sold online."
+      ],
+      "pts": [
+        "Siren sequin slip gowns anchor the collection",
+        "Pop-up Dec 4-6 at APOC Store, London",
+        "More ready-to-wear drops over four months"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/sinead-odwyer-ss27-campaign-collection-notice-me-london-pop-up-apoc-store-release-date-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-03/s19.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "A year after Aceh floods, survivors still without homes",
+      "why": "State accountability and disaster justice in Indonesia",
+      "sum": [
+        "Project Multatuli reports that recovery in Aceh remains slow a year after the flash floods, even though President Prabowo said on 11 November that it was largely complete. In North Aceh, the worst-hit district with 248 dead, survivors still lack permanent housing.",
+        "In Rumoh Rayeuk village about 30 families share cramped temporary shelters built by the disaster agency on private land, and the landowners want them out by late December. Only 1,155 of the 9,681 permanent homes needed in the district are being addressed this year, and most families say they have not received the promised Rp5 million stimulus."
+      ],
+      "pts": [
+        "Official claim of near-complete recovery contradicted by survivors",
+        "Only about 12% of needed permanent homes in North Aceh are being built this year",
+        "Families face eviction from temporary shelters by late December"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/aceh-belum-pulih-setahun-berlalu-penyintas-sulit-ekonomi-terancam-diusir-dari-huntara/",
+      "min": 6,
+      "img": "img/2026-12-03/s20.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Mentawai's customary land recognition crawls forward",
+      "why": "Indigenous land rights and environmental conflict in Indonesia",
+      "sum": [
+        "Only nine of the 30 uma, the customary community units of the Mentawai Islands, have received formal recognition decrees, according to the groups YCMM and AMAN Mentawai. Even those nine are still waiting for customary forest status, despite a 2017 regional regulation that provides a legal basis.",
+        "The regency government counts four recognized communities and 13 more proposed. Overlapping state forest, production forest and national park designations slow the process, alongside long mapping and verification steps. YCMM argues recognition is a state duty, not a conservation favour, and a legal scholar says individual land rights should not wait for it."
+      ],
+      "pts": [
+        "9 of 30 uma hold recognition decrees, per YCMM and AMAN",
+        "Overlapping forest and park designations are a main obstacle",
+        "Advocates say recognition is a state responsibility"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/02/jalan-panjang-pengakuan-wilayah-adat-mentawai/",
+      "min": 6,
+      "img": "img/2026-12-03/s21.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "UN General Assembly backs end to Israel's occupation",
+      "why": "Major diplomatic development on Palestine",
+      "sum": [
+        "The UN General Assembly adopted a resolution calling on Israel to end what it describes as an unlawful presence in Palestinian territory and reaffirming support for a two-state solution. The vote was 151 in favour, 8 against and 17 abstentions, with Israel, the United States and Argentina opposed.",
+        "Senegal introduced the text, which also seeks an end to settlement activity. Palestinian envoy Riyad Mansour praised the overwhelming support, while Israel's ambassador Danny Danon criticised Palestinian leaders. Al Jazeera notes Israeli attacks on Gaza continue despite the October 2025 ceasefire, citing at least 74,772 deaths per Gaza's health ministry."
+      ],
+      "pts": [
+        "Vote: 151 for, 8 against, 17 abstentions",
+        "Israel, US and Argentina voted no",
+        "Separate Golan Heights resolution passed 138 to 7"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "min": 4,
+      "img": "img/2026-12-03/s22.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israel targets six West Bank outposts after church arson",
+      "why": "Settler violence and West Bank occupation",
+      "sum": [
+        "Israeli forces launched an overnight operation in the Shilo Valley area of the occupied West Bank against six settler outposts, which the military calls flashpoints of violence. Border Police led, with the army, police, civil administration and Shin Bet involved.",
+        "It follows settler arson attacks on churches in the Palestinian villages of Taybeh and Aboud, which drew wide condemnation. The military described the action as part of fighting nationalistic crime and extremist violence, with arrests, equipment seizures and enforcement against illegal infrastructure. Palestinian Christian leaders accuse Israeli authorities of failing to protect churches."
+      ],
+      "pts": [
+        "Operation named Milestone, per the Israeli military",
+        "Triggered by arson at churches in Taybeh and Aboud",
+        "Palestinian Christian leaders say protection has failed"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements",
+      "min": 3,
+      "img": "img/2026-12-03/s23.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Winter storm floods Gaza camps and hospitals",
+      "why": "Humanitarian conditions in Gaza",
+      "sum": [
+        "A severe winter storm has flooded hospitals, tent camps and shelters across Gaza. Gaza's health ministry says rainwater forced Nasser Hospital in Khan Younis to suspend emergency and radiology services.",
+        "Civil Defence warns more than 2,000 buildings risk collapse, and about 20,000 tents in displacement camps have flooded. Gaza's media office says Israel destroyed over 92 percent of municipal and civil defence vehicles, hampering drainage. Officials urge pressure to reopen border crossings, and the WHO warns fuel shortages threaten health services. Oxfam cited potential contamination across most of Gaza."
+      ],
+      "pts": [
+        "About 20,000 tents flooded, per Gaza officials",
+        "Nasser Hospital suspended some services",
+        "WHO warns of fuel-driven healthcare shutdowns"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc",
+      "min": 3,
+      "img": "img/2026-12-03/s24.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Galilee mosque arson traced to West Bank outpost",
+      "why": "Settler violence spreading inside Israel",
+      "sum": [
+        "+972 Magazine reports that on 19 November three hooded people set fire to the mosque in Ad-Dahi, a Palestinian village in northern Israel's Galilee. Graffiti and other clues point to Givat Or Yehuda, a violent outpost in the southern West Bank.",
+        "The attack came two days after the army demolished that outpost. Residents say the attackers were not locals and seemed well prepared. The piece links the incident to settlers' push to extend their settlement drive into the Galilee. Police and Shin Bet are investigating, and police had not replied to the magazine's request for comment."
+      ],
+      "pts": [
+        "Arson on 19 November, two days after outpost demolition",
+        "Graffiti and clues point to Givat Or Yehuda",
+        "Settler movement pushing into the Galilee"
+      ],
+      "src": "+972 Magazine",
+      "site": "972mag.com",
+      "url": "https://www.972mag.com/ad-dahi-mosque-arson-settlers-or-yehuda/",
+      "min": 7,
+      "img": "img/2026-12-03/s25.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "Democracy Now headlines: Gaza strikes, UN finds Lebanon war crimes grounds",
+      "why": "Quick global roundup with Palestine focus",
+      "sum": [
+        "Democracy Now's 2 December headlines report Israeli strikes killing at least four Palestinians in Gaza, despite a US-pressured agreement allowing limited foreign peacekeepers, while a storm flooded tent camps. It also covers settler attacks on churches in Aboud and Taybeh.",
+        "A UN report found reasonable grounds that Israel committed war crimes during its March to June invasion of Lebanon, and that Hezbollah also did. In the US, the House passed a bill to compel release of more Epstein files, 419 to 4, and Trump approved F-35 sales to Turkey."
+      ],
+      "pts": [
+        "UN: reasonable grounds for war crimes in Lebanon invasion",
+        "House voted 419-4 on Epstein files bill",
+        "F-35 sale to Turkey approved"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/2/headlines",
+      "min": 5,
+      "img": "img/2026-12-03/s26.jpg",
+      "published": "2026-12-02"
+    }
+  ]
+}
