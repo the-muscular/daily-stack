@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T08:07:49.777694+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Ray Gunn: Brad Bird's retro-noir animation lands",
+      "why": "Animation and noir in one, from a Pixar veteran",
+      "sum": [
+        "Brad Bird returns to animation with Ray Gunn, a hardboiled noir set in Metropia, a retrofuturist city of chrome cars, holographic ads and uneasy human-alien relations. Sam Rockwell voices a down-on-his-luck private eye, with Tom Waits as his alien partner.",
+        "Hired to photograph a pop star's suspected cheating, the detective stumbles into a conspiracy. Little White Lies praises the sharp, grown-up script, the energetic set pieces and the swipes at corporate greed, calling it a likely awards contender and a rival to classic Pixar."
+      ],
+      "pts": [
+        "Voice cast: Sam Rockwell and Tom Waits",
+        "Reviewer sees awards potential",
+        "Scores 4 / 5 / 4 across anticipation, enjoyment and retrospect"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/ray-gunn",
+      "min": 4,
+      "q": "Ray Gunn",
+      "score": "5/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-05/s01.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Magellan: Lav Diaz's near-three-hour colonial study",
+      "why": "Demanding festival cinema with a strong verdict",
+      "sum": [
+        "Lav Diaz's Magellan follows the 16th-century Portuguese explorer, played by Gael Garcia Bernal, in a long historical drama that treats colonialism as something close to inevitable. It opens with an Indigenous woman startled by a white man at a stream, then moves to the aftermath of conquest in Malacca.",
+        "Diaz skips most of the action, cutting abruptly to brutal acts with murky motives, and shows the sea voyage as bright and stagnant rather than heroic. Magellan stays opaque on purpose. The reviewer calls it a powerful template for anti-colonial filmmaking."
+      ],
+      "pts": [
+        "Gael Garcia Bernal stars",
+        "Heroic-explorer story deliberately refused",
+        "Scores 4 / 5 / 5 at Little White Lies"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/magellan",
+      "min": 4,
+      "q": "Magellan",
+      "score": "5/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "I See Buildings Fall Like Lightning: Clio Barnard on friendship",
+      "why": "British social realism, well reviewed",
+      "sum": [
+        "Clio Barnard adapts Keiran Goddard's novel about five Birmingham friends, now in their late twenties and thirties, whose bond strains as their lives diverge. One struggles with gig work, another feels torn between his roots and a wealthy London life, a third follows his father into a housing project, and one still deals drugs.",
+        "Little White Lies finds warmth and humour amid hardship, with room for every character. It calls the film a tender, hard-hitting drama that respects working-class life without sensationalising it."
+      ],
+      "pts": [
+        "Based on a 2025 novel",
+        "Directed by Clio Barnard",
+        "Scores 4 / 4 / 4"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/i-see-buildings-fall-like-lightning",
+      "min": 4,
+      "q": "I See Buildings Fall Like Lightning",
+      "score": "4/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-05/s03.jpg",
+      "published": "2026-12-03"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "David Fincher on The Further Mis-Adventures of Cliff Booth",
+      "why": "Director talk on a hotly awaited Pitt film",
+      "sum": [
+        "Fincher talks about directing the Once Upon a Time in Hollywood spin-off, written by Quentin Tarantino and starring Brad Pitt. He says the film is a condensed version of a much longer script, shaped by what Tarantino wrote, what Pitt wanted and what he felt was essential.",
+        "He also contrasts TV's episodic economics with cinema, discusses Warren Beatty's Shampoo, and argues that Hollywood's drive for comfortable, predictable entertainment drains stories of tension. Marketing, casting and the film's montages come up too."
+      ],
+      "pts": [
+        "Tarantino script, Brad Pitt lead",
+        "Condensed from a much longer script",
+        "Fincher critiques comfort-first studio filmmaking"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/interviews/david-fincher-cliff-booth",
+      "min": 8,
+      "q": "The Further Mis-Adventures of Cliff Booth",
+      "img": "img/2026-12-05/s04.jpg",
+      "published": "2026-11-27"
+    },
+    {
+      "t": "movies",
+      "kind": "In cinemas",
+      "h": "Godzilla Minus Zero returns in black and white",
+      "why": "Monster-movie event with a new look",
+      "sum": [
+        "Toho's Godzilla Minus Zero comes back to cinemas on 11 December in a monochrome version meant to recall the 1950s originals. Anime Limited handles the UK and Ireland, GKids North America. Director Takashi Yamazaki supervised the remaster.",
+        "The film has passed $120m worldwide, Toho's biggest Japanese Godzilla title. On the awards trail, its producer, sound designer and VFX artist discussed the challenges of the story-led sequel, including King Ghidorah, and rejected generative AI as a substitute for craft."
+      ],
+      "pts": [
+        "Black-and-white re-release from 11 December",
+        "Over $120m worldwide",
+        "Team rejects generative AI"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/godzilla-minus-zero-set-for-black-and-white-re-release-as-team-talk-sequel-challenges-and-rejecting-ai/5223004.article",
+      "min": 3,
+      "q": "Godzilla Minus Zero",
+      "img": "img/2026-12-05/s05.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Zoma to open the 2027 Berlinale",
+      "why": "Early look at 2027's festival season",
+      "sum": [
+        "Alireza Golafshan's courtroom drama Zoma, starring Leonie Benesch, will open the 2027 Berlin International Film Festival on 10 February as an out-of-competition Special Gala. It opens in German cinemas the same day.",
+        "A young lawyer defends a mother whose son died by suicide after therapy with an AI app called Zoma, until the AI itself asks to testify. Barbara Sukowa, Tobias Moretti and Tom Schilling also star; Studiocanal handles worldwide sales."
+      ],
+      "pts": [
+        "Opens Berlinale on 10 February 2027",
+        "Leonie Benesch leads",
+        "AI-therapy courtroom premise"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/berlinale-selects-opening-film-for-2027-festival/5222982.article",
+      "min": 3,
+      "q": "Zoma",
+      "img": "img/2026-12-05/s06.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "National Board of Review names Project Hail Mary best film",
+      "why": "Awards-season frontrunners emerge",
+      "sum": [
+        "The National Board of Review gave Project Hail Mary best film of 2026, plus directing for Phil Lord and Christopher Miller and adapted screenplay for Drew Goddard.",
+        "Wild Horse Nine also took three: John Malkovich for actor, Steve Buscemi for supporting actor and Martin McDonagh for original screenplay. Sandra Huller won best actress for Rose, Scarlett Johansson supporting actress for Paper Tiger, and Minotaur best international film."
+      ],
+      "pts": [
+        "Project Hail Mary: three awards",
+        "Wild Horse Nine: three awards",
+        "Gala set for January in New York"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/project-hail-mary-wins-three-nbr-awards-including-best-film/5223019.article",
+      "min": 3,
+      "q": "Project Hail Mary",
+      "img": "img/2026-12-05/s07.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Damon Albarn scores Guadagnino's AI-boom film Artificial",
+      "why": "Britpop-era indie royalty returns with new songs",
+      "sum": [
+        "Blur and Gorillaz frontman Damon Albarn has written the soundtrack to Luca Guadagnino's Artificial, a film about the AI boom in which Andrew Garfield plays Sam Altman. Amazon dropped the project, but it is still getting a theatrical run.",
+        "The album has eleven vocal songs, with guests including Tricky and Georgia Ellery, and Albarn sings from the viewpoint of Ilya Sutskever. The soundtrack lands January 15 on Milan; the film opens in limited release at Christmas."
+      ],
+      "pts": [
+        "Soundtrack out January 15 on Milan",
+        "Guests include Tricky and Georgia Ellery",
+        "Film opens limited at Christmas, wide in January"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://www.stereogum.com/2526068/damon-albarn-announces-artificial-soundtrack-shares-new-songs/music",
+      "min": 3,
+      "q": "Damon Albarn Artificial soundtrack",
+      "img": "img/2026-12-05/s09.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Everything But The Girl share noir bolero \"Scala\"",
+      "why": "Moody, literate indie-pop",
+      "sum": [
+        "Tracey Thorn and Ben Watt have released \"Scala\", the second taste of their album Blue Reservoir, due February 19 on Buzzin' Fly/Virgin. Thorn says it follows two suburban teenagers in the early 1980s who drift into the old Scala cinema in Kings Cross.",
+        "Watt calls it a noir-tinged Cuban bolero with a distorted guitar solo, fitting the album's Latin thread and late-night mood. It follows lead single \"Young And Dumb\" from about a month ago."
+      ],
+      "pts": [
+        "Album Blue Reservoir out February 19",
+        "Noir-tinged bolero with a fuzzy guitar solo",
+        "Follows single \"Young And Dumb\""
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://www.stereogum.com/2526236/everything-but-the-girl-scala/music",
+      "min": 2,
+      "q": "Everything But The Girl Scala",
+      "img": "img/2026-12-05/s10.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Best Fit ranks the best albums of 2026",
+      "why": "Indie-leaning year-end list to mine for listening",
+      "sum": [
+        "The Line of Best Fit has published its year-end ranking of 2026 albums, counting down from the bottom. Entries visible in the lower reaches include Tara Clerkin Trio's Somewhere Good at 8, Cameron Winter's Live at Carnegie Hall at 9, Amanda Bergman at 10 and Olivia Rodrigo at 11.",
+        "The list mixes hushed singer-songwriters, handmade genre-shifting records and anthemic pop, and the page was too long to read to the very top, so the number one pick is not confirmed here."
+      ],
+      "pts": [
+        "Tara Clerkin Trio ranked 8",
+        "Cameron Winter live album ranked 9",
+        "Olivia Rodrigo ranked 11"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "min": 12,
+      "img": "img/2026-12-05/s11.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Vancouver punk band PISS on a debut shaped by trauma",
+      "why": "Raw, politically charged guitar music",
+      "sum": [
+        "PISS, a Vancouver punk band fronted by Taylor Zantingh, has put out a debut album drawn from her experiences of sexual violence. She says she is exhausted but committed, and hopes her work becomes unnecessary as culture changes.",
+        "Her bandmates shield her from harassment on stage, and shows come with trigger warnings, free earplugs and overdose-prevention kits in the DIY activist tradition. She admits performing no longer brings joy, but continues on her own terms."
+      ],
+      "pts": [
+        "Debut album from Vancouver punk band",
+        "Shows offer earplugs and overdose-prevention kits",
+        "Zantingh says touring no longer feels joyful"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/features/interviews/piss-reckoning-with-humility",
+      "min": 8,
+      "q": "PISS band debut album",
+      "img": "img/2026-12-05/s12.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Ruti on quitting, The Voice and a guitar-led comeback",
+      "why": "Confessional singer-songwriter on the rise",
+      "sum": [
+        "Singer-songwriter Ruti traces a path from a school talent show to winning The Voice in 2018, followed by years of label changes and self-doubt. A breakdown on Christmas Eve 2024 nearly ended it, but they kept going and returned to basics.",
+        "Their EP Maybe I Got It Wrong is built on guitar and voice. Ruti wants listeners to feel less alone and is finishing a debut album about their twenties."
+      ],
+      "pts": [
+        "EP: Maybe I Got It Wrong",
+        "Debut album about their twenties in progress",
+        "Nearly quit after a 2024 breakdown"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/features/interviews/ruti-on-the-rise",
+      "min": 7,
+      "q": "Ruti Maybe I Got It Wrong",
+      "img": "img/2026-12-05/s13.jpg",
+      "published": "2026-12-03"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Lafa Pratomo teams with Hindia and Banda Neira",
+      "why": "Indonesian indie supergroup moment",
+      "sum": [
+        "Lafa Pratomo released \"Sampaikan ke Kawan\" on December 1 via KithLabo, featuring Hindia and Banda Neira. The song reflects on national fatigue and how people can keep moving without neglecting their own wellbeing.",
+        "The collaboration began when Baskara Putra suggested Banda Neira as Hindia's partner. They swapped personal stories at Syaip Studio in Jakarta before writing, Banda Neira began on piano instead of acoustic guitar, and producer Otta Tarrega shaped the arrangement. It joins six tracks on the mini album Garis Tegak."
+      ],
+      "pts": [
+        "Single out December 1 on KithLabo",
+        "Part of mini album Garis Tegak",
+        "Produced with Otta Tarrega"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/lafa-pratomo-gandeng-hindia-dan-banda-neira-dalam-singel-sampaikan-ke-kawan/",
+      "min": 4,
+      "q": "Lafa Pratomo Hindia Banda Neira Sampaikan ke Kawan",
+      "img": "img/2026-12-05/s14.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Slank's Bimbim releases debut solo album Generasi Rubah",
+      "why": "Indonesian rock veteran steps out solo",
+      "sum": [
+        "After 43 years with Slank, drummer Bimbim has released his first solo album, Generasi Rubah, on December 1. The seven tracks take the fox as a symbol of independence and resilience, mixing rock, blues and ballads with plain, everyday lyrics.",
+        "Songs cover personal memories, including a tribute to his late mother, as well as social and national concerns. He wrote, arranged, played, sang and produced nearly everything himself, with younger collaborators handling production, art, video and promotion."
+      ],
+      "pts": [
+        "Seven tracks, released December 1",
+        "Tribute to his late mother",
+        "Largely self-written and produced"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/bimbim-jelajahi-sisi-personal-lewat-album-solo-perdana-generasi-rubah/",
+      "min": 4,
+      "q": "Bimbim Generasi Rubah",
+      "img": "img/2026-12-05/s15.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Best Fit's New Music Discovery playlist, 4 December",
+      "why": "Easy way to find new indie and alt-rock",
+      "sum": [
+        "The Line of Best Fit's weekly playlist of emerging acts is led by Sterling Gavinski, gianna, The Healing Power of Horses, Saltmother, Vera Sacra and iyrn. It runs to eighteen tracks drawn from the past week's releases.",
+        "Other picks include HoundBack, Mouth Ulcers, Hex Girlfriend and Honey I'm Home. It is also on Spotify, YouTube and Qobuz, and the editors urge supporting artists through Bandcamp and merch."
+      ],
+      "pts": [
+        "18 tracks of emerging artists",
+        "Lead picks: Sterling Gavinski, gianna, Saltmother",
+        "Available on Spotify, YouTube and Qobuz"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/news/new-music-discovery-playlist-sterling-gavinski-giana-the-healing-power-of-horses-saltmother-vera-sacra",
+      "min": 3,
+      "img": "img/2026-12-05/s16.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Martine Rose and Nike return with the MR Trax SP, in black and fluorescent Volt",
+      "why": "Loud neon sneaker with an off-kilter, tomboy-friendly silhouette",
+      "sum": [
+        "Martine Rose and Nike have followed their earlier work with a new lifestyle trainer, the MR Trax SP. It borrows from two archive Nike running spikes, a 2005 track pike and a 2008 Air Structure Triax, and turns sprint tech into an everyday shoe.",
+        "The shape has an extended toe box, layered panels, a minimal exposed sole and a hidden internal midsole. It comes in a dress-shoe-style black and a bright fluorescent Volt. It is on sale now, only through Martine Rose's own site."
+      ],
+      "pts": [
+        "Two colourways: black and fluorescent Volt",
+        "Based on archive Nike track spikes",
+        "Sold exclusively on Martine Rose's website"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/nike-martine-rose-mr-trax-sp-sneaker-shox-release-date-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-05/s17.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Dr. Martens and LABRUM launch their first boot and loafer collab",
+      "why": "Rock-rooted boots with a craft, niche-label twist",
+      "sum": [
+        "London label LABRUM, founded by Sierra Leonean-British designer Foday Dumbuya, has made its first footwear collaboration with Dr. Martens. It is the fourth release in the brand's Statements in Craft series.",
+        "Two Made in England styles are included: the 1460 boot and the Delapre loafer, both in chestnut oiled leather that darkens with wear. The vamps carry a flower appliqué, and the boot adds lace charms inspired by Sierra Leonean guardian figures plus the usual yellow stitching. Both are available now."
+      ],
+      "pts": [
+        "1460 boot and Delapre loafer, made in England",
+        "Flower appliqué and charm lace details",
+        "On sale now via Dr. Martens and LABRUM"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/dr-martens-labrum-collaboration-1460-boot-delapre-loafer-west-africa-info-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-05/s18.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Guide",
+      "h": "November's biggest fashion collabs, from Palace x Burberry to Chopova Lowena x Dr. Martens",
+      "why": "A quick catch-up on rock-edged and playful collabs",
+      "sum": [
+        "Dazed rounds up the month's most talked-about team-ups. Palace x Burberry was a surprise ten-piece capsule at one London store that sold out in about half an hour. Vaquera x Supreme and an Elliott Smith x Supreme collection split opinion online.",
+        "Footwear picks include Dr. Martens x Chopova Lowena, three punky styles shown at London Fashion Week with Amyl and the Sniffers' Amy Taylor in the campaign. Carhartt WIP x Nike Air Max Goadome Low, Maharishi x Sorel and Barbour x Paraboot also make the list."
+      ],
+      "pts": [
+        "Palace x Burberry sold out in roughly 30 minutes",
+        "Dr. Martens x Chopova Lowena is the punk-fairytale pick",
+        "Carhartt WIP x Nike Goadome comes in three colourways"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71446/1/these-were-the-biggest-fashion-collaborations-of-november",
+      "min": 4,
+      "img": "img/2026-12-05/s19.jpg",
+      "published": "2026-12-01"
+    },
+    {
+      "t": "fashion",
+      "kind": "News",
+      "h": "Fakemink fronts Stone Island; Dazed's fashion news roundup",
+      "why": "Colour-changing outerwear and playful collabs in one read",
+      "sum": [
+        "Dazed profiles rapper Fakemink, now the face of a Stone Island campaign in a jacket that shifts between three colours with temperature. He has already walked for Gucci and fronted a Supreme campaign.",
+        "The same piece rounds up the week: GCDS's Pokemon 30th-anniversary collab, Valentino's holiday bag capsule, Diesel's pre-fall 2027 denim collection, Onitsuka Tiger's new London store and the Martine Rose x Nike trainer."
+      ],
+      "pts": [
+        "Stone Island 3-Phase Reactive jacket changes colour",
+        "GCDS x Pokemon collab for the 30th anniversary",
+        "Diesel pre-fall 2027 focuses on denim"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+      "min": 4,
+      "img": "img/2026-12-05/s20.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "ERL adds Sand and Oreo canvas Vamps to its footwear line",
+      "why": "Casual, niche label slip-on-style shoe",
+      "sum": [
+        "Eli Russell Linnetz's label ERL has released two new colourways of its Canvas Vamps shoe, named Sand and Oreo. The Venice Beach brand keeps its relaxed California feel with textured canvas uppers.",
+        "Sizes run 6 to 14 and the price is 455 US dollars. They launched on 3 December on the ERL store and in its shops."
+      ],
+      "pts": [
+        "Sand and Oreo colourways",
+        "455 USD, sizes 6-14",
+        "Launched 3 Dec on erl.store"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/erl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info",
+      "min": 2,
+      "img": "img/2026-12-05/s21.jpg",
+      "published": "2026-12-03"
+    },
+    {
+      "t": "fashion",
+      "kind": "Guide",
+      "h": "This week's drops: Palace holiday, Gyakusou Nike, nonnative x Pendleton",
+      "why": "Weekly drop calendar, with Palace and plaid for casual wear",
+      "sum": [
+        "Hypebeast's first-week-of-December list leads with Palace's holiday range, with parkas, fleeces and camo New Era caps, out 4 and 5 December.",
+        "Nike x Undercover Gyakusou has the Alphafly 4 and Vomero Plus in earthy tones, with a global release on 11 December. Also listed are Dickies x mastermind, nonnative x Pendleton plaid and a BAJOWOO x Comme des Garcons capsule. Most colours are muted rather than bright."
+      ],
+      "pts": [
+        "Palace Holiday 2026 on 4-5 Dec",
+        "Gyakusou Alphafly 4 global release 11 Dec",
+        "nonnative x Pendleton plaid on 5 Dec"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover",
+      "min": 4,
+      "img": "img/2026-12-05/s22.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Prabowo camp pushes regional heads to be chosen by DPRD",
+      "why": "Civil liberties and democratic rights in Indonesia",
+      "sum": [
+        "President Prabowo Subianto, Golkar chair Bahlil Lahadalia and a PBNU figure back selecting governors and regents through regional legislatures rather than direct votes. They say direct elections are costly and fuel vote-buying; Bahlil claimed a regency run costs at least Rp 40-50 billion.",
+        "Constitutional law expert Titi Anggraeni told Magdalene the change would strip voters of direct choice, tie regional leaders to party elites and let deals move behind closed doors. She argues the fix lies in party-funding oversight and enforcing existing campaign rules, and says the cost figures lack a transparent basis."
+      ],
+      "pts": [
+        "Proposal backed by Prabowo, Bahlil and PBNU's Asrorum Niam Sholeh",
+        "Critics say voters lose direct control and accountability shifts to party leaders",
+        "Alternative: police party funding and vote-buying"
+      ],
+      "src": "Magdalene",
+      "site": "magdalene.co",
+      "url": "https://magdalene.co/story/pilkada-dprd-rugikan-masyarakat/",
+      "min": 5,
+      "img": "img/2026-12-05/s23.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Bajo fishing families squeezed by Morowali nickel complex",
+      "why": "Land, environment and extractive conflicts",
+      "sum": [
+        "Project Multatuli visits Bajo communities in Fatufia and Kurisa villages, Morowali, beside the PT IMIP nickel industrial park. Residents describe coal dust in homes, warm discharge that has made the sea murky, and fishing trips that are longer and need about three times the fuel.",
+        "Many families now collect plastic waste or take odd jobs such as cleaning power-plant pipes. Local health officials report mostly respiratory infections but hesitate to link them to coal plants. Advocates point to Presidential Regulation 112/2022, which lets captive coal plants for industry keep expanding, and say requests to revise it have gone unanswered."
+      ],
+      "pts": [
+        "Fishing now costs far more fuel and time",
+        "Health officials report respiratory infections but stop short of attributing cause",
+        "Captive coal plant loophole in Perpres 112/2022 remains"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/mau-dikasih-mati-atau-dikasih-hidup-kisah-kami-di-desa-sentra-nikel-terbesar-indonesia/",
+      "min": 15,
+      "img": "img/2026-12-05/s24.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Indigenous Peoples Bill advances in DPR, but gaps remain",
+      "why": "DPR lawmaking and land rights",
+      "sum": [
+        "The Indigenous Peoples Bill, debated since 2009, has moved forward in the DPR's Legislative Body, where a working committee was formed in February. A civil-society coalition backing the bill welcomes progress, including adoption of its proposal on who grants recognition based on the size of an Indigenous territory.",
+        "The coalition still objects to the draft's 'special services' wording on education, which it says treats communities as remote and ignores their right to run their own schools; about 130 AMAN-affiliated schools lack legal protection. It also wants simpler recognition procedures and an independent national commission, and notes the text may change in talks with the government."
+      ],
+      "pts": [
+        "Working committee formed in February",
+        "Education wording seen as too narrow",
+        "Coalition wants an independent commission"
+      ],
+      "src": "Magdalene",
+      "site": "magdalene.co",
+      "url": "https://magdalene.co/story/ruu-masyarakat-adat-badan-legislasi/",
+      "min": 5,
+      "img": "img/2026-12-05/s25.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Illegal gold mine collapse in Pongkor leaves 13 dead",
+      "why": "Environment, labor safety and state neglect",
+      "sum": [
+        "Heavy rain on 23 November overflowed the Ciseureuh River and flooded an illegal gold mine in the Gunung Butak area of Pongkor, Bogor, trapping 26 miners. Thirteen bodies were recovered, and the search ended on 27 November after experts judged it too risky for rescuers.",
+        "Walhi West Java's director Wahyudin blamed long-running government negligence, saying repeated requests for environmental audits and investigations went unanswered, and that most illegal mines operate without environmental permits or safety procedures."
+      ],
+      "pts": [
+        "26 trapped, 13 recovered dead",
+        "Search halted 27 November on expert advice",
+        "Walhi says warnings were ignored for years"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
+      "min": 6,
+      "img": "img/2026-12-05/s26.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Winter storms flood Gaza's tent camps again",
+      "why": "Gaza humanitarian conditions",
+      "sum": [
+        "Gaza's Government Media Office said 20,000 tents were flooded on Tuesday night, after a storm last month flooded more than 70,000. It says over 1.5 million displaced Palestinians face life-threatening conditions. Six-year-old Samir al-Najjar drowned on 2 December in a rainwater pool at a Khan Younis camp.",
+        "The Health Ministry said rain also flooded hospital facilities because drainage networks were damaged. Families are building barriers from sand, rubble and flour sacks; one school in al-Mawasi used 150 to 170 sand-filled cooking pots. Residents say these defenses fail in heavy rain."
+      ],
+      "pts": [
+        "20,000 tents flooded, per Gaza media office",
+        "Child drowned in Khan Younis camp on 2 December",
+        "Hospitals also flooded, per Health Ministry"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains/",
+      "min": 6,
+      "img": "img/2026-12-05/s27.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Settlers attack West Bank churches as record violence continues",
+      "why": "West Bank settler violence",
+      "sum": [
+        "Mondoweiss reports that on 1 December settlers set fire to the altar of St. George's Church in Taybeh, the West Bank's only fully Christian village, and tried to break into the Latin church in Aboud, burning three cars. No casualties were reported; the attacks came less than a day after an EU delegation visited Taybeh.",
+        "Israeli security data cited by the outlet records over 1,200 settler violence incidents from January to November 2026, the highest in at least five years. A Palestinian Authority commission counts 18 attacks on churches and Christian sites since October 2023. Israeli police and Shin Bet formed a team, but no arrests had been reported."
+      ],
+      "pts": [
+        "Taybeh church altar burned; Aboud church attacked",
+        "1,200+ settler incidents in 11 months (Israeli data)",
+        "No arrests reported as of 1 December"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/",
+      "min": 6,
+      "img": "img/2026-12-05/s28.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "French police detain Andreas Malm ahead of Sorbonne talk",
+      "why": "Crackdowns on Palestine solidarity speech",
+      "sum": [
+        "Democracy Now! reports that Paris police detained Swedish scholar and Palestine solidarity advocate Andreas Malm the day before he was due to speak at Panthéon-Sorbonne University; he remained in custody.",
+        "The arrest comes about a month after the UK barred him from entering to attend a conference featuring Huda Ammori, co-founder of Palestine Action. Malm teaches at Lund University and wrote 'The Destruction of Palestine Is the Destruction of the Earth'."
+      ],
+      "pts": [
+        "Detained in Paris a day before a university talk",
+        "UK refused him entry about a month earlier",
+        "Lund University professor and author"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/4/headlines/french_police_arrest_palestinian_rights_advocate_andreas_malm",
+      "min": 1,
+      "img": "img/2026-12-05/s29.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "US military eyes 500 troops for Israeli-held Rafah in Gaza",
+      "why": "Gaza 'peace plan' and occupation",
+      "sum": [
+        "Democracy Now! reports the US military is considering deploying about 500 international troops into Israeli-controlled parts of Gaza, possibly from late January, under President Trump's Gaza plan.",
+        "The first mission would focus on Rafah and require coordination with Israeli forces already there. Maj. Gen. Jasper Jeffers III called the environment complex and said early tasks would be military, adding he expects little contact with the local population."
+      ],
+      "pts": [
+        "About 500 troops, possibly late January",
+        "Rafah first, alongside the IDF",
+        "Early tasks described as military"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/4/headlines/us_army_set_to_deploy_500_troops_to_gaza_as_part_of_trumps_peace_plan",
+      "min": 1,
+      "img": "img/2026-12-05/s30.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "Texas mosques burned; bomb threat closes North Carolina mosques",
+      "why": "Anti-Muslim violence and community safety",
+      "sum": [
+        "Two mosques in Texas's Rio Grande Valley were heavily damaged in apparent arson attacks on Tuesday. Video reportedly obtained by The New York Times shows someone trying to force entry into one mosque hours before the fire. No arrests have been made.",
+        "On Thursday the Islamic Association of Raleigh, North Carolina, closed its schools and mosques after an email threatened to bomb mosques statewide, according to Democracy Now!."
+      ],
+      "pts": [
+        "Two Texas mosques damaged in apparent arson",
+        "Raleigh mosques and schools closed over a threat",
+        "No arrests so far"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/4/headlines/bomb_threats_target_north_carolina_islamic_association_after_two_mosques_are_burned_in_texas",
+      "min": 1,
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Court acquits Bima activist who exposed drug networks",
+      "why": "Civil liberties and criminalization of activists",
+      "sum": [
+        "Konde profiles Badai NTB (Uswatun Hasanah), a 30-year-old women human rights defender from Bima whose #BongkarBandar campaign named alleged dealers and led to the trial of a former Bima police chief, for whom prosecutors sought life imprisonment.",
+        "She faced death threats, a gun-threat video call and over 26 reports, including a defamation complaint. On 11 November the Raba Bima District Court acquitted her, finding her actions served the public interest. Prosecutors have appealed. She turned down witness protection because it limited her social media work."
+      ],
+      "pts": [
+        "Acquitted 11 November; prosecutors appealed",
+        "Faced threats and criminalization",
+        "Defended by pro bono BERANI coalition lawyers"
+      ],
+      "src": "Konde.co",
+      "site": "konde.co",
+      "url": "https://www.konde.co/2026/12/perjuangan-badai-ntb-bongkar-jaringan-bandar-narkoba-hadapi-kriminalisasi-dan-teror-pistol/",
+      "min": 6,
+      "img": "img/2026-12-05/s32.jpg",
+      "published": "2026-12-03"
+    }
+  ]
+}
