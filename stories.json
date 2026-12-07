@@ -1,137 +1,142 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T08:03:21.976582+07:00",
+  "date": "2026-12-07",
+  "generated": "2026-12-07T09:50:56.773249+07:00",
   "stories": [
     {
       "t": "movies",
-      "kind": "Review",
-      "h": "Behemoth! stars Pedro Pascal as a cellist, but the film meanders",
-      "why": "Pedro Pascal in a new prestige drama",
+      "kind": "Festival",
+      "h": "Clio Barnard's Birmingham drama sweeps the BIFAs",
+      "why": "Awards-season signal for arthouse and indie fans",
       "sum": [
-        "Tony Gilroy's Behemoth! casts Pedro Pascal as Alex Serian, a charming cellist who flees a concert hall after a former lover confronts him, then takes session work on a film score. Flashbacks, colleagues and his rocker brother (Will Arnett) fill the first half, before a past romance gives him purpose and the story turns strange.",
-        "Little White Lies praises Pascal's convincing cello playing and a tense mansion break-in scene, but finds the film muddled. The lead is too simple to be compelling and the ideas about legacy and genius feel silly. The verdict: many big notes, no real tune."
+        "I See Buildings Fall Like Lightning, Clio Barnard's ensemble drama about five childhood friends from Birmingham, was the big winner at the 2026 British Independent Film Awards. It took five prizes, among them Best British Independent Film and Best Director.",
+        "Queen At Sea and Savage House won two each, while Florid's Jonathan Jules took Best Lead Performance. La Bola Negra won Best International Independent Film, and Bill Nighy received an honorary award at the Roundhouse ceremony in London."
       ],
       "pts": [
-        "Directed by Tony Gilroy, 127 minutes, out 4 December",
-        "Praise for Pascal's cello work and one tense set piece",
-        "Criticised for uneven pacing and a thin lead character"
+        "Five wins for I See Buildings Fall Like Lightning",
+        "La Bola Negra named best international indie",
+        "Bill Nighy honoured with the Richard Harris Award"
       ],
-      "src": "Little White Lies",
-      "site": "lwlies.com",
-      "url": "https://www.lwlies.com/reviews/behemoth-2",
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/british-independent-film-awards-unveils-2026-winners/5223102.article",
       "min": 4,
-      "q": "Behemoth!",
-      "score": "3/5",
-      "scoreNote": "Little White Lies (Enjoyment)",
-      "img": "img/2026-12-06/s01.jpg",
-      "published": "2026-12-03"
-    },
-    {
-      "t": "movies",
-      "kind": "News",
-      "h": "Little White Lies names its 30 best films of 2026",
-      "why": "A ready-made watchlist for the year",
-      "sum": [
-        "Little White Lies has published its ranking of the 30 best films released in UK cinemas between February 2026 and January 2027. The list spans documentary, horror, animation and drama.",
-        "Nathan Fielder and Lance Oppenheim's Elizabeth Holmes documentary You Can See Everything takes first place. Lee Chang-dong's Possible Love is second, Ross McElwee's grief film Remake third, and Jane Schoenbrun's horror Teenage Sex and Death at Camp Miasma fourth. The Odyssey, Sirāt and Wildwood also make the cut."
-      ],
-      "pts": [
-        "No. 1 is You Can See Everything",
-        "Lee Chang-dong's Possible Love ranks second",
-        "Mix of documentary, horror, animation and drama"
-      ],
-      "src": "Little White Lies",
-      "site": "lwlies.com",
-      "url": "https://www.lwlies.com/top-ranking/the-30-best-films-of-2026",
-      "min": 6,
-      "q": "You Can See Everything",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "movies",
-      "kind": "Interview",
-      "h": "Mike Leigh on his likely final film, Tender Loving Care",
-      "why": "Auteur cinema and a possible farewell",
-      "sum": [
-        "In a Letterboxd interview, the 83-year-old director looks back over his career and discusses Tender Loving Care, which he has said will probably be his last film. It follows two social care workers and their relationships with families and vulnerable Londoners.",
-        "He explains his rehearsal-based method, where scripts are built through improvisation without the crew present, and notes this is the one film where actors improvised on camera. He also touches on Another Year's four-season shoot and a rejected BBC project."
-      ],
-      "pts": [
-        "Tender Loving Care follows two social care workers",
-        "Actors improvised on camera for one kitchen scene",
-        "Leigh recommends Olmi's The Tree of Wooden Clogs"
-      ],
-      "src": "Letterboxd Journal",
-      "site": "letterboxd.com",
-      "url": "https://letterboxd.com/journal/mike-leigh-career-interview-tender-loving-care/",
-      "min": 8,
-      "q": "Tender Loving Care",
-      "img": "img/2026-12-06/s03.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "movies",
-      "kind": "News",
-      "h": "Letterboxd remembers Sir Michael Caine with 15 performances",
-      "why": "A gateway to classic British film",
-      "sum": [
-        "Letterboxd's Journal marks the death of Sir Michael Caine at 93 with a tribute built from members' reviews of fifteen of his films, from Sleuth and Get Carter to Batman Begins and The Muppet Christmas Carol.",
-        "It recalls his two Oscars, for Hannah and Her Sisters and The Cider House Rules, and reviewers highlight his charm, range and readiness to play unlikeable characters like Alfie. It works as a prompt to revisit or discover his work."
-      ],
-      "pts": [
-        "Tribute drawn from member reviews of 15 films",
-        "Two Oscar wins recalled",
-        "Praised for comic and villainous range"
-      ],
-      "src": "Letterboxd Journal",
-      "site": "letterboxd.com",
-      "url": "https://letterboxd.com/journal/michael-caine-performances-retrospective/",
-      "min": 5,
-      "img": "img/2026-12-06/s04.jpg",
-      "published": "2026-12-03"
+      "q": "I See Buildings Fall Like Lightning",
+      "img": "img/2026-12-07/s01.jpg",
+      "published": "2026-12-06"
     },
     {
       "t": "movies",
       "kind": "Box office",
-      "h": "UK-Ireland cinemas post £93.8m November, ahead of Dunesday",
-      "why": "Where the box office stands before the December blockbusters",
+      "h": "UK cinemas up 10% in November as 'Dunesday' looms",
+      "why": "Big-release box office picture before the holidays",
       "sum": [
-        "UK and Ireland cinemas took £93.8m in November, up 10% on last year though 27% below November 2024. The year to date is nearly £1.2bn, 21% ahead of 2025.",
-        "The Hunger Games: Sunrise On The Reaping led the month with about £23.5m, with Ebenezer second. You Can See Everything reached £6.2m, the second-biggest non-concert documentary there. Attention now turns to Dune: Part Three and Avengers: Doomsday, both opening 18 December."
+        "UK-Ireland box office hit 93.8m pounds in November, up 10% on last year but well below the 2024 peak. The Hunger Games: Sunrise On The Reaping led with about 23.5m, tracking close to Catching Fire.",
+        "A24's documentary You Can See Everything is nearly the second-biggest non-concert documentary ever in the market, and Ramayana: Rise Of A Legend became the top Indian release there. December brings Dune: Part Three and Avengers: Doomsday, both opening on 18 December."
       ],
       "pts": [
-        "November: £93.8m vs £85.2m a year earlier",
-        "Ramayana: Rise Of A Legend is the top Indian film in the territory",
-        "Dune: Part Three and Avengers: Doomsday open 18 December"
+        "November takings 93.8m pounds, up 10% year on year",
+        "Documentary and Indian films posted records",
+        "Dune: Part Three and Avengers: Doomsday both land 18 Dec"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/uk-ireland-box-office-posts-november-year-on-year-increase-ahead-of-dunesday-in-december/5223099.article",
-      "min": 3,
-      "img": "img/2026-12-06/s05.jpg",
+      "min": 4,
+      "q": "The Hunger Games: Sunrise on the Reaping",
+      "img": "img/2026-12-07/s02.jpg",
       "published": "2026-12-04"
     },
     {
       "t": "movies",
-      "kind": "In cinemas",
-      "h": "The Cat In The Hat and Violent Night 2 open the festive season",
-      "why": "What to watch in cinemas this weekend",
+      "kind": "Festival",
+      "h": "The Odyssey sets a Critics Choice nominations record",
+      "why": "Tracks the Nolan and Villeneuve awards race",
       "sum": [
-        "Warner Bros' animated The Cat In The Hat opens in 572 UK-Ireland venues this weekend, and Universal's Violent Night 2 in 522, fewer than the 580 of the 2022 original. Disney's Behemoth! with Pedro Pascal arrives in 315.",
-        "Clio Barnard's Cannes-winning I See Buildings Fall Like Lightning opens in 76 venues. Sony's extended Spider-Man re-release could pass Skyfall on the all-time chart, and André Rieu's Christmas concert has the widest release at 660 sites."
+        "Christopher Nolan's The Odyssey earned 19 nominations at the 32nd Critics Choice Awards, passing the previous record of 18 held by Barbie. Dune: Part Three and La Bola Negra follow with 11 each.",
+        "Best Picture contenders also include Project Hail Mary, Elsinore, I Play Rocky and You Can See Everything. Ray Gunn is up for Animated Feature, and the ceremony airs on 3 January 2027."
       ],
       "pts": [
-        "Cat In The Hat: 572 sites; Violent Night 2: 522",
-        "Behemoth! opens in 315 venues",
-        "Spider-Man re-release may pass Skyfall's £102.8m"
+        "19 nominations is a new all-time record",
+        "Dune: Part Three and La Bola Negra have 11 each",
+        "Ceremony on 3 January 2027"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-the-cat-in-the-hat-violent-night-2-kick-off-festive-season/5223067.article",
-      "min": 3,
-      "q": "The Cat in the Hat",
-      "img": "img/2026-12-06/s06.jpg",
+      "url": "https://www.screendaily.com/news/the-odyssey-sets-critics-choice-nominations-record/5223100.article",
+      "min": 4,
+      "q": "The Odyssey",
+      "img": "img/2026-12-07/s03.jpg",
       "published": "2026-12-04"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Godzilla Minus Zero returns in black and white on 11 December",
+      "why": "Kaiju spectacle in a new monochrome presentation",
+      "sum": [
+        "Godzilla Minus Zero/Minus Color gets a monochrome re-release in cinemas on 11 December, echoing the 1950s originals. The film has passed 120m dollars worldwide, making it Toho's top-grossing Japanese Godzilla film.",
+        "The team re-graded it scene by scene, as was done for the first film's black-and-white version in 2024. The filmmakers also spoke against using AI, and no third film is announced."
+      ],
+      "pts": [
+        "Black-and-white cut in cinemas 11 Dec",
+        "Over 120m dollars worldwide",
+        "Crew rejects AI, no sequel announced"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/godzilla-minus-zero-set-for-black-and-white-re-release-as-team-talk-sequel-challenges-and-rejecting-ai/5223004.article",
+      "min": 4,
+      "q": "Godzilla Minus Zero",
+      "img": "img/2026-12-07/s04.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Ray Gunn is a noir animation 'humdinger'",
+      "why": "Animation with grown-up noir flavour",
+      "sum": [
+        "In the retro-futuristic city of Metropia, a broke private eye named Ray Gunn takes a routine job photographing a pop star's suspected cheating. It spirals into scandal and conspiracy, with an alien assistant alongside him.",
+        "Reviewer David Jenkins loves the sharp adult script, lively set pieces and its jab at corporate wrongdoing, comparing it with classic-era Pixar. He thinks it could be an awards contender."
+      ],
+      "pts": [
+        "Noir-flavoured adult animation",
+        "Praised for script and set pieces",
+        "Seen as a possible awards contender"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/ray-gunn",
+      "min": 4,
+      "q": "Ray Gunn",
+      "score": "5/5",
+      "scoreNote": "Little White Lies (Enjoyment)",
+      "img": "img/2026-12-07/s05.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Lav Diaz's Magellan builds an anti-colonial cinema language",
+      "why": "Demanding world-cinema pick",
+      "sum": [
+        "Lav Diaz's film follows the 16th-century explorer Ferdinand Magellan, played by Gael Garcia Bernal, from the aftermath of the conquest of Malacca toward the Philippines. It is told through abrupt time jumps and violence.",
+        "Esther Rosenfield admires how Diaz keeps the audience from Magellan's inner life, showing a man consumed by colonial violence rather than a hero. She calls it a bold new model for anti-colonial art, though she finds the reversal itself less radical than the method."
+      ],
+      "pts": [
+        "Gael Garcia Bernal stars as Magellan",
+        "Distance from the protagonist is deliberate",
+        "Released 4 December"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/magellan",
+      "min": 4,
+      "q": "Magellan Lav Diaz",
+      "score": "5/5",
+      "scoreNote": "Little White Lies (Enjoyment)",
+      "img": "img/2026-12-07/s06.jpg",
+      "published": "2026-12-02"
     },
     {
       "t": "music",
@@ -150,467 +155,424 @@
     {
       "t": "music",
       "kind": "News",
-      "h": "Stipe and Buck play 'Swan Swan H' for the first time in 21 years",
-      "why": "Alt-rock royalty reunites",
+      "h": "Jadu Heart return with Britpop-flavoured \"That's Life\"",
+      "why": "Dreamy indie with an alt-rock punch",
       "sum": [
-        "Michael Stipe and Peter Buck of R.E.M. performed 'Swan Swan H' at Athens, Georgia's 40 Watt Club on December 4. It was the first time Stipe had sung it since 2005.",
-        "The night celebrated the 40th-anniversary restoration of the documentary Athens, GA: Inside/Out. Buck also joined a tribute to Dexter Romweber, covering an Everly Brothers song. Stipe has reunited with old bandmates on several occasions since 2024 and has said his debut solo album arrives in 2027."
+        "London duo Jadu Heart have shared their first single in over a year, following their 2025 album POST HEAVEN. The song is a sweeping, orchestral track with a big drumbeat that recalls late-1990s Britpop.",
+        "It reworks a 1968 song by Hungarian rock band Omega, with permission from the original writers. The band recently previewed 11 new songs live in East London, hinting that a new record is on its way, and spring tour dates across the UK and Europe are listed."
       ],
       "pts": [
-        "First performance of the song by Stipe since 2005",
-        "Part of the Athens, GA: Inside/Out anniversary event",
-        "Stipe's solo debut expected in 2027"
+        "Adapted from a 1968 Omega song",
+        "Likely more new material soon",
+        "Spring UK and Europe tour dates"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2528213/jadu-heart-thats-life/music",
+      "min": 3,
+      "q": "Jadu Heart That's Life",
+      "img": "img/2026-12-07/s08.jpg",
+      "published": "2026-12-06"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Phoebe Bridgers on the bettor who won big on her album sales",
+      "why": "Indie favourite Phoebe Bridgers in the news",
+      "sum": [
+        "Phoebe Bridgers has responded to a Kalshi trader who reportedly made over $30,000 betting that her album Lost Weekend would sell more than 110,000 copies in its first week. Prediction markets had expected far fewer. The story came out via PJ Vogt's podcast Search Engine.",
+        "Bridgers called such betting predatory, citing people close to her harmed by gambling, and joked he could work in label publicity. She hinted without proof that insiders might have seen early sales numbers, while her indie label's president said they don't use prediction markets."
+      ],
+      "pts": [
+        "Bet paid off on 110,000 first-week sales",
+        "Bridgers calls the betting predatory",
+        "Labels say they don't use prediction markets"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2527913/phoebe-bridgers-weighs-in-on-kalshi-trader-who-made-30k-betting-on-her-album-sales/news",
+      "min": 3,
+      "q": "Phoebe Bridgers Lost Weekend",
+      "img": "img/2026-12-07/s09.jpg",
+      "published": "2026-12-06"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Stipe and Buck play R.E.M.'s \"Swan Swan H\" for first time in 21 years",
+      "why": "Alt-rock royalty reunites on stage",
+      "sum": [
+        "Michael Stipe and Peter Buck performed \"Swan Swan H\" at the 40 Watt Club in Athens, Georgia, on December 4. It was part of a 40th-anniversary event for the restored documentary Athens, GA: Inside/Out. Stipe hadn't sung the song since 2005.",
+        "Buck also joined a tribute to Dexter Romweber with an Everly Brothers cover. The piece places this among Stipe's recent one-off appearances with former bandmates and notes his debut solo album is expected in 2027."
+      ],
+      "pts": [
+        "Played Dec 4 in Athens, Georgia",
+        "Stipe's solo debut expected 2027"
       ],
       "src": "Stereogum",
       "site": "stereogum.com",
       "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news",
       "min": 2,
       "q": "R.E.M. Swan Swan H",
-      "img": "img/2026-12-06/s08.jpg",
+      "img": "img/2026-12-07/s10.jpg",
       "published": "2026-12-05"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "Artists pull out of Pioneer Works after Palantir party",
-      "why": "Indie scene politics",
+      "h": "Osees and Dynasty Handbag cover the Stooges' \"Loose\"",
+      "why": "Raw garage and proto-punk energy",
       "sum": [
-        "Brooklyn arts nonprofit Pioneer Works hosted a December 3 holiday party for Palantir, and the backlash was swift. Residents ended shows early, Son Lux cancelled its December dates, and more than 30 artists, vendors and publications withdrew. The Press Play book fair was cancelled.",
-        "The venue apologised, saying it should not have taken the booking, and promised a corporate rental policy by January 15. A security guard was also charged with misdemeanor assault on a photojournalist at the event."
+        "Garage-psych band Osees teamed up with performance artist Dynasty Handbag to cover \"Loose\" from The Stooges' 1970 album Fun House. It was recorded live at the Teragram Ballroom in Los Angeles.",
+        "It is a Bandcamp-exclusive holiday flexi disc, with all proceeds going to the Downtown Women's Center of Los Angeles. Osees also announced a North American tour beginning in August."
       ],
       "pts": [
-        "Son Lux and 30+ others withdrew",
-        "Venue apologised and promised a rental policy by Jan 15",
-        "Guard charged over assault on a reporter"
+        "Live recording, Bandcamp exclusive",
+        "Proceeds go to a LA women's housing charity",
+        "North American tour starts in August"
       ],
       "src": "Stereogum",
       "site": "stereogum.com",
-      "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news",
-      "min": 3,
-      "img": "img/2026-12-06/s09.jpg",
-      "published": "2026-12-05"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "YouTube stops subscription payouts on fully AI-made music",
-      "why": "Industry shift on AI music",
-      "sum": [
-        "YouTube will no longer pay out subscription revenue on tracks made entirely by AI, aiming to curb a flood of low-effort songs. Such tracks can still earn ad money if they meet other monetization rules.",
-        "It also adds an opt-in tool for artists to flag deceptive imitations of their singing voices for removal. The move follows Tidal's AI music ban last month, and Universal Music Group welcomed the changes."
-      ],
-      "pts": [
-        "AI-only tracks excluded from subscription payouts",
-        "New voice-imitation flagging tool for artists",
-        "Follows Tidal's ban a month ago"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2526673/youtube-demonetizes-ai-music/news",
+      "url": "https://stereogum.com/2526161/osees-dynasty-handbag-loose-the-stooges-cover/music",
       "min": 2,
-      "img": "img/2026-12-06/s10.jpg",
-      "published": "2026-12-05"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Best Fit's New Music Discovery playlist: Sterling Gavinski, The Healing Power of Horses and more",
-      "why": "Fresh indie finds",
-      "sum": [
-        "The Line of Best Fit's early-December discovery playlist gathers eighteen fresh tracks from the past week, led by Sterling Gavinski, gianna, The Healing Power of Horses, Saltmother, Vera Sacra and iyrn.",
-        "The focus is on under-the-radar newcomers rather than big names. It streams on Spotify, YouTube and Qobuz, and readers are nudged to support artists via Bandcamp or merch."
-      ],
-      "pts": [
-        "Eighteen new tracks from the past week",
-        "Includes HoundBack and Honey I'm Home",
-        "Streams on Spotify, YouTube, Qobuz"
-      ],
-      "src": "The Line of Best Fit",
-      "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/news/new-music-discovery-playlist-sterling-gavinski-giana-the-healing-power-of-horses-saltmother-vera-sacra",
-      "min": 3,
-      "img": "img/2026-12-06/s11.jpg",
+      "q": "Osees Dynasty Handbag Loose",
+      "img": "img/2026-12-07/s11.jpg",
       "published": "2026-12-04"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "Bimbim of Slank releases debut solo album Generasi Rubah",
-      "why": "Indonesian rock",
+      "h": "Everything But The Girl share \"Scala\" from Blue Reservoir",
+      "why": "Moody, left-field pop for indie ears",
       "sum": [
-        "After 43 years with Slank, Bimbim released his first solo album, Generasi Rubah, on December 1. The title draws on the lone fox as a symbol of self-reliance, and its seven tracks cover his roles as musician, son, husband, father and critical citizen.",
-        "It blends rock, blues and ballads. Bimbim wrote, arranged, played and produced nearly everything himself, with younger creatives handling visuals and promotion. 'Mama Hidup Kembali' honours his late mother."
+        "Everything But The Girl, the duo of Tracey Thorn and Ben Watt, released \"Scala,\" a new track from their album Blue Reservoir, due February 19. It follows the earlier single \"Young And Dumb.\"",
+        "The song follows two suburban teenagers in early-1980s London who end up at an old Kings Cross cinema. Watt calls it a noir, Cuban-style bolero with a distorted guitar solo, reflecting the album's Latin influence and late-night mood."
       ],
       "pts": [
-        "Seven-track solo debut, out December 1",
-        "Rock, blues and ballad mix",
-        "Mostly a one-man-band effort"
+        "Blue Reservoir due Feb 19",
+        "Noir bolero with distorted guitar solo"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2526236/everything-but-the-girl-scala/music",
+      "min": 2,
+      "q": "Everything But The Girl Scala",
+      "img": "img/2026-12-07/s12.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "M. Ward unearths unreleased \"Soldier's Beach\" on a 7-inch",
+      "why": "Indie-folk deep cut from a favourite era",
+      "sum": [
+        "Marking the 20th anniversary of his breakthrough Post-War, M. Ward is getting a limited 7-inch picture disc from Merge Records. It pairs \"Chinese Translation\" with \"Soldier's Beach,\" an unreleased song from the same era.",
+        "Only 300 copies will be pressed worldwide. The artwork comes from animator Joel Trussell's video for \"Chinese Translation,\" and the article includes a stream of the B-side."
+      ],
+      "pts": [
+        "Only 300 copies worldwide",
+        "B-side is previously unreleased"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2526162/m-ward-soldiers-beach/music",
+      "min": 2,
+      "q": "M. Ward Soldier's Beach",
+      "img": "img/2026-12-07/s13.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Slank's Bimbim releases first solo album, Generasi Rubah",
+      "why": "Indonesian rock veteran goes solo",
+      "sum": [
+        "After 43 years with Slank, Bimbim released his debut solo album Generasi Rubah on December 1. The fox in the title stands for independence and resilience. Its seven songs cover his roles as musician, son, husband, father and critical citizen.",
+        "The sound mixes rock, blues and ballad with plainspoken lyrics. Bimbim wrote, produced, arranged and played everything himself, with younger collaborators on production and visuals. \"Mama Hidup Kembali\" honours his late mother, and a video for \"Desember Lagi\" is out."
+      ],
+      "pts": [
+        "Seven songs, released Dec 1",
+        "Wrote and played everything himself"
       ],
       "src": "Pophariini",
       "site": "pophariini.com",
       "url": "https://pophariini.com/sehidup-semusik/bimbim-jelajahi-sisi-personal-lewat-album-solo-perdana-generasi-rubah/",
       "min": 3,
       "q": "Bimbim Generasi Rubah",
-      "img": "img/2026-12-06/s12.jpg",
+      "img": "img/2026-12-07/s14.jpg",
       "published": "2026-12-04"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "Reality Club's Fathia Izzati launches solo project CHI",
-      "why": "Indonesian indie scene",
+      "h": "Lafa Pratomo teams Hindia and Banda Neira on \"Sampaikan ke Kawan\"",
+      "why": "Indonesian indie collaboration worth a listen",
       "sum": [
-        "Fathia Izzati, vocalist of Reality Club, introduced CHI, a solo project, with the single 'Insane Lately'. The song captures the pull between leaving a relationship that no longer makes her happy and still feeling longing.",
-        "Its arrangement shifts unexpectedly to mirror that inner conflict. The single came out November 27 and the video premiered December 4. She sees CHI as room to experiment with songwriting and production."
+        "Producer Lafa Pratomo released \"Sampaikan ke Kawan\" on December 1 via KithLabo, featuring Hindia and Banda Neira. The song deals with weariness over daily life in Indonesia and how to keep going while caring for yourself.",
+        "It completes the six-song mini-album Garis Tegak, marking Lafa's 12 years as a producer. Banda Neira built the track around piano instead of their usual guitar. The music video arrives December 8."
       ],
       "pts": [
-        "Debut single 'Insane Lately'",
-        "Video premiered December 4",
-        "Follows Reality Club, Portura, Kittendust"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/fathia-izzati-perkenalkan-chi-proyek-solo-yang-diawali-singel-insane-lately/",
-      "min": 3,
-      "q": "CHI Fathia Izzati Insane Lately",
-      "img": "img/2026-12-06/s13.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Lafa Pratomo teams with Hindia and Banda Neira on 'Sampaikan ke Kawan'",
-      "why": "Indonesian indie scene",
-      "sum": [
-        "Producer Lafa Pratomo released 'Sampaikan ke Kawan' with Hindia and Banda Neira on December 1 via KithLabo. The song is about staying in the effort for change without neglecting your own wellbeing, and it completes his six-song mini album Garis Tegak.",
-        "Hindia wrote the first lyric draft, and Banda Neira began with piano rather than their usual acoustic guitar. A music video directed by Yogi Kusuma is due December 8."
-      ],
-      "pts": [
-        "Completes mini album Garis Tegak",
-        "Hindia drafted the lyrics",
-        "Video due December 8"
+        "Completes mini-album Garis Tegak",
+        "Video due Dec 8"
       ],
       "src": "Pophariini",
       "site": "pophariini.com",
       "url": "https://pophariini.com/sehidup-semusik/lafa-pratomo-gandeng-hindia-dan-banda-neira-dalam-singel-sampaikan-ke-kawan/",
       "min": 3,
       "q": "Lafa Pratomo Hindia Banda Neira Sampaikan ke Kawan",
-      "img": "img/2026-12-06/s14.jpg",
-      "published": "2026-12-02"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Nike KD 19 \"Lightning Bolt\" goes loud in green",
-      "why": "A graphic, colorful basketball sneaker that suits a casual tomboy wardrobe",
-      "sum": [
-        "Nike is adding a darker version of Kevin Durant's KD 19 after the white Lightning edition that landed on Black Friday. Green and white lightning strikes run across a near-black upper, with bright lime-volt accents on the angular side panels.",
-        "The rest is kept simple: black laces, KD-branded tongues, a tiny Swoosh by the forefoot and a see-through rubber outsole. It costs $155 and is due in December, with no exact day announced yet."
-      ],
-      "pts": [
-        "Off-Noir base with Stadium Green and Life Lime graphics",
-        "$155, men's sizing, Nike, December 2026",
-        "Follows the white Lightning pair from 27 Nov"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/11/nike-kd-19-lightning-bolt-iz9936-001-first-look-release-info",
-      "min": 3,
-      "img": "img/2026-12-06/s15.jpg",
-      "published": "2026-11-30"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Studio Nicholson x ASICS strips back the HYPERSYNC",
-      "why": "Quiet, wearable niche-label sneaker, and APAC release timing is relevant from Jakarta",
-      "sum": [
-        "London label Studio Nicholson and ASICS are back for a third collaboration, this time on the low-profile HYPERSYNC. It comes in two tonal colorways, Black/Brown and Cream/Cream.",
-        "The upper is soft leather with mesh underlays, plus a stitched lattice appliqué that echoes the ASICS stripes and the duo's first collab. The shape borrows from archival track spikes. It costs 195 pounds and went on sale 4 December through Studio Nicholson and select Dover Street Market stores, with a wider APAC release in mid-December."
-      ],
-      "pts": [
-        "Black/Brown and Cream/Cream, 195 pounds",
-        "Released 4 Dec; APAC follows mid-December",
-        "Leather lattice detail inspired by ASICS stripes"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
-      "min": 3,
-      "img": "img/2026-12-06/s16.jpg",
+      "img": "img/2026-12-07/s15.jpg",
       "published": "2026-12-02"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "Dr. Martens and NEIGHBORHOOD rework the Lowell Moc Toe",
-      "why": "Rock-leaning boots-meets-sneaker footwear from a niche Japanese label",
+      "h": "Dr. Martens x NEIGHBORHOOD reunite on the Lowell Moc Toe",
+      "why": "Rock-influenced, rugged boots from a cult Tokyo label",
       "sum": [
-        "Dr. Martens and Tokyo label NEIGHBORHOOD are teaming up again on an archive-inspired take on the four-eye Lowell Moc Toe shoe. It has a suede upper, a weave-effect vamp and brushed silver top eyelets, sitting on a chunky smoke outsole.",
-        "There are two versions: black suede with black stitching, and savannah tan suede with yellow welt stitching. Both have padded collars, woven laces and dual-branded insoles. No price or release date has been given yet."
+        "Dr. Martens and Tokyo label NEIGHBORHOOD are back together for an archive-inspired four-eye boot called the Lowell Moc Toe. It is built from suede with a woven-look vamp, brushed silver top eyelets and a chunky smoke outsole.",
+        "It comes in black suede with black stitching and savannah tan with Dr. Martens' signature yellow welt. Both have woven laces and dual-branded sock liners, and sell through both brands' online and select physical stores. No price or exact date was given."
       ],
       "pts": [
-        "Black and savannah tan suede",
-        "Silver eyelets and a chunky outsole",
-        "Price and date still unannounced"
+        "Two colorways: black and savannah tan suede",
+        "Padded collar, silver eyelets, tonal stitching",
+        "Release date and price not yet announced"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
       "url": "https://hypebeast.com/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
       "min": 2,
-      "img": "img/2026-12-06/s17.jpg",
+      "img": "img/2026-12-07/s16.jpg",
       "published": "2026-12-02"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "Dr. Martens x LABRUM debut brings West African symbols to the 1460",
-      "why": "A boot with personality and a story, in line with rock-influenced style",
-      "sum": [
-        "Dr. Martens has made its first footwear collaboration with London label LABRUM, founded by Foday Dumbuya, as the fourth release in its Statements in Craft series. It covers the 1460 boot and the Delapre loafer, both made in England in chestnut brown oiled leather.",
-        "Each has an Olokun flower appliqué on the front in burnt red suede and chestnut leather. The boot also gets two sets of laces, copper charm lace tags and yellow welt stitching. Both styles are on sale now through Dr. Martens and LABRUM."
-      ],
-      "pts": [
-        "Made in England, chestnut Grained Oiled leather",
-        "Olokun flower appliqué and copper lace charms",
-        "Available now; price not stated"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/dr-martens-labrum-collaboration-1460-boot-delapre-loafer-west-africa-info-where-to-buy",
-      "min": 3,
-      "img": "img/2026-12-06/s18.jpg",
-      "published": "2026-12-02"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "Lisa Says Gah turns whimsical swans into homeware with Etsy",
-      "why": "Whimsical, colorful niche label, and an easy gift idea",
-      "sum": [
-        "Playful label Lisa Says Gah has launched its first home collection, Etsy Says Gah!, working with three winners of the 2026 Etsy Design Awards. It is sold only on Etsy.",
-        "The line includes crochet swan coasters, a sculptural swan bud vase, a horse cameo mug and a block-printed photo frame, drawing on the label's Pastoral Daze and Swan Dance fall collections. It arrived in time for holiday gifting; no prices were listed."
-      ],
-      "pts": [
-        "First home collection from the label",
-        "Swan coasters, bud vase, horse mug, photo frame",
-        "Etsy-exclusive"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/lisa-says-gah-home-collection-etsy-collaboration",
-      "min": 2,
-      "img": "img/2026-12-06/s19.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "GUESS Jeans and I.AM.GIA put plaid and leopard on sleepwear",
-      "why": "Rock-tinged prints with a playful twist",
-      "sum": [
-        "GUESS Jeans and I.AM.GIA have dropped a limited holiday capsule called I AM GUESS, fronted by Barbara Palvin. It was made with I.AM.GIA founder Alana Pallister and reworks GUESS plaid and leopard prints.",
-        "It is the first sleepwear from I.AM.GIA, made in bamboo fabric: a tank, matching pants and eye mask, a slip, two Christmas styles and bandage pieces. It is available at the GUESS Jeans Los Angeles flagship and online at I.AM.GIA."
-      ],
-      "pts": [
-        "Plaid and leopard rock'n'roll prints",
-        "I.AM.GIA's first sleepwear, bamboo fabric",
-        "Shot by Daniel Sachon; now available"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/guess-jeans-i-am-gia-barbara-palvin-campaign-collaboration-holidays-pajamas-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-06/s20.jpg",
-      "published": "2026-12-04"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "247 by Represent x PUMA releases two Deviate running shoes on 12 Dec",
-      "why": "Sporty sneaker drop this week, though colors are muted",
+      "h": "OTW by Vans x Nettspend Half Cab 33 Decon",
+      "why": "Skate sneaker with camo and a whimsical, DIY feel",
       "sum": [
-        "247 by Represent and PUMA have a new running collab built on the Deviate line. The Deviate Pure NITRO is an all-black daily trainer, while the Deviate NITRO Elite 4 is a carbon-plated racer in Alpine Snow and black.",
-        "An early shopping event ran 2 December at a London clubhouse with a treadmill challenge and run club. The wider launch is 12 December on the Represent and PUMA sites and at select retailers. No price was listed."
+        "Vans' OTW line teams up with artist Nettspend for a patchwork take on the deconstructed Half Cab 33 mid-top. It mixes canvas, pebble leather, ballistic nylon and grey camo ripstop with black suede and faded olive camo.",
+        "Details include an embroidered Half Cab patch, a silver dog tag on the laces, and black, white and pink lace options. It ships in a black checkerboard box, costs $160 and dropped December 3 on vans.com/otw."
       ],
       "pts": [
-        "Pure NITRO in black; Elite 4 in Alpine Snow/Black",
-        "Wider release 12 Dec",
-        "Price not stated"
+        "$160 USD, released Dec 3",
+        "Silver dog tag and three lace colors",
+        "Early Life Crisis art on the footbed"
       ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/11/247-by-represent-puma-running-shoe-collab-deviate-pure-nitro-elite-4-where-to-buy",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
       "min": 2,
-      "img": "img/2026-12-06/s21.jpg",
-      "published": "2026-11-30"
+      "img": "img/2026-12-07/s17.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Studio Nicholson x ASICS HYPERSYNC, third round",
+      "why": "Quiet, wearable sneaker from a label you may like",
+      "sum": [
+        "Studio Nicholson and ASICS are teaming up for the third time, this time on the low-profile HYPERSYNC. The look is pared back: leather upper, mesh underlay and a leather lattice on the sides nodding to ASICS stripes and their first collaboration.",
+        "Two tonal colorways, black/brown and cream/cream, cost 195 GBP. They launched December 4 at Studio Nicholson and select Dover Street Market stores, with a wider Asia-Pacific release in mid-December."
+      ],
+      "pts": [
+        "195 GBP, out Dec 4",
+        "Black/brown and cream/cream",
+        "APAC release mid-December"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+      "min": 2,
+      "img": "img/2026-12-07/s18.jpg",
+      "published": "2026-12-02"
     },
     {
       "t": "fashion",
       "kind": "Guide",
-      "h": "Eight drops this week: Palace, UNDERCOVER x Nike, COMME des GARCONS",
-      "why": "Quick scan of the week's niche streetwear releases",
+      "h": "Eight drops to catch this week, from Palace to GYAKUSOU",
+      "why": "Punky, colorful and sneaker-adjacent drops in one list",
       "sum": [
-        "Hypebeast's weekly roundup covers Palace's Holiday 2026 collection from 4 December and the Nike x UNDERCOVER GYAKUSOU range, including the Alphafly 4 SP at $275 and Vomero Plus SP at $185, with a global release 11 December.",
-        "Also listed are BAJOWOO x COMME des GARCONS in Tokyo, a weber x Titanic capsule, FNL's tracksuits, a Dickies x mastermind WORLD camo capsule and nonnative x Pendleton plaid pieces, released 5 December."
+        "Hypebeast's weekly roundup covers Palace's Holiday collection built around an N2-B parka, and the first Nike x UNDERCOVER GYAKUSOU range since 2021 (Alphafly 4 SP at $275, Vomero Plus SP at $185), which goes global December 11.",
+        "It also lists BAJOWOO x COMME des GARCONS, an 85-piece black capsule covered in pins, studs and zips, on sale in Tokyo until December 20. Others include nonnative x Pendleton plaid, mastermind WORLD x Dickies and Schott x NANGA."
       ],
       "pts": [
-        "Palace Holiday from 4 Dec",
-        "Nike x UNDERCOVER global release 11 Dec",
-        "nonnative x Pendleton plaid out 5 Dec"
+        "GYAKUSOU global release Dec 11",
+        "BAJOWOO x CDG pin-covered capsule runs to Dec 20",
+        "Palace Holiday launched Dec 4"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
       "url": "https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover",
-      "min": 4,
-      "img": "img/2026-12-06/s22.jpg",
+      "min": 5,
+      "img": "img/2026-12-07/s19.jpg",
       "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Joe Freshgoods reveals New Balance 990v3 school-uniform pack",
+      "why": "Colorful, playful sneaker storytelling",
+      "sum": [
+        "Joe Freshgoods and New Balance showed a three-pair 990v3 pack inspired by Chicago public school uniforms, revealed December 1.",
+        "The pairs are Chocolate Milk (brown leather, baby blue), Super Donut (tonal tan suede) and Half a Day (light denim with tan leather toe and backtab). Price, retailers and release date are still to be announced."
+      ],
+      "pts": [
+        "Three colorways, including a denim pair",
+        "Denim 990v3 is the standout",
+        "No price or date yet"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/joe-freshgoods-new-balance-990v3-uniform-clothes-pack-first-look",
+      "min": 2,
+      "img": "img/2026-12-07/s20.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Tekken x Nike Air Max 1 Low Poly \"Combo\" for King",
+      "why": "Whimsical, game-nerd sneaker with loud details",
+      "sum": [
+        "Nike's .SWOOSH and Tekken are releasing two Air Max 1 Low pairs themed on the masked wrestler King. The Combo pair mirrors his Tekken 3 outfit with off-white mesh, blue nubuck, red Swooshes and pixelated leopard-print pony hair.",
+        "Extras include King and Armor King insole art, a paw print on the outsole, a collectible card and matching apparel including a balaclava. It costs $160 and lands December 18 via SNKRS and select retailers."
+      ],
+      "pts": [
+        "$160, December 18 on SNKRS",
+        "Leopard pony hair and paw-print outsole",
+        "Matching Tech set and balaclava"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info",
+      "min": 2,
+      "img": "img/2026-12-07/s21.jpg",
+      "published": "2026-12-01"
     },
     {
       "t": "politics",
       "kind": "Indonesia",
-      "h": "Indigenous Peoples Bill clears DPR committee after 18 years",
-      "why": "Land rights and indigenous struggle in Indonesia",
+      "h": "Palm seedlings appear on burned Jambi peatland",
+      "why": "Land and environment conflicts, accountability for agribusiness",
       "sum": [
-        "On 30 November the DPR's Legislation Body agreed to make the Indigenous Peoples Bill (RUU Masyarakat Adat) a DPR initiative bill. According to Mongabay Indonesia, all eight factions accepted the draft, including PDI Perjuangan and Golkar, which had earlier opposed it. The 62-article text covers recognition procedures, land and resource rights, free prior and informed consent, and protection from lawsuits for communities defending ancestral land.",
-        "AMAN's Rukka Sombolinggi said about 90% of its proposals were accepted, while a civil society coalition warned that the progressive provisions must not be watered down in later talks. A plenary date is not yet set; PKB hopes for passage before Idul Fitri 2027."
+        "Mongabay Indonesia reports that after this year's peat fires in Jambi, young oil palms have turned up on burned land, including inside a forest park where a suspect was detained. Walhi Jambi's satellite analysis counts more than 4,800 hectares burned in Sungai Aur alone, and 65,429 hectares across the province by 2 November.",
+        "Residents and experts tie the fires to canals that dried the peat, and note that restoration wells and canal dams built under the peat agency, dissolved in late 2024, are now largely unmaintained. Civil society groups served notice of a citizen lawsuit against the governor on 16 November."
       ],
       "pts": [
-        "All eight DPR factions backed the draft",
-        "Includes FPIC and protection from criminalisation",
-        "Plenary timing and government deliberation still ahead"
+        "New palm plantations show up on former fire sites, per KKI Warsi imagery",
+        "Canals dug by villagers and companies dried the peat; restoration works neglected",
+        "Walhi Jambi and allies plan a citizen lawsuit against the governor"
       ],
       "src": "Mongabay Indonesia",
       "site": "mongabay.co.id",
-      "url": "https://mongabay.co.id/2026/12/05/menanti-pengesahan-ruu-masyarakat-adat/",
+      "url": "https://mongabay.co.id/2026/12/07/ada-sawit-di-balik-kebakaran-gambut-jambi/",
       "min": 6,
-      "img": "img/2026-12-06/s23.jpg",
+      "img": "img/2026-12-07/s22.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Winter storms flood Gaza displacement camps",
+      "why": "Gaza humanitarian conditions under the ceasefire",
+      "sum": [
+        "Mondoweiss reports that winter storms have flooded displacement camps across Gaza, bringing sewage overflow and disease risk. A six-year-old boy drowned in a rainwater pool in a Khan Younis camp. Gaza's Government Media Office said 20,000 tents flooded in the latest storm, after more than 70,000 in the previous one.",
+        "Families are building sand barriers, rubble walls and drainage channels, and residents say these often fail in heavy rain. Gaza authorities blame Israeli restrictions on shelter materials and damaged infrastructure."
+      ],
+      "pts": [
+        "20,000 tents flooded in the latest storm, per Gaza's media office",
+        "A child drowned in a Khan Younis camp",
+        "Authorities blame Israeli limits on shelter materials"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains/",
+      "min": 5,
+      "img": "img/2026-12-07/s23.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "UN urges aid access as storms hit Gaza",
+      "why": "Ceasefire terms versus conditions on the ground",
+      "sum": [
+        "Al Jazeera reports that UN chief Antonio Guterres urged Israel and Hamas to remove obstacles to aid as storms and flooding hit Gaza, saying Israeli restrictions on essential supplies and equipment severely hamper relief.",
+        "The US-led Board of Peace accused Hamas of exploiting civilians' suffering without offering evidence, while also calling on Israel to let essential materials in. Displaced people are crowded into flood-prone areas, sewage damage has mixed with floodwater, and about 60,000 mobile homes expected under the ceasefire deal have not entered Gaza."
+      ],
+      "pts": [
+        "Guterres blames Israeli restrictions on supplies",
+        "Board of Peace claim against Hamas came without evidence",
+        "About 60,000 promised mobile homes have not entered Gaza"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+      "min": 4,
+      "img": "img/2026-12-07/s24.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Settlers attack two West Bank churches",
+      "why": "West Bank settler violence and impunity",
+      "sum": [
+        "Mondoweiss reports that Israeli settlers set fire to the altar area of St. George church in Taybeh on 1 December and attacked the Latin church in Aboud, burning three cars including the priest's. Residents helped put out the fires and no casualties were reported.",
+        "Villagers describe a campaign that began with the olive harvest. The article cites Israeli security data counting over 1,200 acts of settler violence from January to November 2026. Police formed a special team, but no arrests had been reported."
+      ],
+      "pts": [
+        "Taybeh and Aboud churches attacked the night of 1 December",
+        "1,200+ settler violence acts recorded Jan-Nov 2026, per Israeli data",
+        "No arrests reported at time of writing"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/",
+      "min": 5,
+      "img": "img/2026-12-07/s25.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Drones drop cigarettes and recruitment leaflets over Gaza",
+      "why": "Occupation tactics during the 'ceasefire'",
+      "sum": [
+        "Middle East Eye reports that Israeli quadcopters have dropped cigarettes, lighters and coffee over Gaza along with leaflets urging people to become informants for Israeli intelligence. Crowds gathered, as such goods have been scarce under Israeli entry restrictions.",
+        "Residents called the tactic humiliating, and a Gaza academic described it as psychological warfare. The report adds that days later the same kind of drones dropped explosive-laden boxes on residential buildings."
+      ],
+      "pts": [
+        "Leaflets carried recruitment contacts for an Israeli intelligence officer",
+        "Lighters reportedly sell for 50-100 shekels amid the ban",
+        "Residents and analysts call it psychological manipulation"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/bombs-and-gifts-israeli-drones-turning-gazas-desperation-weapon",
+      "min": 5,
+      "img": "img/2026-12-07/s26.jpg",
       "published": "2026-12-05"
     },
     {
       "t": "politics",
-      "kind": "Investigation",
-      "h": "Life beside Indonesia's biggest nickel hub in Morowali",
-      "why": "Environment and extractive conflicts",
-      "sum": [
-        "Project Multatuli visited villages around the IMIP industrial park in Morowali, Central Sulawesi, run by Bintang Delapan Group and China's Tsingshan. Residents of Bajo fishing communities describe coal dust, noise, warmer and murkier sea water, and having to sail miles farther for a smaller catch. Several say the company never consulted them.",
-        "The piece cites CELIOS data showing roughly twice the rate of respiratory infections in nickel hubs than elsewhere, and WALHI Sulteng counting 20 captive coal plants at IMIP. A civil society coalition's challenge to the rule enabling new captive plants has gone unanswered. IMIP did not reply to the outlet's questions before publication."
-      ],
-      "pts": [
-        "Residents report dust, hot sea water and falling catches",
-        "Captive coal plants at the centre of the complaints",
-        "IMIP had not responded at publication"
-      ],
-      "src": "Project Multatuli",
-      "site": "projectmultatuli.org",
-      "url": "https://projectmultatuli.org/mau-dikasih-mati-atau-dikasih-hidup-kisah-kami-di-desa-sentra-nikel-terbesar-indonesia/",
-      "min": 15,
-      "img": "img/2026-12-06/s24.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "A year after Aceh floods, survivors face eviction from temporary housing",
-      "why": "Government accountability and disaster justice",
-      "sum": [
-        "Project Multatuli challenges President Prabowo's claim during his 11 November Aceh visit that flood recovery was largely done. In North Aceh, where 248 people died in the late-2025 floods, only about 12% of the estimated 9,681 permanent homes needed have been handled, and regional budgets set aside nothing for them in 2026.",
-        "Many survivors still live in cramped temporary units, some built on private land. Landowners are asking for the land back, and some leases end on 26 December, leaving around 30 families in one village at risk. Most households also say they have not received a promised Rp5 million stimulus, according to the report."
-      ],
-      "pts": [
-        "Only 11.93% of North Aceh permanent housing handled",
-        "Some temporary shelters sit on private land with leases ending 26 Dec",
-        "No 2026 regional budget for permanent homes"
-      ],
-      "src": "Project Multatuli",
-      "site": "projectmultatuli.org",
-      "url": "https://projectmultatuli.org/aceh-belum-pulih-setahun-berlalu-penyintas-sulit-ekonomi-terancam-diusir-dari-huntara/",
-      "min": 10,
-      "img": "img/2026-12-06/s25.jpg",
-      "published": "2026-12-02"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Pongkor illegal mine collapse kills 13; Walhi blames official neglect",
-      "why": "Labor safety and environmental neglect",
-      "sum": [
-        "Heavy rain on 23 November flooded an illegal gold mining area at Gunung Pongkor in Bogor, West Java, trapping 26 miners. Thirteen bodies were recovered. On 27 November the SAR office halted the search on advice of a government expert team that judged the risk to rescuers too high.",
-        "Walhi West Java says such incidents recur almost yearly and that nearly all illegal mines there lack environmental documents and safety guidance. It says it has demanded audits and a transparent investigation for three years without response, and warns that continued mining risks landslides and floods downstream."
-      ],
-      "pts": [
-        "26 trapped, 13 recovered dead; search halted 27 Nov",
-        "Walhi says authorities have ignored the mines for years",
-        "Downstream flood and landslide risk flagged"
-      ],
-      "src": "Mongabay Indonesia",
-      "site": "mongabay.co.id",
-      "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
-      "min": 5,
-      "img": "img/2026-12-06/s26.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "politics",
       "kind": "Free Palestine",
-      "h": "Settler attacks on West Bank churches spark global condemnation",
-      "why": "West Bank settler violence and Palestinian voices",
+      "h": "Israeli strike on Gaza City apartment kills six",
+      "why": "Ceasefire violations in Gaza",
       "sum": [
-        "Democracy Now! reports that Israeli settlers vandalised and torched Christian sites in the occupied West Bank, including a church in Taybeh marked with the words \"religious war\" and cars burned in Aboud. Pope Leo XIV condemned the attacks, and the US ambassador called them despicable. Israel said it demolished six outposts near Ramallah and arrested 13 settlers; its foreign minister pledged $300,000 for repairs.",
-        "Rev. Munther Isaac, a Palestinian pastor, called the violence state terrorism and said impunity belongs to the state, not just the settlers. The UN counts over 4,100 settler attacks causing damage or casualties between January 2025 and October 2026."
+        "Middle East Eye's live blog reports an Israeli strike hit a residential building in Gaza City's Sheikh Radwan early on 7 December. Palestinian health officials said six people were killed, including two children, and 12 were wounded; early reports had given at least two dead.",
+        "It came a day after Israel's military said it killed Nafez Sbeih, head of Hamas' armed wing, in a Gaza City strike. Hamas said three of its commanders also died, and funerals were held."
       ],
       "pts": [
-        "Taybeh church set ablaze, Aboud cars burned",
-        "Israel announces demolitions and 13 arrests",
-        "UN: 4,100+ settler attacks since January 2025"
+        "Palestinian officials: six dead, two of them children, 12 injured",
+        "Follows Israel's claimed killing of Hamas armed-wing chief",
+        "Strikes continue despite the October 2025 ceasefire"
       ],
-      "src": "Democracy Now!",
-      "site": "democracynow.org",
-      "url": "https://www.democracynow.org/2026/12/4/west_bank_churches",
-      "min": 14,
-      "published": "2026-12-04"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Gaza hospitals run out of oxygen as fuel dries up",
-      "why": "Gaza humanitarian developments",
-      "sum": [
-        "Gaza's Health Ministry says the WHO halted fuel deliveries to hospitals earlier this week because of funding shortages, which stopped production at the main oxygen plant. Surgeries are limited to emergencies, and doctors warn hospitals can offer only minimal services for another five to six days.",
-        "Al-Shifa's director, Dr. Mohammed Abu Salmiya, warned that some hospitals may shut within a week without direct fuel entry. Palestinian officials blame Israeli restrictions on fuel imports. The report also notes a 5-year-old who drowned in flooded ground and a six-day-old baby who died of cold in a flooded tent as winter storms hit displaced families."
-      ],
-      "pts": [
-        "Oxygen production halted by fuel shortage",
-        "Only emergency surgeries continue",
-        "Winter storms compound the crisis in tents"
-      ],
-      "src": "Democracy Now!",
-      "site": "democracynow.org",
-      "url": "https://www.democracynow.org/2026/12/4/headlines/gaza_hospitals_run_out_of_oxygen_as_fuel_shortage_worsens_healthcare_crisis",
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others",
       "min": 2,
-      "img": "img/2026-12-06/s28.jpg",
-      "published": "2026-12-04"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "French police detain Palestine advocate Andreas Malm in Paris",
-      "why": "Crackdowns on Palestine solidarity",
-      "sum": [
-        "Democracy Now! reports that French police arrested Andreas Malm, the Swedish climate scholar and Lund University professor, in Paris one day before he was due to speak at Panthéon-Sorbonne University. He was still in custody at the time of the report.",
-        "Malm is the author of a book linking the destruction of Palestine to the destruction of the Earth. About a month earlier he was refused entry to the United Kingdom, where he had planned to attend a conference featuring a co-founder of Palestine Action. The story is tagged under academic freedom and freedom of expression."
-      ],
-      "pts": [
-        "Arrested a day before a Sorbonne talk",
-        "Previously barred from entering the UK",
-        "Raises academic freedom concerns"
-      ],
-      "src": "Democracy Now!",
-      "site": "democracynow.org",
-      "url": "https://www.democracynow.org/2026/12/4/headlines/french_police_arrest_palestinian_rights_advocate_andreas_malm",
-      "min": 1,
-      "img": "img/2026-12-06/s29.jpg",
-      "published": "2026-12-04"
+      "published": "2026-12-07"
     }
   ]
 }
