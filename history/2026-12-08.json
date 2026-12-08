@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T07:47:40.251540+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "New York Times buys Letterboxd for $330m",
+      "why": "Letterboxd is where you log and rate films",
+      "sum": [
+        "The New York Times has agreed to acquire Letterboxd, the film-rating and review social network, for $330 million. The seller is Canadian investor Tiny, which took a majority stake in 2023 when the platform was valued at around $60 million. Letterboxd has roughly 35 million monthly users.",
+        "Co-founders Matthew Buchanan and Karl von Randow are staying and will keep working from New Zealand. The site is meant to stay free, the paid tier continues, and the deal should close early next year. It is reportedly the Times' biggest purchase since The Athletic, and it beat A24 to the deal."
+      ],
+      "pts": [
+        "$330m price, closing expected early next year",
+        "Tiny's 2023 entry valued Letterboxd at about $60m",
+        "Founders stay; free tier and paid membership remain"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/the-new-york-times-acquires-letterboxd-in-330m-deal/5223146.article",
+      "min": 3,
+      "img": "img/2026-12-08/s01.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Hunger Games passes $500m; Violent Night 2 opens soft",
+      "why": "Year-end blockbuster race",
+      "sum": [
+        "Lionsgate's The Hunger Games: Sunrise On The Reaping topped the global box office for a third weekend running and crossed half a billion dollars worldwide, reaching $502.3 million, including $267.8 million in North America.",
+        "Universal's Violent Night 2 debuted in fourth place with about $11.7 million across 64 territories, below the first film's start. Sony's expanded re-release of Spider-Man: Brand New Day pushed it past $2.5 billion, and non-English titles from Turkey and India made the top ten. Exhibitors now look to Avengers and Dune in mid-December."
+      ],
+      "pts": [
+        "Hunger Games at $502.3m worldwide",
+        "Violent Night 2 opens to $11.7m, fourth place",
+        "Spider-Man: Brand New Day tops $2.5bn"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-tops-500m-at-global-box-office-as-violent-night-2-makes-soft-start/5223121.article",
+      "min": 3,
+      "q": "The Hunger Games: Sunrise on the Reaping",
+      "img": "img/2026-12-08/s02.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "The Odyssey leads Golden Globe nominations with nine",
+      "why": "Awards season kicks in",
+      "sum": [
+        "Christopher Nolan's The Odyssey heads the Golden Globe nominations with nine, including best drama and best director, tying for third-most nods ever for a film. Spain's La Bola Negra and the comedy The Invite follow with seven each.",
+        "Olivia Wilde earns nominations for both directing and acting in the same film. A24 leads distributors with 18 nominations, while Beef leads television with five. The ceremony is on January 10, hosted by Nikki Glaser, with Sylvester Stallone receiving the Cecil B. DeMille Award."
+      ],
+      "pts": [
+        "The Odyssey: nine nominations",
+        "La Bola Negra and The Invite: seven each",
+        "Ceremony on 10 January"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/the-odyssey-leads-2027-golden-globe-nominations-followed-by-the-invite-la-bola-negra/5223131.article",
+      "min": 3,
+      "q": "The Odyssey",
+      "img": "img/2026-12-08/s03.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Avengers: Doomsday smashes South Korean pre-sale record",
+      "why": "Big December event films",
+      "sum": [
+        "Disney's Avengers: Doomsday has sold over 550,000 advance tickets in South Korea, beating the previous record held by the local sci-fi film Hope. It holds about 64% of advance bookings, far ahead of Dune: Part Three at 24%.",
+        "South Korea gets the film first, on 16 December, two days before its US release. It will play in premium formats such as ScreenX and 4DX, but not IMAX outside China, where IMAX screens go to Dune: Part Three. The bookings come after a weak November for Korean cinemas."
+      ],
+      "pts": [
+        "552,708 pre-sales by 7 December",
+        "Opens in Korea 16 December, US 18 December",
+        "No IMAX outside China"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-breaks-south-korean-pre-sale-record-ahead-of-world-first-premiere/5223122.article",
+      "min": 3,
+      "q": "Avengers: Doomsday",
+      "img": "img/2026-12-08/s04.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "I See Buildings Fall Like Lightning sweeps BIFAs",
+      "why": "British indie awards frontrunner",
+      "sum": [
+        "Clio Barnard's Birmingham-set drama about five childhood friends won five British Independent Film Awards, including best film and best director, plus casting, editing and music supervision. It is her second individual BIFA after The Arbor.",
+        "Queen At Sea, Florid, Effi O Blaenau and Savage House won two prizes each. Bill Nighy received the honorary Richard Harris Award, and Arts Emergency took the Special Jury Prize at the Roundhouse ceremony in London."
+      ],
+      "pts": [
+        "Five wins for Barnard's film",
+        "Four films won two each",
+        "Bill Nighy honoured"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/british-independent-film-awards-unveils-2026-winners/5223102.article",
+      "min": 3,
+      "q": "I See Buildings Fall Like Lightning",
+      "img": "img/2026-12-08/s05.jpg",
+      "published": "2026-12-06"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Ray Gunn: Brad Bird's noir animation is a humdinger",
+      "why": "Animation and noir fans",
+      "sum": [
+        "Brad Bird returns to animation with a retrofuturist noir set in Metropia, where humans and aliens share a city of flying cars and holographic ads. Sam Rockwell voices a struggling private eye whose routine job tailing a pop star's spouse (Scarlett Johansson voices the star) spirals into conspiracy, with Tom Waits as his alien assistant.",
+        "Little White Lies calls it heartfelt and gorgeous, comparable to classic-era Pixar, and a likely awards contender."
+      ],
+      "pts": [
+        "Sharp, character-led dialogue",
+        "Dazzling mid-century-meets-future design",
+        "Uncompromising tone with no pop-culture quips"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/ray-gunn",
+      "min": 4,
+      "q": "Ray Gunn",
+      "score": "5/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-08/s06.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Once Upon a Time in Harlem: a warm Renaissance reunion",
+      "why": "Jazz and history documentary",
+      "sum": [
+        "Begun by William Greaves and finished by his son David decades later, this documentary stages a gathering at Duke Ellington's townhouse. Surviving figures of the Harlem Renaissance, from painters and musicians to journalists and patrons, trade memories of mentors, jazz and the link between art and politics.",
+        "Reviewer Mark Asch finds it a relaxed, anecdote-rich time capsule whose urgency comes from how nearly forgotten many guests were. It opens 11 December."
+      ],
+      "pts": [
+        "House-party format works",
+        "Mutual praise among the subjects",
+        "Scores 4 across all three categories"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/once-upon-a-time-in-harlem",
+      "min": 4,
+      "q": "Once Upon a Time in Harlem",
+      "score": "4/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-08/s07.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "I See Buildings Fall Like Lightning finds joy in hardship",
+      "why": "British social-realist drama",
+      "sum": [
+        "Clio Barnard adapts Keiran Goddard's novel about five Birmingham friends whose lives have drifted apart by their late twenties: a new parent on gig work, a London banker, a man following his father into housing, and Oli, still dealing drugs.",
+        "Little White Lies finds it warm and emotionally powerful, a socially grounded drama that treats working-class life with tenderness rather than gloom, with strong ensemble work."
+      ],
+      "pts": [
+        "Distinct arc for each of the five leads",
+        "Small joys balance precarity",
+        "Unsentimental take on male friendship"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/i-see-buildings-fall-like-lightning",
+      "min": 4,
+      "q": "I See Buildings Fall Like Lightning",
+      "score": "4/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-08/s08.jpg",
+      "published": "2026-12-03"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Jenny Toomey announces Ghostwork, her first solo album in 25 years",
+      "why": "Indie-rock lineage, 90s DC underground",
+      "sum": [
+        "Jenny Toomey, frontwoman of Tsunami and co-founder of Simple Machines, is returning with Ghostwork, her first solo record since 2002's Tempting. It is due March 19 on Teenbeat/Simple Machines.",
+        "She wrote the songs in the 2000s, then shelved them. After rediscovering the demos, she reworked them with producer Nicholas Krgovich and guests including Joseph Shabason, Owen Ashworth and Tsunami's Trip Gray. Lead single \"Antidote\" keeps her 2002 demo vocal over lush new instrumentation."
+      ],
+      "pts": [
+        "Out March 19 via Teenbeat/Simple Machines",
+        "Produced by Nicholas Krgovich",
+        "Lead single: \"Antidote\""
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2529736/tsunamis-jenny-toomey-announces-ghostwork-first-new-solo-album-in-25-years/music",
+      "min": 3,
+      "q": "Jenny Toomey Antidote",
+      "img": "img/2026-12-08/s10.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Downhaul's Gordon M. Phillips drops surprise solo album Here Lies An Idiot",
+      "why": "Lo-fi indie and emo-adjacent guitar bands",
+      "sum": [
+        "Downhaul frontman Gordon M. Phillips has released a solo album without warning. Here Lies An Idiot was recorded at home on a Tascam 424 MKII Portastudio and mixed by Joseph D'Agostino of Empty Country and Cymbals Eat Guitars.",
+        "The lo-fi record circles mortality, a subject Phillips says came easier in song than in conversation. The sparse arrangements leave his nasal voice front and centre, a sharp contrast with Downhaul's more polished sound. It is available now on Bandcamp."
+      ],
+      "pts": [
+        "Surprise release, on Bandcamp now",
+        "Home-recorded on a four-track cassette Portastudio",
+        "Themes of mortality"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2529821/downhauls-gordon-m-phillips-shares-surprise-new-solo-album-here-lies-an-idiot/music",
+      "min": 3,
+      "q": "Gordon M. Phillips Here Lies An Idiot",
+      "img": "img/2026-12-08/s11.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Yo La Tengo's Hanukkah residency brings Julien Baker and Steve Gunn on stage",
+      "why": "Alt-rock institution with indie guests",
+      "sum": [
+        "Yo La Tengo's annual Hanukkah run at Bowery Ballroom opened with Jad Fair, whose brother David recently died, joining the encore after Half Japanese's opening set.",
+        "On Saturday, Julien Baker sang with the band on \"Sugarcube,\" and The Mummies backed five covers. Sunday brought James Mastro and Steve Gunn, who played much of the set, including a Television cover (\"See No Evil\") and a Dylan song."
+      ],
+      "pts": [
+        "Julien Baker joined for \"Sugarcube\"",
+        "Steve Gunn and James Mastro on Sunday",
+        "Covers of Television and Bob Dylan"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2529648/yo-la-tengo-brought-out-julien-baker-for-sugarcube-steve-gunn-for-television-cover-at-hanukkah-residency/news",
+      "min": 3,
+      "q": "Yo La Tengo Julien Baker Sugarcube",
+      "img": "img/2026-12-08/s12.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Music Hall of Williamsburg closes after 19 years with TV On The Radio",
+      "why": "Brooklyn indie and alt-rock history",
+      "sum": [
+        "The Brooklyn venue Music Hall of Williamsburg has shut its doors after 19 years. It had announced a year ago that 2026 would be its last.",
+        "TV On The Radio played the final two nights, closing each set with a cover: a Pixies song on the first night, a Too Short song on the last. LCD Soundsystem had returned for their own farewell show the previous month."
+      ],
+      "pts": [
+        "Closed after 19 years",
+        "TV On The Radio played the last two nights",
+        "LCD Soundsystem played a farewell in November"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2530072/music-hall-of-williamsburg-bids-farewell-with-tv-on-the-radio/news",
+      "min": 3,
+      "q": "TV On The Radio Music Hall of Williamsburg",
+      "img": "img/2026-12-08/s13.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "SOAK counts the cost of forgiveness on decembers",
+      "why": "Confessional Irish indie",
+      "sum": [
+        "SOAK's fourth album, decembers, grew out of an autoimmune condition that temporarily took away her voice. She built the songs from poems and rough sketches made during that silence.",
+        "The record moves between Derry and Dublin, revisiting a decades-long friendship, a younger brother and a strained relationship with her father. The reviewer says it turns nostalgia into an ache over a present that was interrupted, and that its confessional honesty gives it real weight."
+      ],
+      "pts": [
+        "Fourth SOAK album",
+        "Written during a period of lost voice",
+        "Reviewed 8/10"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/soak-counts-the-cost-of-forgiveness-on-decembers",
+      "min": 4,
+      "q": "SOAK decembers",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Jakarta's eleventwelfth release ACT III ahead of closing album 12",
+      "why": "Indonesian indie scene",
+      "sum": [
+        "Jakarta band eleventwelfth released the maxi single ACT III – arises / up from the edge on November 27 via Angular//Momentum Records. It is the second single leading to 12, the closing chapter of their narrative album project, due this month.",
+        "\"up from the edge\" is a piano ballad with glitch effects near the end. \"arises\" is an instrumental that moves from lo-fi hip hop into electronic glitch, finishing with layered math rock, post-rock and noise."
+      ],
+      "pts": [
+        "Maxi single out since Nov 27",
+        "Album 12 due December 2026",
+        "Math rock, post-rock and glitch textures"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/menuju-album-12-eleventwelfth-rilis-act-iii-arises-up-from-the-edge/",
+      "min": 3,
+      "q": "eleventwelfth ACT III arises",
+      "img": "img/2026-12-08/s15.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Palace x Carhartt WIP return with FW26 capsule",
+      "why": "Casual, slightly rough tomboy workwear with a playful edge",
+      "sum": [
+        "Palace and Carhartt WIP are reuniting for a 10-piece Fall/Winter 2026 capsule that mixes hardwearing workwear with London skate humor. Carhartt's icons, like the OG Chore Coat and Milter Jacket, get Palace's playful graphics.",
+        "The range also covers pants, shirts, sweats, tees, a duffle bag, socks, beanies and caps, in denim and Dearborn canvas washed for a worn-in feel. Colors are brown, tan, dark indigo and Palace camo. Palace sells it December 11, Carhartt WIP on December 12."
+      ],
+      "pts": [
+        "10 pieces, workwear with skate graphics",
+        "Palace drop December 11, Carhartt WIP December 12",
+        "Earthy palette plus camo"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/palace-carhartt-wip-fw26-collab-jackets-release-date-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-08/s16.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "P.A.M. gives the ASICS GEL-Stratus MC frayed denim",
+      "why": "Niche, offbeat sneaker from an artsy Australian label",
+      "sum": [
+        "Melbourne label Perks and Mini calls this its first global ASICS collaboration. The GEL-Stratus MC arrives in black on black, built on a GEL-JOG MC sole with air mesh and synthetic leather overlays.",
+        "The highlight is raw, frayed Okayama-woven denim. Reflective screen prints, silver stripes, white sea urchin linework on the heel and co-branded insoles finish it. It costs about 19,800 yen (roughly $123). An early drop hit P.A.M. stores December 3, with the global launch on December 10."
+      ],
+      "pts": [
+        "Frayed Okayama denim upper",
+        "About $123, global release December 10",
+        "Reflective and sea urchin details"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/p-a-m-asics-gel-stratus-mc-collaboration-release-info",
+      "min": 2,
+      "img": "img/2026-12-08/s17.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "MIZUNO x VRUNK return with a dark Wave Prophecy 13.2",
+      "why": "Niche label sneaker with an underground, rock-adjacent mood",
+      "sum": [
+        "Mizuno's second collaboration with Marseille label VRUNK reworks the Wave Prophecy 13.2. After a lighter spring/summer edition, this fall/winter pair goes charcoal and black with deep bordeaux and blue accents, nodding to Marseille nightlife and its underground scene.",
+        "Graphic touches bring VRUNK's street attitude to the technical runner, which keeps its chunky sole. It costs 26,400 yen with tax and launches Friday, December 11 in Mizuno's Japanese shops, online and at select retailers."
+      ],
+      "pts": [
+        "Dark charcoal and black with bordeaux accents",
+        "26,400 yen, December 11 in Japan",
+        "Second VRUNK x Mizuno drop"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/mizuno-vrunk-wave-vol2-wave-prophecy-13-2-info",
+      "min": 2,
+      "img": "img/2026-12-08/s18.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Studio Nicholson and ASICS rework the HYPERSYNC",
+      "why": "Understated, niche ASICS option for casual outfits",
+      "sum": [
+        "Studio Nicholson is back with ASICS for a third collaboration, stripping the low-profile HYPERSYNC to basics. Two tonal colorways, Black/Brown and Cream/Cream, rely on fabric-first thinking and artisan leatherwork.",
+        "A leather appliqué lattice traces the ASICS Stripes on each side, echoing the pair's first collaboration. ORTHOLITE cushioning and an AHARPLUS outsole handle comfort. It launched globally December 4 at Studio Nicholson, online and select Dover Street Market stores, with a wider APAC release in mid-December."
+      ],
+      "pts": [
+        "Black/Brown and Cream/Cream",
+        "Leather lattice over the stripes",
+        "Launched December 4, APAC mid-December"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+      "min": 2,
+      "img": "img/2026-12-08/s19.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Dr. Martens and NEIGHBORHOOD rework the Lowell Moc Toe",
+      "why": "Rock-leaning boot-shoe heritage with a Tokyo twist",
+      "sum": [
+        "Dr. Martens and Tokyo label NEIGHBORHOOD team up again, reviving the archive four-eye Lowell Moc Toe. NEIGHBORHOOD adds a weave-effect vamp in premium suede, tonal stitching, a padded collar and silver top eyelets on a smoke-colored sole.",
+        "It comes in black suede with black welt stitching, and savannah tan suede with yellow welt stitching. Both have woven laces and co-branded sock liners, sold through Dr. Martens and NEIGHBORHOOD channels and select stockists."
+      ],
+      "pts": [
+        "Two suede colorways",
+        "Archive shoe revived",
+        "Global online and select stores"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
+      "min": 2,
+      "img": "img/2026-12-08/s20.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israel says it killed Hamas armed-wing chief in Gaza City strike",
+      "why": "Ceasefire violations in Gaza",
+      "sum": [
+        "Israel's military and the Shin Bet say an air raid on an apartment in Gaza City's Daraj neighbourhood at dawn on 6 December killed Nafez Sabih, head of Hamas's Qassam Brigades. Hamas issued no public statement, though a senior official reportedly confirmed his death to Al Jazeera.",
+        "Al-Shifa Hospital reported six Palestinians killed in the strike, including two children. Analysts quoted by Al Jazeera call the Israeli-controlled zone a ceasefire trap for Hamas and say Netanyahu is seeking political credit as Israel's coalition politics shift."
+      ],
+      "pts": [
+        "Sabih is the fifth Qassam commander killed since October 2023, per Israel",
+        "Six killed per Al-Shifa Hospital; Israeli claims are unverified by Hamas",
+        "Strikes continue despite the October 2025 ceasefire"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+      "min": 4,
+      "img": "img/2026-12-08/s21.jpg",
+      "published": "2026-12-06"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Democracy Now: Gaza strike toll since ceasefire passes 1,700",
+      "why": "Tracks ceasefire death toll",
+      "sum": [
+        "Democracy Now's 7 December headlines report that Israel's military says it killed Nafez Sbeih, head of Hamas's armed wing, in an overnight airstrike on Gaza City. Hamas says three of its other commanders also died.",
+        "The programme cites a figure of more than 1,700 Palestinians killed by Israel since the US-brokered ceasefire took effect last October. A relative, Shaaban Sbeih, condemned the strike as an attack on people during dawn prayers in a residential building."
+      ],
+      "pts": [
+        "Over 1,700 Palestinians killed since the ceasefire, per the report",
+        "Hamas says three more commanders died",
+        "Israel's account and Hamas's differ on who was targeted"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/7/headlines/israeli_military_kills_head_of_hamass_armed_wing_in_gaza",
+      "min": 2,
+      "img": "img/2026-12-08/s22.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Floods hit 12 Gaza displacement camps as meningitis cases rise",
+      "why": "Humanitarian crisis under the ceasefire",
+      "sum": [
+        "Storms flooded twelve camps for displaced Palestinians overnight, affecting more than 4,000 people, according to Al Jazeera and AP. Gaza's Government Media Office urged real pressure on Israel to allow in more aid, including shelter materials.",
+        "About 65 percent of the population, roughly 1.4 million people, live in tents or makeshift shelters. The WHO has reported 570 meningitis cases since mid-October, four times last year's level, about 70 percent among babies under one. The article ties unsanitary conditions to the destruction of Gaza's sewage system."
+      ],
+      "pts": [
+        "Over 4,000 people affected by flooded camps",
+        "WHO: 570 meningitis cases since mid-October",
+        "Aid and shelter access remain restricted, per Gaza officials"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
+      "min": 4,
+      "img": "img/2026-12-08/s23.jpg",
+      "published": "2026-12-05"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Board of Peace says Gaza plan advances; Mondoweiss says the ground disagrees",
+      "why": "Critical look at the Gaza ceasefire plan",
+      "sum": [
+        "Writing from Gaza, Tareq S. Hajjaj argues Trump's Gaza plan has stalled. Israel has not let the National Committee for the Administration of Gaza enter and insists Hamas disarm first.",
+        "Gaza's health ministry reports 41 Palestinians killed and over 106 wounded between 19 November and 1 December. Envoy Nikolay Mladenov is quoted saying a ceasefire with continuing civilian deaths is not one. Of $17 billion pledged to the board, only $280 million has reportedly been disbursed for preparatory work."
+      ],
+      "pts": [
+        "41 killed, 106+ wounded from 19 Nov to 1 Dec, per Gaza ministry",
+        "$17bn pledged vs $280m disbursed, per the board's UN report",
+        "Israel conditions the committee's entry on disarmament"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise/",
+      "min": 6,
+      "img": "img/2026-12-08/s24.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "BDS marks 20 years with Barcelona conference and a legal complaint against CAF",
+      "why": "Antizionist movement organising",
+      "sum": [
+        "The BDS Movement's European regional conference in Barcelona on 18 November drew hundreds of activists to mark twenty years since its founding. Speakers included Omar Barghouti, Francesca Albanese, Noura Erakat and Ghassan Abu Sitta, and discussion centred on turning solidarity into concrete economic and political pressure.",
+        "Palestinian activists in Catalonia also announced a criminal complaint at Spain's Audiencia Nacional against the board of train maker CAF over its role in Jerusalem's light rail, which they say serves illegal settlements."
+      ],
+      "pts": [
+        "Conference focused on state and corporate complicity",
+        "Criminal complaint filed against CAF's board in Spain",
+        "Marks two decades of the BDS movement"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action/",
+      "min": 6,
+      "img": "img/2026-12-08/s25.jpg",
+      "published": "2026-12-03"
+    }
+  ]
+}
