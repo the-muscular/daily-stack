@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T09:28:07.848607+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Hunger Games prequel tops UK-Ireland chart a third weekend",
+      "why": "Big-franchise box office pulse",
+      "sum": [
+        "The Hunger Games: Sunrise On The Reaping held first place in UK-Ireland for the weekend of 4-6 December, earning £2.4m, a 49% drop. Its running total of £25.9m now beats the 2012 original and ranks fourth among the six films in the franchise.",
+        "Newcomers were modest: The Cat In The Hat opened to £1.1m and Andre Rieu's Christmas concert film took about £845k. The top five combined fell 42% on the previous weekend, while the documentary You Can See Everything became the biggest non-concert doc ever in the market."
+      ],
+      "pts": [
+        "Hunger Games total: £25.9m after three weekends",
+        "Top five combined £7.2m, down 42%",
+        "Spider-Man: Brand New Day has passed £100m locally"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-crosses-25m-at-uk-ireland-box-office-as-andre-rieu-makes-top-five/5223141.article",
+      "min": 3,
+      "q": "The Hunger Games: Sunrise On The Reaping",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "China's 2026 box office is down almost 40%, with Avengers hope ahead",
+      "why": "Global box office and upcoming tentpoles",
+      "sum": [
+        "China's box office has reached $4.85bn as of 6 December, nearly 40% below last year, and the latest week was the weakest of the year at $23.6m. October and November were the lowest months in over a decade, and no film has passed RMB1bn since August.",
+        "Hopes rest on Hollywood: Avengers: Doomsday has $19.4m in presales ahead of its 16 December mainland release, and Dune: Part Three opens on 31 December. Pegasus 3 remains the year's top earner."
+      ],
+      "pts": [
+        "Year to date $4.85bn, down about 40%",
+        "Avengers: Doomsday opens in China 16 Dec",
+        "Dune: Part Three follows on 31 Dec"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/chinas-2026-box-office-down-nearly-40-to-4-85bn-to-date/5223195.article",
+      "min": 3,
+      "q": "Avengers: Doomsday",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Little White Lies ranks its 30 best films of 2026",
+      "why": "Year-end watchlist ideas",
+      "sum": [
+        "The UK magazine has published its list of favourite films released in UK cinemas between February 2026 and January 2027. Nathan Fielder and Lance Oppenheim's documentary You Can See Everything takes the top spot, followed by Possible Love and Ross McElwee's Remake.",
+        "Number four is Teenage Sex and Death at Camp Miasma, a horror take-apart wrapped around a love story. Recurring themes include truth versus fiction, the ethics of documentary, and the value of seeing films in cinemas."
+      ],
+      "pts": [
+        "No. 1: You Can See Everything",
+        "Documentaries dominate the top five",
+        "Covers Feb 2026 to Jan 2027 UK releases"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/top-ranking/the-30-best-films-of-2026",
+      "min": 6,
+      "q": "You Can See Everything",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "SOAK's decembers is a tender reckoning with home and forgiveness",
+      "why": "Indie songwriting, confessional",
+      "sum": [
+        "The Line of Best Fit reviews decembers, the fourth album from SOAK, written while an autoimmune condition temporarily took away Bridie Monds-Watson's singing voice. The reviewer calls it the most outspoken work of their career.",
+        "Songs revisit Derry at Christmas, a childhood friendship, a younger brother and a strained relationship with a father, before closing on a farewell to lost Dublin venues. The idea running through it is that nostalgia becomes an interrupted present."
+      ],
+      "pts": [
+        "Fourth SOAK album, scored 8/10",
+        "Written during enforced vocal silence",
+        "Closer mourns shuttered Dublin venues"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/soak-counts-the-cost-of-forgiveness-on-decembers",
+      "min": 4,
+      "q": "SOAK decembers",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "PARADE's Catchphrase rewards repeat listens",
+      "why": "Experimental indie, left-field",
+      "sum": [
+        "London collective PARADE, now nine members strong, returns with its second mixtape, Catchphrase. Sessions are long and loose, with players drifting in and out and beats often becoming live instrumentation.",
+        "The nine tracks swap lead vocals and borrow from cinema, mixing surreal imagery with everyday detail. The reviewer finds it overwhelming at first but more tightly built than the debut."
+      ],
+      "pts": [
+        "Second mixtape, nine-piece lineup",
+        "More structured than the debut",
+        "Scored 8/10"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/parades-new-mixtape-catchphrase-is-an-itch-worth-scratching",
+      "min": 4,
+      "q": "PARADE Catchphrase",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "published": "2026-12-03"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Bonny Doon share \"Cry With Me\" ahead of Forever Green",
+      "why": "Indie rock with twang",
+      "sum": [
+        "Detroit alt-country indie band Bonny Doon, who backed Waxahatchee on Saint Cloud, have released \"Cry With Me\". It previews Forever Green, due February 5 on ANTI-.",
+        "Singer-guitarist Bill Lennox says the song is about wanting company in the weight of endless bad news, and perhaps finding some humor together. It is warmer than the earlier single \"Lucky Ones\"."
+      ],
+      "pts": [
+        "Album Forever Green out Feb 5 on ANTI-",
+        "Follows single \"Lucky Ones\"",
+        "Warmer tone than the last single"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2531420/bonny-doon-cry-with-me/music",
+      "min": 2,
+      "q": "Bonny Doon Cry With Me",
+      "img": "img/2026-12-09/s07.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Phish's Page McConnell announces solo album with Iggy Pop",
+      "why": "Alt-rock curiosity",
+      "sum": [
+        "Phish keyboardist Page McConnell will release Dirty Keys on December 11 via ATO, his first album with vocals since 2019. Iggy Pop sings on two of the eleven tracks, including the new single.",
+        "Urian Hackney co-wrote and produced, with Oteil Burbridge, Adam Zimmon and drummer Carlton Davis joining. Iggy reportedly recorded in one afternoon in Miami."
+      ],
+      "pts": [
+        "Out December 11 on ATO",
+        "Iggy Pop on two tracks",
+        "Produced by Urian Hackney"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2531741/phishs-page-mcconnell-announces-new-solo-album-dirty-keys-feat-iggy-pop-on-two-tracks/music",
+      "min": 2,
+      "q": "Page McConnell Dirty Keys",
+      "img": "img/2026-12-09/s08.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Phoebe Bridgers opens up on phone-free shows and grief",
+      "why": "Indie favorites",
+      "sum": [
+        "In a rare Interview magazine conversation led by her boygenius bandmates, Phoebe Bridgers explains that phone-free shows began with spring surprise gigs and carried over to her arena tour. She says it makes her feel closer to fans and less irritable on the road.",
+        "She also discusses processing her father's death, praises the film Digger and Cameron Winter, and rejects the notion that Geese are industry plants."
+      ],
+      "pts": [
+        "Phone ban uses Yondr pouches",
+        "Says she'd skip \"Still Standing\" with phones out",
+        "Defends Cameron Winter and Geese"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2531318/phoebe-bridgers-talks-phone-free-shows-ayahuasca-fucking-masterpiece-digger-in-interview-with-boygenius-bandmates/news",
+      "min": 4,
+      "q": "Phoebe Bridgers Lost Weekend",
+      "img": "img/2026-12-09/s09.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Tom Morello shrugs off mockery of his piano ballad",
+      "why": "Alt-rock drama",
+      "sum": [
+        "Tom Morello is being teased online for \"I Am Not Yours To Command\", a piano ballad whose video has him in a fedora with a walking stick. Many listeners hear a weak Leonard Cohen imitation.",
+        "Morello says it is his first song written on piano and a statement against outside pressure. He answered with a tongue-in-cheek fashion-news video, calling it the fifth single from Everyone Gets Everything They Want."
+      ],
+      "pts": [
+        "First song he wrote on piano",
+        "Fifth single from his solo album",
+        "Responded with a satirical Instagram clip"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2531590/tom-morello-responds-to-mockery-of-his-new-piano-ballad-fedora/news",
+      "min": 2,
+      "q": "Tom Morello I Am Not Yours To Command",
+      "img": "img/2026-12-09/s10.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "eleventwelfth release ACT III on the road to album 12",
+      "why": "Indonesian indie, experimental",
+      "sum": [
+        "Jakarta band eleventwelfth put out the two-track ACT III single through Angular//Momentum Records, the second release leading to 12, the closing chapter of their narrative album project due this month.",
+        "One track is a piano ballad with glitch effects; the other an instrumental sliding from lo-fi hip hop into math rock, post-rock and noise. 12 follows the June album 11, themed around sky versus ocean."
+      ],
+      "pts": [
+        "Official videos directed by Robonggo",
+        "Album 12 due December 2026",
+        "Blends natural and synthetic sounds"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/menuju-album-12-eleventwelfth-rilis-act-iii-arises-up-from-the-edge/",
+      "min": 3,
+      "q": "eleventwelfth ACT III arises",
+      "img": "img/2026-12-09/s11.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "CPFM x Nike Air Flea 1 lands in three colorways",
+      "why": "Weird, colorful, niche sneaker energy",
+      "sum": [
+        "Cactus Plant Flea Market and Nike have shown official images of the Air Flea 1, which went on sale December 8 through CPFM's own site by raffle. The pairs come in black, a deep purple and an earthy brown-green.",
+        "The shoe has a quilted, layered upper and chunky sculpted sidewalls, with each colorway carried through laces and lining. Yin-yang graphics and contrast Swooshes give it the label's odd, playful feel. Retail is $160."
+      ],
+      "pts": [
+        "Three colorways: black, Cave Purple, brown-green",
+        "Raffle only on CPFM's website",
+        "$160 retail"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-officially-launch-air-flea-1-three-colorways",
+      "min": 3,
+      "img": "img/2026-12-09/s12.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "doublet's zip-toe Monster Mouth sneaker gets a Japan release",
+      "why": "Whimsical, rock-tinged niche sneaker",
+      "sum": [
+        "Masayuki Ino's label doublet is releasing a low-top with a metal zipper across the toe, first seen on its Spring/Summer 2027 Paris runway. Open it and the lining is bright red, a nod to croc and snake jaws.",
+        "Colorways are black, crocodile and python, plus a leopard pair only at GR8 and a white pair only on doublet's site. It goes on sale in Japan on December 12 for 49,500 yen."
+      ],
+      "pts": [
+        "Zipper toe with red interior",
+        "Leopard (GR8) and white (doublet site) exclusives",
+        "Japan release December 12, 49,500 yen"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/doublet-monster-mouth-sneaker-releas-gr8-info",
+      "min": 3,
+      "img": "img/2026-12-09/s13.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Palace and Carhartt WIP return with a workwear capsule",
+      "why": "Casual, tomboy-friendly workwear with a skate twist",
+      "sum": [
+        "Palace and Carhartt WIP have a 10-piece Fall/Winter 2026 collection mixing rugged workwear with London skate style. It includes chore coats, double-knee pants, corduroy shirts, sweats, tees, a duffle and cold-weather accessories.",
+        "Colors are brown, tan and dark indigo, with custom Palace camo. Palace sells it from December 11, and Carhartt WIP's site follows December 12."
+      ],
+      "pts": [
+        "Chore coat, double-knee pants, duffle and socks, beanies, caps",
+        "Palace camo prints",
+        "On sale December 11 (Palace), December 12 (Carhartt WIP)"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/palace-carhartt-wip-fw26-collab-jackets-release-date-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-09/s14.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Lisa Says Gah brings its playful prints home with Etsy",
+      "why": "Whimsical niche label, gift-idea territory",
+      "sum": [
+        "Cult label Lisa Says Gah has made its first homeware line, Etsy Says Gah!, with three winners of the 2026 Etsy Design Awards. It carries prints from the label's Fall lines onto objects.",
+        "Pieces include crochet swan coasters, a swan bud vase, a horse cameo mug and a block-printed photo frame. It is sold only on Etsy for the holidays."
+      ],
+      "pts": [
+        "First home collection from the label",
+        "Made with three Etsy Design Awards winners",
+        "Etsy exclusive"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/lisa-says-gah-home-collection-etsy-collaboration",
+      "min": 2,
+      "img": "img/2026-12-09/s15.jpg",
+      "published": "2026-12-04"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "OTW by Vans x Nettspend patchwork Half Cab 33",
+      "why": "Rock-leaning, skate-grungy sneaker",
+      "sum": [
+        "Vans' OTW line paired with artist Nettspend on a patchwork Half Cab 33 Decon. The mid-top mixes canvas, leather, nylon and grey camo ripstop around black suede.",
+        "Details include a silver dog tag on the laces and black, white or pink paracord lace options. It sold at Vans from December 3 for $160."
+      ],
+      "pts": [
+        "Camo and patchwork build",
+        "Dog tag plus pink paracord laces",
+        "$160, released December 3"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
+      "min": 3,
+      "img": "img/2026-12-09/s16.jpg",
+      "published": "2026-12-02"
+    },
+    {
+      "t": "fashion",
+      "kind": "News",
+      "h": "Telfar's FW26 collection and holiday sale are live",
+      "why": "Your Telfar watch, with sale prices",
+      "sum": [
+        "Telfar's store currently highlights its FW26 collection, Danke plastic bags in regular and jumbo sizes, and a glow-in-the-dark baby bag charm. Skullys come in varsity, snake, leopard and star prints.",
+        "A holiday sale runs across categories, with shopping bags up to 50 percent off and apparel up to 70 percent off. The page lists no restocks, and only the brown Snow Leopard Skully shows as sold out."
+      ],
+      "pts": [
+        "FW26, Danke bags and glow charm out now",
+        "Holiday sale up to 70% off apparel",
+        "Timberland and Melissa collabs listed"
+      ],
+      "src": "Telfar",
+      "site": "telfar.net",
+      "url": "https://telfar.net/",
+      "min": 2,
+      "published": "2026-12-09"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israel fast-tracks West Bank settlement orders critics call creeping annexation",
+      "why": "Core antizionist and West Bank annexation tracking",
+      "sum": [
+        "Al Jazeera reports that Israel has approved changes covering ten new and revised settlement areas in the occupied West Bank. An order signed on 3 December by Central Command's chief speeds up new settlements, regularises outposts and widens their boundaries.",
+        "A Palestinian monitoring body, the Colonization and Wall Resistance Commission, says such orders turn political recognition of settlements into administrative annexation, and are built to outlast the current government. Finance Minister Bezalel Smotrich claims 82 areas have advanced in under a year; the commission says it counts differently."
+      ],
+      "pts": [
+        "Order signed 3 Dec covers ten settlement areas",
+        "Commission counted 67 approved areas from early 2026 to late August",
+        "Moves come as Israeli coalition talks continue"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation",
+      "min": 4,
+      "img": "img/2026-12-09/s18.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Storms flood or damage over 100,000 tents in Gaza as aid shelters stay blocked",
+      "why": "Ongoing Gaza humanitarian situation under the truce",
+      "sum": [
+        "Democracy Now! reports that heavy rain and wind have flooded or damaged more than 100,000 tents housing displaced Palestinians in Gaza, with over 1,000 displacement sites declared disaster areas.",
+        "The outlet says Israeli restrictions have kept out more than 150,000 tents donated by aid groups and governments. It also reports an Israeli strike on a Gaza City apartment building that killed at least two people, and a woman who died when a wall fell on tents."
+      ],
+      "pts": [
+        "100,000+ tents flooded or damaged",
+        "150,000+ donated tents reportedly barred from entry",
+        "Strike and wall collapse deaths reported in Gaza City"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/8/headlines/torrential_rain_and_strong_winds_damage_more_than_100_000_tents_in_gaza",
+      "min": 2,
+      "img": "img/2026-12-09/s19.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Morocco to send troops to Gaza under Trump's Board of Peace, report says",
+      "why": "Normalisation and Gaza occupation politics",
+      "sum": [
+        "The Intercept reports that a US-led International Stabilization Force, tied to Donald Trump's Board of Peace, is due to enter Gaza within weeks with a stated aim of disarming Hamas. Morocco may send up to 500 troops to Rafah within 60 days, according to an announcement by US Maj. Gen. Jasper Jeffers.",
+        "The authors link the deployment to congressional efforts to expand military aid to Morocco. Critics such as Al-Shabaka's Muhannad Ayyash call the force an extension of the Israeli military, while Israel keeps striking Gaza."
+      ],
+      "pts": [
+        "Up to 500 Moroccan troops slated for Rafah",
+        "Deployment linked to US aid to Morocco",
+        "Critics say force serves Israeli aims"
+      ],
+      "src": "The Intercept",
+      "site": "theintercept.com",
+      "url": "https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/",
+      "min": 6,
+      "img": "img/2026-12-09/s20.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israeli strike in Gaza City kills at least two despite truce",
+      "why": "Gaza ceasefire violations tracking",
+      "sum": [
+        "Al Jazeera reports an Israeli air strike on Gaza City's Sheikh Radwan neighbourhood killed at least two Palestinians on 7 December, with several others seriously wounded, according to a hospital source. Israel's broadcaster Kan said the target was a Hamas battalion deputy commander.",
+        "Al Jazeera cites Gaza's Health Ministry as saying Israeli attacks since the October 2025 truce have killed at least 1,739 people, and 74,812 since October 2023. It says Israel still restricts aid and reconstruction."
+      ],
+      "pts": [
+        "Strike in Sheikh Radwan on 7 Dec",
+        "Ministry: 1,739 killed since truce began",
+        "Israeli aid restrictions continue, per Al Jazeera"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+      "min": 2,
+      "img": "img/2026-12-09/s21.jpg",
+      "published": "2026-12-07"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Settlers target West Bank utility workers to pressure communities",
+      "why": "West Bank settler violence and impunity",
+      "sum": [
+        "Al Jazeera's Fayha Shalash reports on settler attacks against West Bank electricity and water workers. One electricity employee near al-Mughayyir suffered fractures while repairing lines, and has filed a police complaint.",
+        "Jerusalem Water Undertaking says it has documented 111 attacks since 2023, and the Southern Electricity Company reports over 50 on its crews this year. A researcher quoted says the aim is to push communities to leave."
+      ],
+      "pts": [
+        "111 documented attacks on a water utility since 2023",
+        "50+ attacks on electricity crews in 2026, per company",
+        "Police reportedly registered few cases"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life",
+      "min": 5,
+      "img": "img/2026-12-09/s22.jpg",
+      "published": "2026-12-06"
+    }
+  ]
+}
