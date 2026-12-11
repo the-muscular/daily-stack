@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T08:14:06.790313+07:00",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T08:18:54.086570+07:00",
   "stories": [
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Dune: Part Three is a worthy finale, says Little White Lies",
-      "why": "Big-screen sci-fi event of the month",
+      "h": "Dune: Part Three gets a warm send-off",
+      "why": "Big-screen sci-fi event of the week",
       "sum": [
-        "Nearly two decades on, Paul Atreides rules the galaxy through fear and hides on Arrakis, wary of plots against him. His estranged wife Irulan joins a conspiracy that aims to break his hold on the spice trade by capturing a giant sandworm.",
-        "Reviewer Hannah Strong sees Denis Villeneuve as a steady hand closing the saga, praising the leads and the huge action set pieces. She warns that the dense lore can confuse newcomers and that Javier Bardem's role shrinks."
+        "Little White Lies reviews the trilogy finale, set nearly two decades after the previous film. Paul Atreides now rules as a feared, paranoid emperor whose reign has cost countless lives, while his estranged wife Irulan and a shapeshifting ally scheme to loosen his grip on the spice by capturing a sandworm.",
+        "The critic calls it a worthy conclusion, praising Villeneuve's steady direction, the huge-scale action and the lead performances from Chalamet and Taylor-Joy. Caveats: dense world-building may lose newcomers, and Javier Bardem's character is given less to do."
       ],
       "pts": [
-        "Paul is now a tyrant and the story's antagonist",
-        "Chani gets more agency; Stilgar gets less screen time",
-        "Great scale, but heavy lore for newcomers"
+        "Finale set about 20 years after Part Two",
+        "Praised for scale, action and lead performances",
+        "Dense lore; Bardem sidelined"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
@@ -22,162 +22,117 @@
       "min": 4,
       "q": "Dune: Part Three",
       "score": "4/5",
-      "scoreNote": "LWLies (Enjoyment)",
-      "img": "img/2026-12-10/s01.jpg",
+      "scoreNote": "Little White Lies (Enjoyment)",
       "published": "2026-12-09"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Behemoth! with Pedro Pascal is 'a meandering affair'",
-      "why": "Star-led drama, a cautionary review",
+      "h": "Once Upon a Time in Harlem: a party of living history",
+      "why": "Music and culture history doc",
       "sum": [
-        "Tony Gilroy's sprawling drama stars Pedro Pascal as a cellist. Reviewer David Jenkins finds Pascal's playing convincing, but says the story feels disjointed and never settles into a rhythm.",
-        "The first half drifts through flashbacks and side episodes without clear purpose, and the lead character is too simple to be compelling. The film's idea of genius, the review argues, doesn't convince."
+        "William Greaves filmed this documentary decades ago, and his son David has now completed it. It gathers surviving figures of the Harlem Renaissance, from painters and musicians to journalists and patrons, at a party in Duke Ellington's townhouse, though Ellington himself never appears.",
+        "The guests trade memories of mentors, praise one another and talk about jazz and how art meets politics. The reviewer finds it warm and anecdote-rich, and says the way each speaker honours every name they mention shows why remembering this history matters."
       ],
       "pts": [
-        "Pascal's performance is believable",
-        "Structure drifts through flashbacks",
-        "Few standout moments overall"
+        "Finished by David Greaves after 50+ years",
+        "Set at a gathering in Ellington's townhouse",
+        "Warm, anecdote-heavy archive of Black arts history"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
-      "url": "https://www.lwlies.com/reviews/behemoth-2",
-      "min": 4,
-      "q": "Behemoth!",
-      "score": "3/5",
-      "scoreNote": "LWLies (Enjoyment)",
-      "img": "img/2026-12-10/s02.jpg",
-      "published": "2026-12-03"
-    },
-    {
-      "t": "movies",
-      "kind": "Interview",
-      "h": "David Fincher on making The Further Mis-Adventures of Cliff Booth",
-      "why": "Director interview on a Pitt and Tarantino project",
-      "sum": [
-        "Fincher talks about directing the Once Upon a Time in Hollywood spin-off from Tarantino's script, at Brad Pitt's urging. He describes a loose, deliberately meandering story trimmed from a much longer screenplay and told like a campfire tale.",
-        "He also argues that Hollywood's push for predictable, comforting films weakens storytelling, defends unease and ambiguity, and explains how still-photo montages carry the emotional payoff. He dislikes trailers that give away plot."
-      ],
-      "pts": [
-        "Script was heavily condensed; much Rick Dalton material cut",
-        "Defends discomfort and ambiguity",
-        "Still-photo montages drive the emotion"
-      ],
-      "src": "Little White Lies",
-      "site": "lwlies.com",
-      "url": "https://www.lwlies.com/interviews/david-fincher-cliff-booth",
-      "min": 8,
-      "q": "The Further Mis-Adventures of Cliff Booth",
-      "img": "img/2026-12-10/s03.jpg",
-      "published": "2026-11-27"
+      "url": "https://www.lwlies.com/reviews/once-upon-a-time-in-harlem",
+      "min": 3,
+      "q": "Once Upon a Time in Harlem",
+      "score": "4/5",
+      "scoreNote": "Little White Lies (Enjoyment)",
+      "img": "img/2026-12-11/s02.jpg",
+      "published": "2026-12-07"
     },
     {
       "t": "movies",
       "kind": "Festival",
-      "h": "Sundance announces inaugural Colorado edition lineup",
-      "why": "Indie film season preview",
+      "h": "Sundance announces its first Colorado lineup",
+      "why": "Early look at 2027 indie buzz",
       "sum": [
-        "Sundance's first edition in Boulder, Colorado runs 21 to 31 January 2027. It will show 107 features across ten venues packed into about two square miles, led by festival director Eugene Hernandez.",
-        "The lineup includes new work from Emily Mortimer, James Marsh, Bryan Fogel and Antonia Campbell-Hughes. Winners of both World Cinema competitions will now automatically qualify for the Oscars' international feature category."
+        "Sundance's inaugural Colorado edition runs 21 to 31 January 2027 in Boulder, across ten venues near the university campus and downtown. Organisers unveiled 107 features, or 115 counting Legacy screenings. World premieres run through 26 January, a selection streams online from 28 January, and awards are given on 29 January.",
+        "Highlights include Emily Mortimer's directing debut Dennis, Simon Woods' The Worst with Keira Knightley and Alicia Vikander, Werner Herzog's Walk of Life, Asif Kapadia's 70UP and James Marsh's No Way Out. World Cinema winners will qualify for the Oscar international feature category."
       ],
       "pts": [
-        "107 features, 21-31 Jan 2027",
-        "World Cinema winners get Oscar qualification",
-        "New Fipresci prize for best debut"
+        "21-31 January 2027, Boulder",
+        "107 features announced",
+        "Herzog, Kapadia, Marsh docs; Mortimer directing debut"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/sundance-unveils-inaugural-colorado-edition-lineup/5223196.article",
-      "min": 3,
-      "img": "img/2026-12-10/s04.jpg",
+      "min": 4,
+      "img": "img/2026-12-11/s03.jpg",
       "published": "2026-12-09"
     },
     {
       "t": "movies",
       "kind": "News",
-      "h": "Neon picks up Basquiat biopic Samo Lives",
-      "why": "Art-world biopic, niche and colorful",
+      "h": "Song Kang-ho and Lee Min-ho team up for Heokkabi",
+      "why": "Korean cinema pick",
       "sum": [
-        "Neon has acquired worldwide rights to Samo Lives, a Jean-Michel Basquiat feature directed by Julius Onah, from sales company BALA Firm. Kelvin Harrison Jr. plays the artist.",
-        "The film follows his rise from street art to international fame, including his strained bond with his father, played by Jeffrey Wright, who himself played Basquiat in Schnabel's 1996 film. Fifth Season, Macro Film Studios and Ossetra Films produced and financed it."
+        "Song Kang-ho and Lee Min-ho will co-star for the first time in Heokkabi, a Joseon-era period film directed by Lee Seok-hoon. Two brothers living in the mountains capture a Japanese soldier and set off for the capital, Hanyang.",
+        "Song plays the elder brother, who sees the trip as a way to improve his life, while Lee plays the naive younger brother pulled along. Oscar 10 Studio and Hive Media Corp produce, with Hive handling distribution. Filming is expected in 2027."
       ],
       "pts": [
-        "Kelvin Harrison Jr. stars as Basquiat",
-        "Jeffrey Wright plays his father",
-        "Directed by Julius Onah"
+        "First pairing of the two stars",
+        "Shoots in 2027",
+        "Directed by Lee Seok-hoon"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/neon-acquires-worldwide-rights-to-jean-michel-basquiat-feature-samo-lives/5223197.article",
+      "url": "https://www.screendaily.com/news/song-kang-ho-lee-min-ho-to-star-in-korean-period-drama-heokkabi/5223238.article",
       "min": 2,
-      "q": "Samo Lives",
-      "img": "img/2026-12-10/s05.jpg",
-      "published": "2026-12-08"
+      "img": "img/2026-12-11/s04.jpg",
+      "published": "2026-12-09"
     },
     {
       "t": "movies",
-      "kind": "Festival",
-      "h": "Tenzing leads Australia's AACTA nominations with 16",
-      "why": "Awards season watch",
+      "kind": "Interview",
+      "h": "Lee Chang-dong nearly gave up on Possible Love",
+      "why": "Labour-themed arthouse awards contender",
       "sum": [
-        "Jennifer Peedom's Everest drama Tenzing, an Apple Original Film about Sherpa climber Tenzing Norgay's 1953 ascent, tops the 2027 AACTA film nominations with 16. Queer horror Leviticus follows with 14.",
-        "Ceremonies take place in February at HOTA on the Gold Coast. George Miller resigned as patron of the Australian Film Institute, objecting to podcasts, reality shows and influencers being included; a rival event is planned for 2028."
+        "Lee Chang-dong began researching Possible Love, inspired by the 2009 SsangYong Motor labour dispute, with the fired workers themselves. He grew uneasy about turning their suffering into drama, and after the pandemic he shelved it.",
+        "A co-writer then suggested a new angle, following a documentary filmmaker and her husband, which made the film about the ethics of depicting others' hardship. Netflix joined, and it won Venice's Silver Lion grand jury prize and is South Korea's Oscar submission. Lee says he asks actors not to rehearse."
+      ],
+      "pts": [
+        "Based on the 2009 SsangYong labour dispute",
+        "Won Venice Silver Lion; South Korea's Oscar entry",
+        "Lee asks actors not to rehearse"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/lee-chang-dong-had-said-goodbye-to-making-possible-love-before-a-crucial-breakthrough/5223227.article",
+      "min": 4,
+      "q": "Possible Love Lee Chang-dong",
+      "img": "img/2026-12-11/s05.jpg",
+      "published": "2026-12-09"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Tenzing leads the 2027 AACTA nominations",
+      "why": "Awards season round-up",
+      "sum": [
+        "Jennifer Peedom's Apple Original Film Tenzing, about Sherpa climber Tenzing Norgay and the 1953 Everest ascent, tops the 2027 AACTA Awards with 16 nominations. Queer horror Leviticus follows with 14. Ceremonies take place in February on the Gold Coast.",
+        "Controversy surrounds the awards: George Miller resigned as patron of the Australian Film Institute, objecting to podcasts, reality shows, influencers and sports hosts being eligible. A rival awards event has been proposed for 2028 at the Sydney Opera House."
       ],
       "pts": [
         "Tenzing 16 nods, Leviticus 14",
-        "Ceremonies on 3 and 5 February",
-        "George Miller quit as AFI patron"
+        "George Miller resigns as AFI patron",
+        "Awards held in February"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/tenzing-leads-2027-aacta-awards-with-16-nominations/5223232.article",
       "min": 3,
       "q": "Tenzing",
-      "img": "img/2026-12-10/s06.jpg",
-      "published": "2026-12-09"
-    },
-    {
-      "t": "movies",
-      "kind": "Box office",
-      "h": "China's 2026 box office is down nearly 40%",
-      "why": "Global cinema market pulse",
-      "sum": [
-        "China's 2026 box office has reached about $4.85bn, nearly 40% below last year, pointing to a much weaker full-year total.",
-        "Weekly takings have stayed under about $30m for seven weeks, with the latest week the year's lowest. October and November were the weakest months in over a decade, and no film has passed RMB1bn since August, though advance sales for Avengers: Doomsday offer some hope."
-      ],
-      "pts": [
-        "$4.85bn to date, down almost 40%",
-        "Oct and Nov weakest in 10+ years",
-        "Avengers: Doomsday presales a bright spot"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/chinas-2026-box-office-down-nearly-40-to-4-85bn-to-date/5223195.article",
-      "min": 2,
-      "img": "img/2026-12-10/s07.jpg",
-      "published": "2026-12-08"
-    },
-    {
-      "t": "movies",
-      "kind": "Festival",
-      "h": "Louis Delluc prizes go to A Man Of His Time and La Gradiva",
-      "why": "Arthouse and world cinema",
-      "sum": [
-        "On their 90th anniversary, the Louis Delluc prizes named Emmanuel Marre's historical drama A Man Of His Time best French film and Marine Atlan's La Gradiva best first feature. Both premiered at Cannes in May.",
-        "A critics' jury led by Gilles Jacob also gave a special prize to 95-year-old Alain Cavalier. The prizes mark the start of France's awards season."
-      ],
-      "pts": [
-        "Marre's film has 805,000 French admissions",
-        "La Gradiva was shortlisted for France's Oscar bid",
-        "Both have North American distributor 1-2 Special"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/a-man-of-his-time-la-gradiva-win-louis-delluc-prizes-for-best-french-films-of-the-year/5223231.article",
-      "min": 2,
-      "q": "La Gradiva",
-      "img": "img/2026-12-10/s08.jpg",
+      "img": "img/2026-12-11/s06.jpg",
       "published": "2026-12-09"
     },
     {
@@ -196,320 +151,511 @@
     },
     {
       "t": "music",
-      "kind": "New list",
-      "h": "Best Fit's weekly discovery playlist: eighteen new tracks",
-      "why": "Fresh indie picks to dig through",
+      "kind": "News",
+      "h": "Faith No More add a reunion show in Oakland next week",
+      "why": "Alt-rock reunion",
       "sum": [
-        "The Line of Best Fit's editors have refreshed their weekly New Music Discovery playlist, led by Sterling Gavinski, gianna, The Healing Power of Horses, Saltmother, Vera Sacra and iyrn.",
-        "It collects eighteen tracks from the past week, picked from the editors' inboxes and wider contacts, with a deliberate focus on emerging acts rather than chart names. It streams on Spotify, YouTube and Qobuz, and readers are nudged to buy from artists on Bandcamp."
+        "Faith No More will play their first show in a decade at the Fox Theater in Oakland on December 18, ahead of the Rio de Janeiro date next month that was meant to open their comeback.",
+        "The lineup is Mike Patton, Roddy Bottum, Billy Gould and Mike Bordin, with guitarist Trey Spruance back from the 1993 to 1995 era. Tickets go through Ticketmaster Request, with registration closing December 13. A 2027 run follows: stadiums with System of a Down, US and European festivals, and a South American tour."
       ],
       "pts": [
-        "Eighteen tracks released in the past week",
-        "Leans toward emerging, under-the-radar artists",
-        "Streams on Spotify, YouTube and Qobuz"
+        "Oakland Fox Theater, December 18",
+        "Trey Spruance rejoins on guitar",
+        "Stadium dates with System of a Down in 2027"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2534880/faith-no-more-announce-first-reunion-show-for-next-week/news",
+      "min": 3,
+      "img": "img/2026-12-11/s08.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Mei Semones shares chaotic five-minute single \"Senro\"",
+      "why": "Indie favourite",
+      "sum": [
+        "Brooklyn artist Mei Semones, Stereogum's 2025 Artist To Watch, has released \"Senro\" from her major-label debut album Howl, due January 15 on Verve/Interscope.",
+        "The song runs about five minutes with jittery instrumentation that mirrors a fast, blurry story. Semones says it draws on teenage years in the Midwest, including loss and losing innocence. The video was shot in Japan with director Takuto Shimpo."
+      ],
+      "pts": [
+        "Howl arrives January 15 on Verve/Interscope",
+        "Video shot in Japan",
+        "Follows singles \"Howl\", \"2 Hands\" and \"Kira Kira\""
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2534798/mei-semones-senro/music",
+      "min": 3,
+      "q": "Mei Semones Senro",
+      "img": "img/2026-12-11/s09.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Lindsey Buckingham signs to indie label Secretly Canadian",
+      "why": "Indie label news",
+      "sum": [
+        "The Fleetwood Mac co-founder has joined Secretly Canadian and will release his eighth solo album there next year, his first since his 2021 self-titled record.",
+        "The label's roster includes Faye Webster and Jens Lekman. Stereogum calls the move surprising but logical, given how much indie rock borrows from Fleetwood Mac. Both Buckingham and label co-founder Chris Swanson praised the pairing."
+      ],
+      "pts": [
+        "Eighth solo album due next year",
+        "First since 2021",
+        "Label home of Faye Webster and Jens Lekman"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2534710/lindsey-buckingham-signs-to-secretly-canadian/news",
+      "min": 2,
+      "img": "img/2026-12-11/s10.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Gripper's \"King Of Rats\" is two minutes of scrappy garage punk",
+      "why": "Raw alt-rock",
+      "sum": [
+        "Philadelphia garage-punk band Gripper have shared \"King Of Rats\", the third single from their debut album Another Night Of Fun On Me, out February 9 on Stupid Bag.",
+        "It is a short riff-driven rocker. Singer Luk Henderiks calls it a heartfelt song about abandonment, loving someone while seeing their flaws. Release shows start in Philadelphia in early February."
+      ],
+      "pts": [
+        "Debut album February 9 on Stupid Bag",
+        "Earlier singles: \"Miss Behave\", \"Other Bastard\"",
+        "Philly shows February 5 and 12"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2534808/gripper-king-of-rats/music",
+      "min": 2,
+      "q": "Gripper King Of Rats",
+      "img": "img/2026-12-11/s11.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Party Dozen on keeping noise rock short, loud and strange",
+      "why": "Noise-rock and indie",
+      "sum": [
+        "Sydney duo Party Dozen, Kirsty Tickle (sax) and Jonathan Boulet (drums), talk about their fifth album 21 Bum Salute (City Slang) during a rare London visit.",
+        "The record is nearly lyric-free, with Tickle improvising vocals into her sax bell, and songs trimmed to about three minutes. They recorded and mixed it themselves in roughly three months. They also discuss Sydney's shrinking DIY venues and Boulet's plan for a community creative space."
+      ],
+      "pts": [
+        "21 Bum Salute is out now via City Slang",
+        "Self-recorded in about three months",
+        "Only closing track \"Age Of Fools\" has lyrics"
       ],
       "src": "The Line of Best Fit",
       "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/news/new-music-discovery-playlist-sterling-gavinski-giana-the-healing-power-of-horses-saltmother-vera-sacra",
+      "url": "https://www.thelineofbestfit.com/features/interviews/party-dozen-keeping-it-short-loud-and-strange",
+      "min": 6,
+      "q": "Party Dozen 21 Bum Salute",
+      "img": "img/2026-12-11/s12.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "FSTVLST and The Adams to play Kuala Lumpur on 22 January",
+      "why": "Indonesian indie scene",
+      "sum": [
+        "Yogyakarta band FSTVLST will make their Malaysian debut on January 22, 2027 at Zepp Kuala Lumpur, sharing the bill with Jakarta's The Adams, who return to Malaysia after seven years.",
+        "Promoted by Neptunes Presents with demajors, the show has early-bird tickets from RM188 going on sale December 11. Organisers haven't ruled out a joint set, but nothing is announced."
+      ],
+      "pts": [
+        "Zepp Kuala Lumpur, 22 January 2027",
+        "Tickets on sale December 11 via bboevents.com",
+        "The Adams' first Malaysian show in seven years"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/fstvlst-perdana-tampil-di-malaysia-pada-2027-bersama-the-adams/",
       "min": 2,
-      "img": "img/2026-12-10/s10.jpg",
-      "published": "2026-12-04"
+      "img": "img/2026-12-11/s13.jpg",
+      "published": "2026-12-10"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "eleventwelfth share ACT III ahead of their twelfth album",
-      "why": "Indonesian indie with math-rock and post-rock leanings",
+      "h": "Malang post-punk band Pillhs Castle release EP Age of Decay",
+      "why": "Indonesian alt scene",
       "sum": [
-        "Jakarta band eleventwelfth put out the maxi single ACT III – arises / up from the edge on 27 November. It pairs a piano ballad that picks up glitchy touches near the end with an instrumental that travels from lo-fi hip hop through electronic glitch into layered math rock, post-rock and noise.",
-        "It is the second single from their twelfth album, the closing chapter of a narrative project, due this month."
+        "Malang trio Pillhs Castle (Torkis Waladan, Nando Septian, Daniel Leo) put out the EP Age of Decay on November 20, exploring love and hope through dark post-punk.",
+        "They wrote, arranged, mixed and mastered much of it themselves, citing The Birthday Party, Christian Death and Cocteau Twins. They credit Malang collectives for giving local bands stages."
       ],
       "pts": [
-        "Two tracks: a piano ballad and a genre-shifting instrumental",
-        "Second single from album 12",
-        "Album expected December 2026"
+        "EP out since November 20",
+        "Influences: The Birthday Party, Cocteau Twins",
+        "Largely self-produced"
       ],
       "src": "Pophariini",
       "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/menuju-album-12-eleventwelfth-rilis-act-iii-arises-up-from-the-edge/",
+      "url": "https://pophariini.com/news/cinta-dan-harapan-di-ep-terbaru-pillhs-castle-berjudul-age-of-decay/",
       "min": 3,
-      "q": "eleventwelfth ACT III arises up from the edge",
-      "img": "img/2026-12-10/s11.jpg",
-      "published": "2026-12-07"
+      "q": "Pillhs Castle Age of Decay",
+      "img": "img/2026-12-11/s14.jpg",
+      "published": "2026-12-10"
     },
     {
-      "t": "music",
-      "kind": "News",
-      "h": "Slank's Bimbim releases first solo album Generasi Rubah",
-      "why": "Indonesian rock veteran going solo",
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Street Souk's slime-green croc Nike Air Force 1",
+      "why": "Loud colour sneaker from a niche community label",
       "sum": [
-        "After 43 years in Slank, drummer Bimbim released his first solo album, Generasi Rubah, on 1 December. All seven tracks were written, played and produced by him alone, covering his roles as musician, son, husband, father and critical citizen.",
-        "The fox in the title stands for solitude, independence and resilience. The record moves between rock, blues and ballads, with a tribute to his late mother and some social commentary. A video for the song Desember Lagi accompanies the release."
+        "Iretidayo Zacchaeus, founder of Lagos streetwear convention Street Souk, has designed her first Nike sneaker: a croc-textured Air Force 1 Low in bright slime green and white, plus a metallic iridescent pair.",
+        "The shoe features the community's Agama lizard mascot biting the Swoosh, and the insole copies Aso Ebi fabric with Lagos symbols. The iridescent version nods to how lizards seem to shift colour. Lagos gets it first on December 19, with a global SNKRS release on December 21."
       ],
       "pts": [
-        "Seven tracks, fully self-written and produced",
-        "Rock, blues and ballads",
-        "Video for Desember Lagi"
+        "Lagos-exclusive drop December 19; SNKRS December 21",
+        "Slime green croc texture plus an iridescent pair",
+        "Lizard mascot and Aso Ebi insole details"
       ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/bimbim-jelajahi-sisi-personal-lewat-album-solo-perdana-generasi-rubah/",
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/iretidayo-zacchaeus-street-souk-nike-air-force-1-sneaker-collab-slime-green-lagos-release-date-where-to-buy",
+      "min": 4,
+      "img": "img/2026-12-11/s15.jpg",
+      "published": "2026-12-09"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Kiko Kostadinov and Dr. Martens drop a second Made in England pair",
+      "why": "Rock-edged, niche footwear with a tomboy feel",
+      "sum": [
+        "Kiko Kostadinov and Dr. Martens are back with a second Made in England footwear collab, following the first pair that appeared on the runway in November 2025. It is limited edition and out now on Kostadinov's site and select retailers.",
+        "The womenswear TOE BOX shoe mixes a Mary Jane with an Oxford, with a single eyelet, cut-outs and triple contrast stitching, in glossy black croc-embossed or burgundy leather. The menswear STRAP shoe is a workwear-style all-black suede with a heavy Velcro strap."
+      ],
+      "pts": [
+        "TOE BOX Mary Jane-Oxford hybrid in black croc or burgundy",
+        "STRAP shoe in black suede with riveted Velcro strap",
+        "Available now, limited edition"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/kiko-kostadinov-dr-martens-loafers-mary-janes-made-in-england-collab-where-to-buy",
       "min": 3,
-      "q": "Bimbim Generasi Rubah",
-      "img": "img/2026-12-10/s12.jpg",
-      "published": "2026-12-04"
+      "img": "img/2026-12-11/s16.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Miu Miu reworks vintage Wrangler cowboy-cut jeans",
+      "why": "Casual denim with a playful, rock-western twist",
+      "sum": [
+        "Miu Miu has taken vintage Wrangler Cowboy Cut jeans and reworked them with a slimmer leg and hand-applied crisscross lacing. Since each pair starts as a vintage original, fading and wear differ, so no two match.",
+        "The jeans first appeared on the SS27 Paris runway and are the first drop of a bigger upcycled collection, with the full head-to-toe wardrobe due in March 2027. They reach select Miu Miu stores this month, from Milan to Tokyo and New York."
+      ],
+      "pts": [
+        "Upcycled vintage Wrangler with crisscross lacing",
+        "In select Miu Miu stores in December 2026",
+        "Full collection expected March 2027"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/wrangler-miu-miu-upcycled-cowboy-cut-jeans-release-info-collection-announcement",
+      "min": 3,
+      "img": "img/2026-12-11/s17.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike x TEKKEN King collection, with an atmos Indonesia release",
+      "why": "Leopard print and a Jakarta-accessible drop",
+      "sum": [
+        "Nike and TEKKEN are turning their in-game King collaboration into real footwear and apparel, inspired by the character in Tekken 3 and Tekken 8.",
+        "The atmos-exclusive Air Max 1 King PE with custom heel embroidery launched December 10 at atmos stores including Indonesia. The TEKKEN 3 Air Max 1 Low Poly, with grayscale leopard details, plus a leopard-panel tracksuit, retro tees and a balaclava follow on SNKRS on December 18."
+      ],
+      "pts": [
+        "Air Max 1 King PE at atmos Indonesia from December 10",
+        "Low Poly Air Max and apparel on SNKRS December 18",
+        "Grayscale leopard print throughout"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/nike-tekken-king-collection-apparel-footwear-campaign-release-info",
+      "min": 3,
+      "img": "img/2026-12-11/s18.jpg",
+      "published": "2026-12-09"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Studio Nicholson and ASICS rework the HYPERSYNC",
+      "why": "Understated sneaker for a casual, tomboy wardrobe",
+      "sum": [
+        "London label Studio Nicholson and ASICS have released their third collaboration, a refined take on the low-profile HYPERSYNC. It borrows from archival ASICS wrestling shoes and track spikes.",
+        "The shoe pairs breathable mesh with leather overlays and a lattice-patterned appliqué on the sidewalls, finished with box stitching. It comes in two tonal colourways and is available now on Studio Nicholson's site and select retailers."
+      ],
+      "pts": [
+        "Third Studio Nicholson x ASICS collab",
+        "Lattice leather appliqué on ASICS stripes",
+        "Two tonal colourways, available now"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/studio-nicholson-asics-hypersync-sneaker-collab-info-where-to-buy",
+      "min": 3,
+      "img": "img/2026-12-11/s19.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Wu-Tang Clan x Albino & Preto Killa Bees capsule drops today",
+      "why": "Niche, graphic and a bit rock-and-hip-hop",
+      "sum": [
+        "Brazilian jiu-jitsu label Albino & Preto and Wu-Tang Clan release their third capsule today, in black, yellow and white Killa Bees colours.",
+        "It includes heavyweight pearl-weave kimonos with an oversized honeycomb back patch and gold stitching, rash guards and grappling shorts printed with swarming bees, and tees with a Wu emblem made of bees. It goes on sale December 11 at 11 a.m. PST on albinoandpreto.com."
+      ],
+      "pts": [
+        "Drops December 11, 11 a.m. PST",
+        "Kimonos, rash guards, shorts and tees",
+        "Bee and honeycomb graphics"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/wu-tang-clan-albino-preto-collaboration-collection-release-info",
+      "min": 3,
+      "img": "img/2026-12-11/s20.jpg",
+      "published": "2026-12-10"
     },
     {
       "t": "fashion",
       "kind": "Accessories",
-      "h": "Cult Gaia turns the original Bratz into bag charms",
-      "why": "Whimsical, colorful and very niche-collectible",
+      "h": "adidas Originals makes matching Trefoil fits for your dog",
+      "why": "Whimsical and fun",
       "sum": [
-        "Cult Gaia and Bratz have released Bratziez, collectible bag charms based on the four original dolls: Cloe, Jade, Sasha and Yasmin. Each doll wears Cult Gaia details such as rhinestone mesh, Lucky Earrings and plush faux-fur hoods, and has a lip-shaped clip for hanging on a bag.",
-        "The collab took a year to build and was teased on the Fall 2026 NYFW runway. Jasmin Larian Hekmat is creative director of both brands. The charms are sold in limited quantities on cultgaia.com."
+        "adidas Originals Japan is adding pet apparel to its Holiday 2026 accessories line: three styles in eight colourways for dogs and cats, all with Trefoil or Three Stripes branding.",
+        "Options are a raglan tee, a frill tee with sheer trim, and a fleece quarter-zip with a fabric zip garage to protect fur. It goes on sale through adidas Japan on December 11 at 1 a.m. JST."
       ],
       "pts": [
-        "Four dolls, each with a lip-shaped bag clip",
-        "Teased at Cult Gaia's Fall 2026 NYFW show",
-        "Sold only via cultgaia.com, limited stock"
+        "Three styles, eight colourways",
+        "Raglan tee, frill tee and quarter-zip",
+        "On sale December 11 via adidas Japan"
       ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/cult-gaia-bratz-collaboration-accessories-charms-jasmin-larian-hekmat-where-to-buy",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/adidas-originals-japan-pet-holiday-2026-collection-release-info",
       "min": 2,
-      "img": "img/2026-12-10/s13.jpg",
-      "published": "2026-12-09"
+      "img": "img/2026-12-11/s21.jpg",
+      "published": "2026-12-10"
     },
     {
       "t": "fashion",
       "kind": "Collab",
       "h": "Kithmas 2026 for women: Moon Boot, CORDOVA and Fleur du Mal",
-      "why": "Playful, casual layering with a leopard print twist",
+      "why": "Cosy, casual pieces with leopard print",
       "sum": [
-        "Kith Women's holiday drop is its biggest yet, mixing in-house cold-weather pieces like a lambskin shearling duster and bunny sweater with three collaborations.",
-        "CORDOVA returns for the first time since 2019 with mountain wear including an all-over leopard ski suit. Fleur du Mal debuts lace-trimmed lingerie and silk dresses, and Moon Boot reworks the Icon Low in soft felt in a Greige colorway. Everything is available now on kith.com and at select retailers."
+        "Kith Women has launched Kithmas 2026, its largest festive range yet, aimed at parties and lounging at home. It includes a lambskin shearling duster, Fair Isle knits, pajama sets and shearling monogram slippers.",
+        "Collabs include CORDOVA ski wear with an all-over leopard suit, a debut with lingerie label Fleur du Mal, and a first Moon Boot collaboration: the Icon Low in soft felt in an exclusive Greige colourway. It is available now."
       ],
       "pts": [
-        "Leopard-print ski suit from CORDOVA",
         "Moon Boot Icon Low in felt, exclusive Greige",
-        "Available now at Kith"
+        "CORDOVA leopard ski suit",
+        "Available now on Kith's site"
       ],
       "src": "Hypebae",
       "site": "hypebae.com",
       "url": "https://hypebae.com/2026/12/kithmas-kith-women-collection-moon-boot-cordova-fleur-du-mal-collaborations-where-to-buy",
       "min": 3,
-      "img": "img/2026-12-10/s14.jpg",
-      "published": "2026-12-09"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "atmos Pink dresses the New Balance 204V in polka dots",
-      "why": "A colorful, whimsical sneaker this week",
-      "sum": [
-        "atmos Pink's New Balance 204V \"Dolly Dot\" puts pale pink polka dots over black mesh. Laces are swapped for a racing-style nylon strap with pink piping, and the N logo is outlined in pink.",
-        "It follows a November 27 pre-order and releases on December 11, 2026, online and in store via atmos. Price had not been listed."
-      ],
-      "pts": [
-        "Style code U204V2JP, polka dots on black",
-        "Racing-style strap instead of laces",
-        "Releases Dec 11 via atmos"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/atmos-pink-new-balance-204v-dolly-dot-u204v2jp-release-info",
-      "min": 2,
-      "img": "img/2026-12-10/s15.jpg",
-      "published": "2026-12-09"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "John Ross's Born Again Vans Old Skool: only 50 pairs",
-      "why": "Niche, art-led, rock-edged sneaker",
-      "sum": [
-        "Artist John Ross debuts his first Seventh Heaven sneaker, a Vans Old Skool in blue pony hair with extra lacelets arranged as a crucifix. Only 50 pairs exist.",
-        "They go on sale Friday December 11 at the public opening of the Seventh Heaven exhibition in Los Angeles (1120 Seward Street, open December 10 to 14), for $130."
-      ],
-      "pts": [
-        "Blue pony hair Old Skool, $130",
-        "50 pairs, sold at the LA exhibition on Dec 11",
-        "Show runs Dec 10-14"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/john-ross-seventh-heaven-vans-old-skool-release",
-      "min": 2,
-      "img": "img/2026-12-10/s16.jpg",
-      "published": "2026-12-08"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "doublet's Monster Mouth sneaker has a zip-open red toe",
-      "why": "Playful, niche and a little rock",
-      "sum": [
-        "Masayuki Ino's label doublet is releasing the Monster Mouth sneaker, a distressed low-top with a metal zip across the toe that opens to a bright red interior. It debuted on the SS27 Paris runway and takes cues from crocodiles and snakes.",
-        "Colorways are Black, Crocodile and Python, plus a Leopard version exclusive to GR8 and a White one online only. It costs 49,500 yen and lands in Japan on December 12."
-      ],
-      "pts": [
-        "Zip toe reveals red interior",
-        "49,500 yen, Japan release Dec 12",
-        "Leopard exclusive to GR8"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/doublet-monster-mouth-sneaker-releas-gr8-info",
-      "min": 2,
-      "img": "img/2026-12-10/s17.jpg",
-      "published": "2026-12-08"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "Timberland x Denim Tears FW26 lands December 11",
-      "why": "Boots and casual workwear, a nod to your Timberland x Telfar interest",
-      "sum": [
-        "Denim Tears and Timberland launch their first collaboration, including a Wheat and a Black Premium 6-Inch Waterproof Boot, a dark denim Field Boot with gold embroidery, plus denim and black lambskin jackets and pants.",
-        "It drops Friday December 11 at 5 p.m. CET via denimtears.com, African Diaspora Goods in New York and Atlanta, and Denim Tears residencies in Chicago, Seoul and Tokyo. The Black boot, Field Boot and apparel also go through Timberland. The Wheat boot is Denim Tears only."
-      ],
-      "pts": [
-        "Wheat boot exclusive to Denim Tears",
-        "Field Boot in washed denim",
-        "Drop Dec 11, 5 p.m. CET"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/timberland-denim-tears-fall-winter-fw-2026-collaboration-collection-release-info",
-      "min": 3,
-      "img": "img/2026-12-10/s18.jpg",
-      "published": "2026-12-09"
-    },
-    {
-      "t": "fashion",
-      "kind": "News",
-      "h": "Coach grows its &Coach platform with Troye Sivan, Ayra Starr and more",
-      "why": "Casual, youth-led styling",
-      "sum": [
-        "Coach has widened &Coach, the creative platform launched in June 2026, adding Adéla, Ayra Starr, SOYEON and Troye Sivan, plus Yasmin Finney, Geena Meszaros, SNL's Saidah Belo-Osagie and Grace Reiter, and streamers Yonna Jay and Pokimane.",
-        "The Gen Z collaborators now work with these talents to document real moments in photo and film, such as Sivan's first New York apartment and Adéla's headline London show. The Tabby bag features throughout. Stories run on Coach's social channels."
-      ],
-      "pts": [
-        "New cast includes Troye Sivan and Ayra Starr",
-        "Tabby bag in every story",
-        "Shoppable on coach.com"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/coach-and-coach-platform-troye-sivan-adela-ayra-starr-geena-meszaros-tabby-bag-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-10/s19.jpg",
-      "published": "2026-12-09"
-    },
-    {
-      "t": "fashion",
-      "kind": "Style note",
-      "h": "Frankies Bikinis goes snow bunny with its first winter line",
-      "why": "Playful cozy-casual pieces",
-      "sum": [
-        "Frankies Bikinis, known for swimwear, has launched Snow Bunny, its first winter collection. It has knits, cashmere and faux fur in winter whites and soft neutrals with Nordic-style intarsia, plus outerwear and accessories.",
-        "Fuzzy swimwear is aimed at hot tubs and après-ski nights, and sequinned and chiffon party pieces cover the holidays. Founder Francesca Aiello calls it a mix of the brand's universe and all things cozy. It is on the Frankies Bikinis site now."
-      ],
-      "pts": [
-        "Fuzzy swimwear and cozy knits",
-        "Sequin party pieces for New Year's Eve",
-        "Available now online"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/frankies-bikinis-swimwear-winter-collection-clothing-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-10/s20.jpg",
+      "img": "img/2026-12-11/s22.jpg",
       "published": "2026-12-09"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Storm floods Gaza camps as strikes continue under ceasefire",
-      "why": "Gaza humanitarian crisis and ceasefire violations",
+      "kind": "Indonesia",
+      "h": "Papuan students protest across Indonesia, demand new referendum",
+      "why": "Papua, state violence and civil liberties",
       "sum": [
-        "A week-long storm has flooded displacement camps in Gaza. Palestinian Civil Defence and emergency authorities say more than 120,000 tents were flooded or damaged and over 1,000 displacement sites were declared disaster areas. A Health Ministry official told Reuters the situation is catastrophic, citing 13 deaths in the past month, including an infant who died of hypothermia.",
-        "Israeli fire continued despite the October ceasefire. The Wafa news agency reported a drone strike on a camp in Jabalia that killed a six-year-old girl and a 35-year-old man. Gaza's Health Ministry says at least 1,749 Palestinians have been killed since the truce took effect."
+        "Hundreds of Papuan students and activists marched in Jakarta, Jayapura and other cities on Human Rights Day, calling for a new referendum on Papua's status and for troops to be withdrawn. The protests follow the region's deadliest unrest in decades.",
+        "Al Jazeera cites police reports of as many as 62 dead and thousands displaced; the death toll is disputed. Protesters also want an inquiry into an arson attack on a Papuan student dormitory in Kendari that killed one student. President Prabowo has ordered security forces to stop the unrest spreading, and the military says it evacuated over 5,100 people from Wamena."
       ],
       "pts": [
-        "120,000+ tents flooded or damaged, per Civil Defence",
-        "At least 1,749 killed since the October ceasefire, per Gaza Health Ministry",
-        "Strikes in Jabalia and Khan Younis reported on 9 December"
+        "Demands: referendum, troop withdrawal, Kendari arson inquiry",
+        "Police figure of up to 62 dead; toll disputed",
+        "Over 5,100 evacuated from Wamena, per the Air Force"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps",
+      "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum",
       "min": 4,
-      "img": "img/2026-12-10/s21.jpg",
-      "published": "2026-12-09"
+      "img": "img/2026-12-11/s23.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Farmer killed in East Aceh land clash with palm oil firm",
+      "why": "Agrarian conflict and police violence",
+      "sum": [
+        "A long-running land dispute between villagers of Jambo Reuhat and palm oil company PT Bumi Flora turned deadly on 5 December. Aceh Police say Brimob officers clearing a blocked road were confronted, then used tear gas and rubber bullets; five villagers were hurt and farmer Bakhtiar died on the way to hospital.",
+        "A survivor told Mongabay there was no prior argument. The Consortium for Agrarian Reform says police and suspected company thugs fired on about 80 farmers. KontraS Aceh wants an independent forensic probe and Komnas HAM involvement. The company has not commented on this incident."
+      ],
+      "pts": [
+        "Police and farmers give conflicting accounts",
+        "KontraS Aceh demands independent forensic probe",
+        "Company cites land-use rights renewed in 2024"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/08/petani-tewas-dan-luka-luka-buntut-konflik-agraria-dengan-perusahaan-sawit-di-aceh/",
+      "min": 5,
+      "img": "img/2026-12-11/s24.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Toba Pulp Lestari named corporate suspect over alleged pulp mislabeling",
+      "why": "Corporate accountability, Indigenous land rights",
+      "sum": [
+        "Indonesia's Attorney General's Office has named PT Toba Pulp Lestari a corporate suspect, alleging it reported dissolving pulp as paper-grade pulp in sales to affiliates between 2008 and 2025. Investigators say the state may have lost about Rp2 trillion.",
+        "Indigenous groups in Tano Batak have long fought the company over land. AMAN Tano Batak says this case is only a small part of the wrongdoing, and Auriga Nusantara has reported alleged forest violations separately. The company's lawyer had not responded by publication."
+      ],
+      "pts": [
+        "Alleged HS-code manipulation, 2008-2025",
+        "Estimated state loss around Rp2 trillion",
+        "Indigenous groups say forest and land abuses go unaddressed"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "http://mongabay.co.id/2026/12/10/tpl-kena-kasus-dugaan-pemalsuan-laporan-bubur-kertas/",
+      "min": 4,
+      "img": "img/2026-12-11/s25.jpg",
+      "published": "2026-12-10"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Israeli forces arrest Khalida Jarrar in West Bank raids",
-      "why": "Occupation and political prisoners",
+      "h": "Winter storms kill more in Gaza, including 11-day-old baby",
+      "why": "Gaza humanitarian conditions",
       "sum": [
-        "Democracy Now! reports that Israeli forces arrested at least 41 Palestinians in West Bank raids, according to a Palestinian government body. Among them is Khalida Jarrar, a senior figure of the Popular Front for the Liberation of Palestine, who was freed last year in the first group released under a prisoner swap tied to the Gaza ceasefire.",
-        "The outlet adds that Israeli forces killed an 18-year-old, Ahmed Abu Sal, during a raid near Bethlehem over the weekend, and cites more than 1,200 Palestinians killed in the West Bank since the Gaza war began."
+        "Gaza's Health Ministry says an 11-day-old infant died of severe cold at Nasser Medical Complex in Khan Younis, the second child cold-related death this winter. Al Jazeera's reporter counts at least 15 people dead in the storms, among them a child killed when a wall fell on a tent in Gaza City.",
+        "Civil defence in Gaza City says rescuers lack heavy machinery and work with hand tools. AFP also reported Israeli fire killed a three-year-old and a police officer. Democracy Now! reports Palestinian authorities saying over 120,000 tents were flooded or damaged, and NGOs say Israel is blocking more than 150,000 tents at the border."
       ],
       "pts": [
-        "At least 41 arrested, per a Palestinian government body",
-        "Jarrar was released under the ceasefire prisoner swap",
-        "1,200+ killed in the West Bank since 2023, per Democracy Now!"
+        "At least 15 dead in storms, per Al Jazeera",
+        "Shelters lack heating; tents flooded",
+        "NGOs say 150,000+ tents held at the border"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population",
+      "min": 3,
+      "img": "img/2026-12-11/s26.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Palestinian shot dead by settler while in army custody near Efrat",
+      "why": "West Bank settler violence and impunity",
+      "sum": [
+        "Rani Yousef Ibrahim Shtat, 33, was shot dead near the Efrat settlement while being transported in an Israeli military vehicle. He had been arrested in Beit Ummar a day earlier; his family says soldiers beat him and damaged their home during the raid.",
+        "Israeli police say he attacked a soldier with an iron bar and fled, and that an armed passerby opened fire. His family and Palestinian prisoner groups reject that account and demand an independent investigation. Shops in Beit Ummar closed in mourning."
+      ],
+      "pts": [
+        "Police and family give conflicting accounts",
+        "Calls for independent investigation",
+        "Settler violence has risen since the Gaza war began"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://middleeasteye.net/news/palestinian-man-killed-by-settler-while-in-israeli-custody",
+      "min": 3,
+      "img": "img/2026-12-11/s27.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israeli forces detain at least 41 in West Bank raids, including Khalida Jarrar",
+      "why": "Prisoners and occupation",
+      "sum": [
+        "Israeli forces detained at least 41 Palestinians in West Bank raids, according to a Palestinian government body. Among them is Khalida Jarrar, a senior PFLP figure who was freed last year in a prisoner swap tied to the Gaza ceasefire, along with several former prisoners.",
+        "Over the weekend, Israeli forces killed an 18-year-old, Ahmed Abu Sal, during a raid near Bethlehem. Democracy Now! cites figures of over 1,200 Palestinians killed and about 14,000 injured in the West Bank since the Gaza war began in 2023."
+      ],
+      "pts": [
+        "Jarrar re-arrested a year after release",
+        "41+ detained, per Palestinian body",
+        "1,200+ killed in West Bank since 2023, per cited figures"
       ],
       "src": "Democracy Now!",
       "site": "democracynow.org",
-      "url": "https://democracynow.org/2026/12/9/headlines/israeli_forces_arrest_khalida_jarrar_of_the_popular_front_for_the_liberation_of_palestine_in_the_occupied_west_bank",
+      "url": "https://www.democracynow.org/2026/12/9/headlines/israeli_forces_arrest_khalida_jarrar_of_the_popular_front_for_the_liberation_of_palestine_in_the_occupied_west_bank",
       "min": 2,
-      "img": "img/2026-12-10/s22.jpg",
+      "img": "img/2026-12-11/s28.jpg",
       "published": "2026-12-09"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Israel says it killed Hamas military chief Nafez Sabih",
-      "why": "Ceasefire under strain",
+      "kind": "World",
+      "h": "Navi Pillay defends Gaza genocide finding as she accepts Nobel Peace Prize",
+      "why": "International law and accountability for Gaza",
       "sum": [
-        "Prime Minister Netanyahu and Defence Minister Katz said in a joint statement that Israel killed Nafez Sabih, whom they described as head of Hamas's military wing. A relative confirmed his death to Al Jazeera, and Hamas had not commented at the time of reporting.",
-        "Palestinian Civil Defence said the strike on a Gaza City apartment killed at least six people, including a child. Gaza's Ministry of Health puts the toll since October 2023 at 74,812."
+        "Former ICC judge Navi Pillay accepted the 2026 Nobel Peace Prize in Oslo and defended the UN commission she chaired, which concluded Israel committed genocide in Gaza. She said she had been demonised for the commission's work.",
+        "She also criticised attacks on the ICC by major powers and warned that leaders are putting immunity ahead of international law. The Trump administration criticised the report, and Israel's foreign ministry criticised the award."
       ],
       "pts": [
-        "Strike on a Gaza City apartment, per Civil Defence at least six dead",
-        "Israel says Sabih was the fifth Hamas military chief killed since 2023",
-        "Hamas had not commented"
+        "Pillay chaired the UN commission on Gaza",
+        "Urged support for the ICC despite its flaws",
+        "Israel and US criticised the report and award"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize",
       "min": 3,
-      "img": "img/2026-12-10/s23.jpg",
-      "published": "2026-12-06"
+      "img": "img/2026-12-11/s29.jpg",
+      "published": "2026-12-10"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Settlers target three West Bank churches in one night",
-      "why": "Settler violence and West Bank colonisation",
+      "kind": "World",
+      "h": "US-Israel military integration section reportedly cut from NDAA",
+      "why": "Solidarity organizing winning in Congress",
       "sum": [
-        "+972 Magazine reports that settlers attacked three Christian sites in the occupied West Bank in a single night. The worst hit was the fifth-century St. George church in Taybeh, set alight with graffiti reading religious war. Settlers also tried to burn a convent church in Aboud and the church at Faran Monastery.",
-        "Palestinian clergy held the Israeli government responsible and called for international action. Netanyahu and Pope Leo XIV condemned the attacks. Democracy Now! adds that Israel said it demolished six outposts and arrested 13 settlers, which pastor Munther Isaac called public relations."
+        "Congress has reportedly removed Section 219 from the National Defense Authorization Act, a provision that would have deepened US-Israeli military integration, according to the Washington Post as cited by Mondoweiss. Reps Delia Ramirez, Rashida Tlaib, Chuy Garcia, Summer Lee and Ayanna Pressley had urged its removal.",
+        "Mondoweiss credits grassroots pressure and growing bipartisan scepticism. The bill still includes funding for missile programs and joint research with Israel, and AIPAC is now promoting other pro-Israel provisions."
       ],
       "pts": [
-        "Taybeh, Aboud and Faran Monastery targeted",
-        "Israel says 13 settlers arrested, six outposts demolished (per Democracy Now!)",
-        "UN has recorded 4,100+ settler attacks since January 2025, per Democracy Now!"
+        "Section 219 reportedly dropped",
+        "Missile and joint research funding remain",
+        "Result of organizing and lawmaker pressure"
       ],
-      "src": "+972 Magazine",
-      "site": "972mag.com",
-      "url": "https://www.972mag.com/israeli-settler-attacks-churches-west-bank/",
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/the-shift-u-s-israel-integration-section-to-be-removed-from-ndaa/",
+      "min": 4,
+      "img": "img/2026-12-11/s30.jpg",
+      "published": "2026-12-10"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "How a grassroots campaign put BDS on Illinois ballots",
+      "why": "Boycott movement building local power",
+      "sum": [
+        "Activists in Illinois ran a statewide petition drive to put advisory referendums on local ballots about the right to boycott Israel, aimed at the state's 2015 anti-BDS law on pension investments. After succeeding in one township in 2024, petitions in 2026 reached 13 townships and seven won ballot access.",
+        "On 3 November, majorities in all eight municipalities with referendums backed repeal, with support around 68%. Champaign Township reversed its denial and the question goes to a 15 December meeting. Lawmakers have not yet acted."
+      ],
+      "pts": [
+        "Majorities in all eight places backed repeal",
+        "About 68% support statewide, per the article",
+        "Lawmakers yet to act"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/how-a-statewide-grassroots-campaign-put-bds-on-the-ballot-in-illinois/",
       "min": 6,
-      "img": "img/2026-12-10/s24.jpg",
-      "published": "2026-12-03"
+      "img": "img/2026-12-11/s31.jpg",
+      "published": "2026-12-08"
     }
   ]
 }
