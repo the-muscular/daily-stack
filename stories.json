@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T07:52:09.828617+07:00",
+  "date": "2026-12-15",
+  "generated": "2026-12-15T09:27:42.644156+07:00",
   "stories": [
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Dune: Part Three called a worthy end to the saga",
-      "why": "Big-screen event of the month",
+      "h": "Dune: Part Three lands as a worthy finale",
+      "why": "Biggest big-screen event of the month",
       "sum": [
-        "Little White Lies reviews the closing chapter of Denis Villeneuve's trilogy, set around two decades after the last film. Paul Atreides now rules through paranoid, brutal control, while Irulan and a Bene Gesserit ally, joined by a shapeshifter played by Robert Pattinson, scheme to break his hold on the spice trade.",
-        "The critic praises Villeneuve's careful handling, the bigger role for Chani, and strong turns from Chalamet and Anya Taylor-Joy, plus large-scale action. Downsides: a brisk pace leaves little room for relationships, and the dense lore may lose newcomers. It opens 18 December, the same day as Avengers: Doomsday."
+        "Little White Lies calls Denis Villeneuve's closing chapter a strong end to his Dune trilogy. The film follows Paul after he has gone from rebel hero to ruler, and leans into the darker side of that power. Hannah Strong credits Villeneuve and co-writer Brian K. Vaughan with changes that give Chani more agency, and singles out Timothée Chalamet, Anya Taylor-Joy and an unsettling Robert Pattinson.",
+        "The crowded cast squeezes some characters, and newcomers may struggle with the dense lore. Still, the spectacle and action are praised, and the review argues Villeneuve has little to fear from Avengers: Doomsday opening the same day. It opens 18 December and runs 150 minutes."
       ],
       "pts": [
-        "Scores: Anticipation 4, Enjoyment 4, In Retrospect 5 (out of 5)",
-        "Praised for craft and action scale; lore-heavy and fast",
-        "Opens 18 December against Avengers: Doomsday"
+        "Scores 4/4/5 (anticipation, enjoyment, in retrospect)",
+        "Opens 18 Dec worldwide, same day as Avengers: Doomsday",
+        "Chani gets more agency than in the novel"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
@@ -22,72 +22,248 @@
       "min": 4,
       "q": "Dune: Part Three",
       "score": "4/5",
-      "scoreNote": "Little White Lies (Enjoyment)",
+      "scoreNote": "Little White Lies",
       "published": "2026-12-09"
     },
     {
       "t": "movies",
-      "kind": "Festival",
-      "h": "Rotterdam picks Candy Kings and Rita and Wil to open and close 2027",
-      "why": "Festival picks plus an Indonesian film",
+      "kind": "Box office",
+      "h": "Hunger Games holds No. 1 worldwide before 'Dunesday'",
+      "why": "Sets up next weekend's showdown",
       "sum": [
-        "The International Film Festival Rotterdam runs 28 January to 7 February 2027. Danish director Ula Salim's crime drama Candy Kings opens it, with a small-time crook trying to break into the black market for smuggled candy while raising his young son. French director Anais Volpe's Rita and Wil, a romance starring Camille Lou and Dali Benssalah, closes the festival.",
-        "Other strands include Wim Wenders' film on architect Peter Zumthor, Kore-eda Hirokazu's Sheep in the Box, and, in the Cinema Regained programme, Fuad Fauji's I Want to Live, Ida Farida, a portrait of a pioneering Indonesian female filmmaker."
+        "The Hunger Games: Sunrise on the Reaping topped the global box office for a fourth weekend with $28.2m, lifting its total to $554.9m. It dipped only 44%, its best hold so far, though it is not expected to pass Mockingjay Part 2. Disney's animated Hexed was second with $16m and has now crossed $100m, while Angel Studios' Zero A.D. opened third, almost entirely in North America.",
+        "It was a soft weekend overall, with the industry waiting for Avengers: Doomsday and Dune: Part Three. Both start rolling out on 16 December and go wide on 18 December, and could deliver the year's biggest weekend."
       ],
       "pts": [
-        "Festival dates: 28 Jan to 7 Feb 2027",
-        "Opener Candy Kings (Ula Salim); closer Rita and Wil (Anais Volpe)",
-        "Indonesian film I Want to Live, Ida Farida screens in Cinema Regained"
+        "Sunrise on the Reaping: $554.9m worldwide",
+        "Hexed and Focker In-Law both passed $100m",
+        "Avengers and Dune open together from 16–18 Dec"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/rotterdam-film-festival-unveils-opening-and-closing-films-for-2027-edition/5223255.article",
+      "url": "https://www.screendaily.com/news/the-hunger-games-leads-global-box-office-ahead-of-hexed-as-cinemas-await-dunesday/5223334.article",
       "min": 3,
-      "q": "Candy Kings",
-      "img": "img/2026-12-13/s02.jpg",
-      "published": "2026-12-10"
+      "q": "The Hunger Games: Sunrise on the Reaping",
+      "img": "img/2026-12-15/s02.jpg",
+      "published": "2026-12-14"
     },
     {
       "t": "movies",
-      "kind": "Festival",
-      "h": "Which UK and Irish films are heading to Sundance 2027",
-      "why": "Early look at 2027 indie buzz",
+      "kind": "News",
+      "h": "Early Oscar and Bafta acting frontrunners",
+      "why": "Your watchlist for awards season",
       "sum": [
-        "Sundance's first Colorado edition runs 21 to 31 January, and Screen Daily counts 16 world premieres with UK or Irish producers among 102 films, down from 20 last year. Highlights include Violence Violence, Antonia Campbell-Hughes' thriller with Andrea Riseborough and Guy Pearce, and Emily Mortimer's directing debut Dennis.",
-        "Also listed are Simon Woods' dark comedy The Worst with Keira Knightley and Alicia Vikander, Asif Kapadia's 70 Up, and a string of documentaries in competition."
+        "Screen Daily maps out the acting races as awards season heats up. Julianne Moore in The Debut is seen as the lead-actress favourite, with Olivia Wilde in The Invite her main rival and Obsession breakout Inde Navarrette in the mix. Lead actor looks wide open, with John Malkovich (Wild Horse Nine), Andrew Scott (Elsinore), Robert Pattinson, Ryan Gosling (Project Hail Mary) and Matt Damon (The Odyssey) among the names.",
+        "In supporting categories, The Odyssey's Anne Hathaway and Samantha Morton feature, while Colman Domingo in Michael is rated the strongest supporting-actor Oscar contender. Several non-English performances, including Sandra Hüller and Jeon Do-yeon, are also in contention."
       ],
       "pts": [
-        "Sundance runs 21-31 January in Colorado",
-        "16 UK/Irish world premieres out of 102 films",
-        "Violence Violence, Dennis and The Worst are among the headline titles"
+        "Julianne Moore leads best actress talk",
+        "Lead actor race is crowded and open",
+        "Colman Domingo (Michael) tops supporting actor"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/which-uk-and-irish-projects-and-talent-are-heading-to-sundance-2027/5223265.article",
-      "min": 4,
-      "img": "img/2026-12-13/s03.jpg",
-      "published": "2026-12-11"
+      "url": "https://www.screendaily.com/features/who-are-the-early-oscar-and-bafta-frontrunners-in-the-acting-categories/5223159.article",
+      "min": 8,
+      "img": "img/2026-12-15/s03.jpg",
+      "published": "2026-12-14"
     },
     {
       "t": "movies",
-      "kind": "Interview",
-      "h": "How the Wuthering Heights team built Emerald Fennell's world",
-      "why": "Design-forward, stylised filmmaking",
+      "kind": "News",
+      "h": "Paul Feig and Inde Navarrette team up on 'Pretend'",
+      "why": "Next move for 2026's horror breakout star",
       "sum": [
-        "At Screen International's first FYC London event, costume designer Jacqueline Durran, production designer Suzie Davies and make-up designer Sian Miller explained how they realised Fennell's take on the Bronte novel, with Margot Robbie and Jacob Elordi. Fennell asked them to see it as a 14-year-old girl would, as an oversized melodrama.",
-        "Davies blended German expressionism with brutalism, nature seems to invade the Heights but is shut out of Thrushcross Grange, and Cathy's palette stays black, white and red. Most shooting was on stages at Elstree rather than the moors."
+        "Lionsgate has bought Pretend, a not-yet-published book by Temple Fury, as a vehicle for Obsession star Inde Navarrette, who will lead and produce. Paul Feig will direct, Christina Hodson will write the adaptation, and no plot details have been shared.",
+        "The studio is repeating the early-buy approach it used on The Housemaid, also directed by Feig, which grossed over $400m worldwide; its sequel arrives in December 2027. Navarrette broke out with the low-budget horror Obsession, which earned $524m and put her in awards talk, and she is also set for the next X-Men film."
       ],
       "pts": [
-        "Brief: a larger-than-life melodrama through a teenager's eyes",
-        "Cathy's wardrobe built on black, white and red",
-        "Mostly shot at Sky Studios Elstree"
+        "Book bought before publication",
+        "Feig directs, Hodson writes",
+        "Follows The Housemaid's playbook"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/architecture-of-feeling-how-the-creative-team-behind-wuthering-heights-translated-emerald-fennells-vision/5223211.article",
-      "min": 4,
-      "q": "Wuthering Heights",
-      "published": "2026-12-10"
+      "url": "https://www.screendaily.com/news/obsession-breakout-indie-navarrette-paul-feig-partner-with-lionsgate-on-pretend/5223384.article",
+      "min": 2,
+      "q": "Pretend Paul Feig",
+      "img": "img/2026-12-15/s04.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "UK: Hunger Games stays top as Ebenezer climbs",
+      "why": "Quiet week before the blockbusters",
+      "sum": [
+        "In the UK and Ireland, Sunrise on the Reaping led for a fourth weekend with £1.5m and £28.6m in total, and should soon pass Mockingjay Part 2. Johnny Depp's Ebenezer rose to second with a 5% gain as Christmas nears, ahead of Focker In-Law and Hexed.",
+        "The top five fell to its lowest level since September before next week's Avengers and Dune openings. Notable runs: A24's You Can See Everything became the territory's top-grossing non-music documentary, Ramayana: Rise of a Legend is now the biggest Indian film ever there, and The Odyssey is close to entering the all-time top ten."
+      ],
+      "pts": [
+        "Ebenezer up 5% in its fifth week",
+        "You Can See Everything: record documentary",
+        "Ramayana is UK's top Indian release ever"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/hunger-games-retains-uk-ireland-box-office-lead-as-ebenezer-rises-up-chart/5223345.article",
+      "min": 5,
+      "img": "img/2026-12-15/s05.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Parquet Courts book first show since 2022",
+      "why": "Indie-rock favourites back on stage",
+      "sum": [
+        "Parquet Courts will play their first concert in four years this Friday, 18 December, at TV Eye, a roughly 250-capacity club in Ridgewood, Queens. The new band Silk Fence, made up of members of Guerilla Toss, SML and PC Worship, opens. Tickets go on sale the day after the announcement, and Stereogum expects them to vanish fast.",
+        "The band has been quiet since 2021's Sympathy For Life, the follow-up to their breakthrough Wide Awake!. Frontman Andrew Savage has since moved to France and has been busy with solo work and a new project, Iconic Fugues, so there is no word yet on new Parquet Courts music."
+      ],
+      "pts": [
+        "Friday 18 Dec at TV Eye, Ridgewood (about 250 capacity)",
+        "First Parquet Courts show since 2022",
+        "No new album announced"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2540869/parquet-courts-announce-first-show-since-2022/news",
+      "min": 2,
+      "q": "Parquet Courts Sympathy For Life",
+      "img": "img/2026-12-15/s06.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Clairo has finished her fourth album",
+      "why": "Indie-pop album to watch for next year",
+      "sum": [
+        "Clairo says the follow-up to 2024's Charm is finished. She posted a photo on Saturday promising to see fans next year, then said in a Sunday TikTok that she feels a little scared because the record is different and challenging for her. She also hinted that some familiar voices appear on it.",
+        "In May she had already called the album a very different record. Since then she has guested on music by Ryan Beatty, 54 Ultra, El Michels Affair and Daniele Luppi. Stereogum notes she was reported to be in the studio with SZA earlier this year. There is no title or release date yet."
+      ],
+      "pts": [
+        "Album four is done; release expected in 2027",
+        "She calls it a different, challenging record",
+        "Possible guest: SZA (unconfirmed)"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2540661/clairo-discusses-newly-completed-fourth-album/news",
+      "min": 2,
+      "q": "Clairo Charm",
+      "img": "img/2026-12-15/s07.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Stereogum readers pick Olivia Rodrigo as 2026's best",
+      "why": "Year-end indie list for your queue",
+      "sum": [
+        "Stereogum's annual readers' poll, the Gummy Awards, puts Olivia Rodrigo's you seem pretty sad for a girl so in love at No. 1 for albums. Her song The Cure also tops the songs list. Slayyyter, Ratboys, Boards Of Canada and Westside Cowboy round out the top five albums.",
+        "Further down the album list are Phoebe Bridgers' Lost Weekend, underscores, Madonna's Confessions II, PISS and This Is Lorelei. On the songs side, The War On Drugs' Who's That comes second, followed by Westside Cowboy, Tinashe and Man/Woman/Chainsaw. Kevin Morby's Javelin closes the top ten. Slayyyter, Westside Cowboy and PISS made both lists."
+      ],
+      "pts": [
+        "No. 1 album and song: Olivia Rodrigo",
+        "Indie picks: Ratboys, Phoebe Bridgers, PISS, This Is Lorelei",
+        "War On Drugs' Who's That is the No. 2 song"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2536665/the-gummy-awards-your-top-10-albums-and-songs-of-2026/lists/gummy-awards",
+      "min": 5,
+      "q": "Ratboys Singin' To An Empty Chair",
+      "img": "img/2026-12-15/s08.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Dutch Uncles share slow-burning single Chosen",
+      "why": "Sophisticated British art-pop for indie ears",
+      "sum": [
+        "Manchester art-pop band Dutch Uncles have released Chosen, the second single from Polygon Hotel. The album comes out 19 February on Memphis Industries and follows last month's lead single, No Note. Singer Duncan Wallis says the song is about letting go of a harsh inner voice that had steered him for too long. He sings it in a style he likens to Talk Talk's Mark Hollis.",
+        "Bassist Robin Richards says the track grew out of a short marimba loop scrambled through a randomizing pedal. The slower tempo left room for big guitar and bass riffs, and the band added layers of synths, percussion and improvised parts in the studio."
+      ],
+      "pts": [
+        "Album Polygon Hotel out 19 Feb",
+        "Began as a looped marimba idea",
+        "Vocals inspired by Talk Talk's Mark Hollis"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2540865/dutch-uncles-chosen/music",
+      "min": 2,
+      "q": "Dutch Uncles Chosen",
+      "img": "img/2026-12-15/s09.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Sonics frontman Gerry Roslie dies at 82",
+      "why": "A root of the alt-rock you love",
+      "sum": [
+        "Gerry Roslie, the screaming voice of the Tacoma garage-rock band the Sonics, has died at 82. The director of a documentary about the band confirmed the news, and no cause was given. Roslie joined on keyboards in 1963 and became lead singer a year later. He wrote their debut single, The Witch, and sang on the classic albums Here Are The Sonics and Boom.",
+        "The band's raw sound later shaped punk, grunge and acts from Nirvana to the White Stripes. After the band split, Roslie left music for decades. A reunion began in 2007 and produced This Is The Sonics in 2015. He stopped touring in 2016."
+      ],
+      "pts": [
+        "Wrote and sang The Witch",
+        "Raw sound fed punk and grunge",
+        "Reunion album This Is The Sonics (2015)"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2540596/the-sonics-frontman-gerry-roslie-dead-at-82/news",
+      "min": 3,
+      "q": "The Sonics Here Are The Sonics",
+      "img": "img/2026-12-15/s10.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Majelis Lidah Berduri revive a 2004 cult song",
+      "why": "Indonesian indie classic, refreshed",
+      "sum": [
+        "Yogyakarta band Majelis Lidah Berduri (Melbi) released a new recording on 10 December of Sepasang Kekasih yang Pertama Bercinta di Luar Angkasa, a song from their 2004 debut. They call it a 22nd-birthday gift to the song and say the earlier version keeps its meaning. The new arrangement follows how the song grew on stage, although they have not played it live for about ten years.",
+        "It was recorded in November at Studio Kua Etnika with Ugoran Prasad on vocals and lyrics. The video playfully imagines Melbi as a 1990s TV-era rock band."
+      ],
+      "pts": [
+        "Out 10 Dec on Melbi's YouTube channel",
+        "New arrangement shaped by years of live shows",
+        "Video styled like a 1990s rock clip"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/majelis-lidah-berduri-rilis-ulang-sepasang-kekasih-yang-pertama-bercinta-di-luar-angkasa/",
+      "min": 3,
+      "q": "Majelis Lidah Berduri Sepasang Kekasih yang Pertama Bercinta di Luar Angkasa",
+      "img": "img/2026-12-15/s11.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Warren Hue and NIKI sing about Jakarta's Senayan",
+      "why": "Hometown Jakarta song from 88rising alumni",
+      "sum": [
+        "Warren Hue has released SENAYAN, featuring NIKI. The song is a tribute to the Jakarta neighbourhood where both singers grew up, and it paints a night drive past its towers, lights and green spaces. It opens his upcoming album WARREN, due in 2027, and continues his move into R&B and electronic sounds.",
+        "Warren made three to five demos before NIKI came on board and says the song only came together once she joined. He also borrowed rhythmic ideas from Owl City. It is their second collaboration after California with Rich Brian in 2021, and it follows his November single DROPTOP."
+      ],
+      "pts": [
+        "Opens Warren Hue's 2027 album WARREN",
+        "Second collaboration with NIKI after California",
+        "A love letter to Senayan, Jakarta"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/warren-hue-gandeng-niki-kenang-kawasan-tempat-mereka-tumbuh-lewat-senayan/",
+      "min": 3,
+      "q": "Warren Hue NIKI SENAYAN",
+      "img": "img/2026-12-15/s12.jpg",
+      "published": "2026-12-14"
     },
     {
       "t": "music",
@@ -104,461 +280,402 @@
       "min": 0
     },
     {
-      "t": "music",
-      "kind": "News",
-      "h": "Yo La Tengo end Hanukkah run, tease new album and 2027 tour",
-      "why": "Indie and alt-rock staples",
-      "sum": [
-        "Yo La Tengo closed their annual Hanukkah residency at Bowery Ballroom with a parade of guests. Luna, Wussy, Rickie Lee Jones, Dinosaur Jr. and the Sun Ra Arkestra opened different nights, while Fugazi's Brendan Canty, J Mascis and Lou Barlow joined the trio for covers.",
-        "The band also confirmed a new album due next year, their first since 2023, plus a North American tour running from May to June 2027."
-      ],
-      "pts": [
-        "New album coming in 2027",
-        "US and Canada tour, May to June",
-        "Guests included J Mascis and Lou Barlow"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2535966/yo-la-tengo-cover-billy-joel-with-lou-barlow-velvet-underground-with-j-mascis-at-hanukkah-show/news",
-      "min": 3,
-      "img": "img/2026-12-13/s06.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "music",
-      "kind": "New list",
-      "h": "Stereogum's 5 best songs of the week: yeule, Clairo, Racing Mount Pleasant",
-      "why": "Quick indie and alt picks",
-      "sum": [
-        "This week's pick of five tracks spans glitchy electro-pop from yeule's Fake Plastic, a psychedelic Daniele Luppi and Clairo collaboration, Roc Marciano with a Q-Tip verse, and Don Toliver's club cut with Tame Impala and FKA twigs.",
-        "The indie standout is Racing Mount Pleasant's Swimmers, a sprawling song built on saxophone and distorted guitar about reaching toward someone."
-      ],
-      "pts": [
-        "yeule, Clairo, Roc Marciano, Don Toliver",
-        "Racing Mount Pleasant is the guitar pick"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2534891/the-5-best-songs-of-the-week-655/lists/the-5-best-songs-of-the-week",
-      "min": 4,
-      "q": "Racing Mount Pleasant Swimmers",
-      "img": "img/2026-12-13/s07.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "music",
-      "kind": "New list",
-      "h": "Best Fit staff pick 32 overlooked albums of 2026",
-      "why": "Indie discovery list",
-      "sum": [
-        "The Line of Best Fit's writers share a year-end list of underappreciated records across indie-pop, punk, jazz, screamo and Argentine trap.",
-        "Picks include Sibille Attar's Amor Fati, Julia Jacklin's The Gem, Dillom's dance-punk LA NUEVA VIOLENCIA and Hesse Kassel's post-rock album Morir saltando, each with a short blurb and listening link."
-      ],
-      "pts": [
-        "32 records, many under the radar",
-        "Includes Julia Jacklin's The Gem"
-      ],
-      "src": "The Line of Best Fit",
-      "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/features/staff-picks-best-albums-2026",
-      "min": 8,
-      "img": "img/2026-12-13/s08.jpg",
-      "published": "2026-12-07"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Hindia brings Post Order Set to Jakarta and Yogyakarta in January",
-      "why": "Indonesian indie scene",
-      "sum": [
-        "Hindia will play his electronic-leaning Post Order Set at Post Order Party events in Jakarta on 27 January 2027 and Yogyakarta on 29 January. Each city has its own lineup.",
-        "It follows his electronic-style show at Synchronize Fest 2026, and Yogyakarta gets a longer set. Tickets open 14 December via hindia1024.com; the setlist is not announced."
-      ],
-      "pts": [
-        "Jakarta 27 Jan, Yogyakarta 29 Jan 2027",
-        "Tickets on sale 14 December"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/hindia-lanjutkan-post-order-set-di-jakarta-dan-yogyakarta/",
-      "min": 2,
-      "img": "img/2026-12-13/s09.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Gotye sues Doechii for $10 million over Anxiety sample",
-      "why": "Big music-industry story",
-      "sum": [
-        "Doechii's hit Anxiety grew out of a 2019 mixtape track over Gotye and Kimbra's well-known song. Gotye says he never approved the sample and has received no money from it.",
-        "His suit seeks $10 million from the rapper and her labels. The filing says clearance was requested only two days before release, and no deal followed."
-      ],
-      "pts": [
-        "$10 million sought",
-        "Clearance asked two days before release"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2536453/gotye-sues-doechii/news",
-      "min": 2,
-      "img": "img/2026-12-13/s10.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "J. Cole expands 4 Your Eyez Only with unreleased songs",
-      "why": "Rap, close to your Kendrick taste",
-      "sum": [
-        "For the album's 10th anniversary, J. Cole is releasing an expanded edition with five bonus tracks, three of them previously unreleased: Javari, Live Long, and Who Do You Love featuring Kaye Fox.",
-        "Two others, False Prophets and Everybody Dies, were already out as standalone releases. Cole says he cut each from the original to keep the storytelling tight."
-      ],
-      "pts": [
-        "Three unreleased songs",
-        "Anniversary edition of 2016 album"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2536105/j-cole-shares-three-previously-unreleased-songs-on-4-your-eyez-only-10th-anniversary-edition/music",
-      "min": 2,
-      "q": "J. Cole 4 Your Eyez Only 10th anniversary",
-      "img": "img/2026-12-13/s11.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "music",
-      "kind": "Best New Track",
-      "h": "Stove God Cooks and Pusha T team up on Stained Ceilings (Part 2)",
-      "why": "Rap pick",
-      "sum": [
-        "Stove God Cooks shared a new Swizz Beatz-produced track with Pusha T and announced his second album, All This For Me?, for 19 February via Babygrande and Warner.",
-        "It follows last month's single after he settled a dispute with his label. The two rappers previously linked on Clipse's F.I.C.O."
-      ],
-      "pts": [
-        "Album out 19 February",
-        "Produced by Swizz Beatz"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2536518/stove-god-cooks-announces-new-album-release-date-shares-stained-ceilings-part-2-feat-pusha-t/music",
-      "min": 2,
-      "q": "Stove God Cooks Stained Ceilings Part 2",
-      "img": "img/2026-12-13/s12.jpg",
-      "published": "2026-12-11"
-    },
-    {
       "t": "fashion",
-      "kind": "Restock",
-      "h": "Telfar's Tail Bag drops Tuesday 15 December",
-      "why": "Telfar is your brand; set a reminder for tomorrow night",
+      "kind": "Accessories",
+      "h": "Telfar's new Tail Bag drops today",
+      "why": "Telfar drop, colourful options",
       "sum": [
-        "Telfar's own site is promoting a new Tail Bag, set to go live on Tuesday 15 December at 11am ET (10pm in Jakarta). The homepage also points to the FW26 collection and a Black Friday/Cyber Monday collection page.",
-        "The only stock note on the page is a sold-out Snow Leopard Skully in brown, so past drops have cleared fast. No price or colourways were listed yet."
+        "Telfar is releasing a new style, the Tail Bag, on Tuesday 15 December at 11am New York time. That is 11pm tonight in Jakarta. The product page shows it worn across the body in a city street video, then unzipped on a white background.",
+        "It costs $120 and comes in five colours: Black, Fox, Red, Arctic and Blue. All five were marked Coming Soon before the drop. The page lists no sizes or materials. The homepage also points to a new FW26 collection and a holiday sale section."
       ],
       "pts": [
-        "Drop: Tue 15 Dec, 11am ET",
-        "FW26 collection is live on the site",
-        "Snow Leopard Skully (brown) is sold out"
+        "Drops 15 Dec, 11am ET (11pm WIB)",
+        "$120, five colours incl. Red and Blue",
+        "Fresh FW26 collection live on the site"
       ],
       "src": "Telfar",
       "site": "telfar.net",
-      "url": "https://www.telfar.net/",
+      "url": "https://telfar.net/collections/tail-bag",
       "min": 1,
-      "published": "2026-12-13"
+      "img": "img/2026-12-15/s14.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Collina Strada x Converse Chuck Taylor Plié",
+      "why": "Playful niche label on a casual classic",
+      "sum": [
+        "Converse and Hillary Taymour's Collina Strada have turned the Chuck Taylor into a dance-inspired shoe called the Plié. It has a two-piece midsole for easier movement, a light low profile, squared asymmetric toes, textured uppers with frayed raw edges and custom charms.",
+        "It first appeared at Collina Strada's NYFW show at Storm King, where Carly Rae Jepsen performed in a pair. It goes on sale 15 December through the Collina Strada and Converse websites and select stores. Hypebae didn't list a price or colourways."
+      ],
+      "pts": [
+        "On sale from 15 Dec",
+        "Frayed edges, charms, split sole",
+        "Collina Strada and Converse sites"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/converse-collina-strada-chuck-taylor-plie-sneaker-nyfw-collab-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-15/s15.jpg",
+      "published": "2026-12-14"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "atmos Pink dresses the New Balance 204V in pale pink polka dots",
-      "why": "Playful, colourful sneaker in a casual silhouette",
+      "h": "Feature x Saucony: water-park colours",
+      "why": "Loud colour, easy everyday runner",
       "sum": [
-        "atmos Pink has reworked the New Balance 204V with a pale pink polka-dot print laid over black mesh. Pink piping and a pink outline on the N logo finish the look.",
-        "It went on sale online and in atmos stores in Japan on 11 December, after an earlier pre-order window. Price had not been confirmed."
+        "LA boutique Feature has a new Saucony ProGrid Omni 9 called Lost in the Desert. It is inspired by Lake Dolores, an abandoned Mojave water park that skaters and graffiti artists now use. The faded slide colours become green, orange, red, blue and fuchsia overlays on a sandy beige mesh, with black strips between them.",
+        "The tongues don't match: one has Feature branding and the other Saucony's. The insoles carry Lake Dolores references. After a 10 December pre-release, it launches 19 December in unisex sizes for $165 at Feature stores and online."
       ],
       "pts": [
-        "Colourway: polka dots over black mesh, pink accents",
-        "Released 11 Dec via atmos (Japan)",
-        "SKU U204V2JP, price TBD"
+        "Release 19 Dec, $165",
+        "Multicolour overlays on sand mesh",
+        "Mismatched tongues"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/atmos-pink-new-balance-204v-dolly-dot-u204v2jp-release-info",
+      "url": "https://hypebeast.com/2026/12/feature-saucony-progrid-omni-9-lost-in-the-desert-collaboration-release-info",
       "min": 2,
-      "img": "img/2026-12-13/s14.jpg",
+      "img": "img/2026-12-15/s16.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Street Souk's lizard Air Force 1",
+      "why": "Bright, community-led sneaker story",
+      "sum": [
+        "Street Souk, the Lagos streetwear convention Iretidayo Zacchaeus started in 2018, has its first Nike collab. The Air Force 1 Low comes in two versions. One is slime green with a croc texture based on the Agama lizard, Street Souk's mascot. The other, called Gamma, is iridescent.",
+        "Green and white stand for Nigeria. The insole is printed like Aso Ebi fabric, with Lagos symbols and the Eyo masquerade, and the lizard is shown biting the Swoosh. It launches in Lagos on 19 December, then worldwide on Nike SNKRS on 21 December. No price yet."
+      ],
+      "pts": [
+        "Lagos 19 Dec, SNKRS 21 Dec",
+        "Slime green croc or iridescent",
+        "Lagos culture printed on the insole"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/iretidayo-zacchaeus-street-souk-nike-air-force-1-sneaker-collab-slime-green-lagos-release-date-where-to-buy",
+      "min": 4,
+      "img": "img/2026-12-15/s17.jpg",
       "published": "2026-12-09"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "Gallery Dept. x OTW by Vans Authentic 44 gets paint splatters",
-      "why": "Colourful, artsy, skate-adjacent sneaker",
+      "h": "Celine x Reebok Freestyle Lo, round two",
+      "why": "Clean retro low-top in new colours",
       "sum": [
-        "Gallery Dept. teamed up with OTW by Vans on the Authentic 44, covering the classic checkerboard pattern in paint splatters. The black-and-white base is hit with teal, yellow, orange, coral-red, black and white paint across the toe box and front midsole.",
-        "It was due to launch on 10 December in Japan through ABC-MART Japan and select retailers. Pricing was still to be confirmed."
+        "Celine and Reebok have brought back their Freestyle Lo for winter, after the pair's first collab earlier this year. The shoe is based on Reebok's 1982 aerobics low-top, given Celine's Parisian styling.",
+        "There are eight new colourways, including a burgundy one. Hypebae names only the burgundy and gives no price. The pairs are on sale now through Celine's website and select retailers."
       ],
       "pts": [
-        "Checkerboard base with multicolour splatter",
-        "Launch 10 Dec in Japan",
-        "Price not yet confirmed"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info",
-      "min": 2,
-      "img": "img/2026-12-13/s15.jpg",
-      "published": "2026-12-07"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "doublet's Monster Mouth sneaker comes in croc, python and leopard",
-      "why": "Whimsical niche label with a loud, playful shoe",
-      "sum": [
-        "Japanese label doublet, known for its whimsical streak, has released the Monster Mouth Sneaker, inspired by ferocious beasts. The main lineup comes in black, crocodile and python versions.",
-        "A leopard edition is exclusive to the shop GR8, and a white version is sold only on doublet's online store. It costs 49,500 yen with tax, with early domestic release on 12 December."
-      ],
-      "pts": [
-        "49,500 yen, early release 12 Dec in Japan",
-        "Leopard at GR8 only; white online only",
-        "Black, crocodile and python in the main run"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/doublet-monster-mouth-sneaker-releas-gr8-info",
-      "min": 2,
-      "img": "img/2026-12-13/s16.jpg",
-      "published": "2026-12-08"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "Juicy Couture gives the velour tracksuit a Disney makeover",
-      "why": "Colourful, campy Y2K casualwear",
-      "sum": [
-        "Juicy Couture has made five character-inspired velour tracksuits based on Cinderella, Tiana, Aurora, Cruella and the Evil Queen. The Cruella set has an all-over Dalmatian print, while the others use graphics, diamantes, embroidery and glitter.",
-        "The campaign was shot at Disneyland Paris. The pieces are available now on Juicy Couture's website; no prices were listed in the article."
-      ],
-      "pts": [
-        "Five Disney-character tracksuits",
-        "Cruella set has a Dalmatian print",
-        "Available now on Juicy Couture's site"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/juicy-couture-disney-collaboration-velour-tracksuit-release-date-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-13/s17.jpg",
-      "published": "2026-12-11"
-    },
-    {
-      "t": "fashion",
-      "kind": "Style note",
-      "h": "Lily McMenamy plays seven selves in Miista's AW26 film",
-      "why": "Playful footwear label with a character-driven take on style",
-      "sum": [
-        "Miista's AW26 campaign, The Seven Sides of Lily, is a short fashion film directed by Vincent Ferrané. Lily McMenamy plays a fictional version of herself juggling seven personalities while getting dressed in a Paris apartment.",
-        "The film introduces a collection built around flexible dressing that shifts with the wearer. The article lists no individual products, prices or dates."
-      ],
-      "pts": [
-        "Directed by Vincent Ferrané",
-        "Seven personalities, one apartment",
-        "Collection details on Miista's site"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/miista-lily-mcmenamy-campaign-film-shoes-footwear-boots-where-to-buy",
-      "min": 2,
-      "published": "2026-12-11"
-    },
-    {
-      "t": "fashion",
-      "kind": "Collab",
-      "h": "Kiko Kostadinov and Dr. Martens return with a second Made in England drop",
-      "why": "Rock-leaning boots and tomboy-friendly shoes",
-      "sum": [
-        "Kiko Kostadinov and Dr. Martens have released a second Made in England footwear drop in earth tones. The womenswear TOE BOX shoe mixes a Mary Jane and an Oxford, in glossy black croc-embossed or burgundy leather, with cut-outs and contrast stitching.",
-        "The menswear STRAP shoe is all-black suede with a riveted crossover Velcro strap. Both have rounded toes and Goodyear-welted construction. It is limited edition and available now; no price was listed."
-      ],
-      "pts": [
-        "TOE BOX: Mary Jane-Oxford hybrid in croc or burgundy",
-        "STRAP: black suede with Velcro",
-        "Limited edition, available now"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/kiko-kostadinov-dr-martens-loafers-mary-janes-made-in-england-collab-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-13/s19.jpg",
-      "published": "2026-12-10"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Celine x Reebok Freestyle Lo returns in eight new colourways",
-      "why": "Casual retro sneaker with a colour choice",
-      "sum": [
-        "Celine's sneaker collaboration with Reebok is back with a winter follow-up to its debut. It is built on the 1982 Reebok Freestyle Lo and comes in eight colourways, including a burgundy shade.",
-        "The pairs are available now on Celine's website and select retailers. Price and a specific release date were not stated."
-      ],
-      "pts": [
-        "Eight colourways on the 1982 Freestyle Lo",
-        "Available now via Celine and select retailers",
-        "Price not stated"
+        "Eight new colourways",
+        "Retro 1982 aerobics shape",
+        "Available now at Celine"
       ],
       "src": "Hypebae",
       "site": "hypebae.com",
       "url": "https://hypebae.com/2026/12/celine-reebok-freestyle-lo-sneaker-new-colorways-release-info-where-to-buy",
       "min": 2,
-      "img": "img/2026-12-13/s20.jpg",
-      "published": "2026-12-12"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Parliament elects Amran Sulaiman as new vice president",
-      "why": "Indonesian government and power politics",
-      "sum": [
-        "Indonesia's parliament chose Agriculture Minister Andi Amran Sulaiman as vice president on 11 December, with 715 of 727 votes, after Gibran Rakabuming Raka resigned on 12 November amid a dispute over his eligibility. Amran, 58, belongs to no party and was picked from two candidates put forward by President Prabowo Subianto.",
-        "Analysts quoted by Al Jazeera disagree on what it means: one sees stability, another a shifting balance of power. The vote came as Prabowo faces falling public support and a wiretapping investigation. A Papuan legislator interrupted the session to protest the silence on deaths in Papua."
-      ],
-      "pts": [
-        "715 of 727 votes; term runs to 2029",
-        "Replaces Gibran, who resigned 12 Nov",
-        "Papuan MP raised Papua deaths during the session"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president",
-      "min": 4,
-      "img": "img/2026-12-13/s21.jpg",
+      "img": "img/2026-12-15/s18.jpg",
       "published": "2026-12-11"
     },
     {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Papuans protest in several cities, demand troop withdrawal",
-      "why": "Civil liberties and Papua",
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "atmos Pink's polka-dot New Balance 204V",
+      "why": "Whimsical print on a low-profile runner",
       "sum": [
-        "Hundreds of Papuan students and activists protested in Jayapura, Jakarta and other cities after what Al Jazeera describes as the region's worst violence in decades, with up to 62 people reported killed and thousands displaced. Protesters called for the military to leave Papua and for an investigation into the attack on a Papuan student dormitory in Kendari that killed one student.",
-        "Students in Jakarta demanded a new referendum on Papua's status. Prabowo ordered security forces to prevent wider communal conflict, the navy sent five marine battalions, and the military says it evacuated over 5,100 people from Wamena."
+        "atmos Pink has covered the slim New Balance 204V in pale pink polka dots over black mesh. The dots show most on the toe, and pink peeks through gaps in the black overlays and a small heel cutout.",
+        "There are no laces. A wide racing-style nylon strap with pink piping closes the shoe, and the black N logo is outlined in pink. The Polka Dots/Black pair (U204V2JP) came out 11 December after November pre-orders, through atmos stores and atmos-tokyo.com. Price not announced."
       ],
       "pts": [
-        "Up to 62 reported killed, thousands displaced",
-        "Protesters demand troop withdrawal and a referendum",
-        "A false WhatsApp audio message inflamed tensions in Kendari"
+        "Pink dots on black mesh",
+        "Strap closure, no laces",
+        "atmos Japan, out 11 Dec"
       ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum",
-      "min": 4,
-      "img": "img/2026-12-13/s22.jpg",
-      "published": "2026-12-10"
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/atmos-pink-new-balance-204v-dolly-dot-u204v2jp-release-info",
+      "min": 2,
+      "img": "img/2026-12-15/s19.jpg",
+      "published": "2026-12-09"
     },
     {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Papuan activist Esther Haluk on the roots of the violence",
-      "why": "Papua, militarisation and civil liberties",
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Seventh Heaven's blue pony-hair Vans",
+      "why": "Rock-and-skate edge, very niche",
       "sum": [
-        "In an interview with Konde.co, Papuan women's rights activist Esther Haluk places the early December violence in a long history: Papuans see the 1969 Act of Free Choice as annexation, a military operation zone has never been lifted, and killings such as Biak, Wasior and Paniai remain unresolved.",
-        "She links conflict to seizures of customary land and years of neglect of displaced people, and says clashes between Papuans and migrants are symptoms, not the core problem. Her demands are troop withdrawal, prosecution of abuses, an end to land grabs and genuine dialogue."
+        "John Ross's Seventh Heaven started as a clothing brand in 2017, built on skate, music and religious imagery. It made the 30-foot pink flag for Lil Uzi Vert's Pink Tape cover. Its first sneaker is a Vans Old Skool called Born Again, in blue pony hair. Extra lacelets form a cross in the lacing, and the heels are chain-stitched.",
+        "Only 50 pairs were made, at $130. They went on sale 11 December at a Vans-backed Seventh Heaven art show in Los Angeles that ran until 14 December. No online release was mentioned."
       ],
       "pts": [
-        "Calls for withdrawing military forces",
-        "Cites unresolved rights cases and land seizures",
-        "Says displaced Papuans have long been neglected"
+        "50 pairs, $130",
+        "Blue pony hair, cross lacing",
+        "Sold at an LA art show"
       ],
-      "src": "Konde.co",
-      "site": "konde.co",
-      "url": "https://www.konde.co/2026/12/rakyat-papua-hidup-dari-genangan-air-mata-dan-darah-wawancara-aktivis-perempuan-papua-esther-haluk/",
-      "min": 8,
-      "img": "img/2026-12-13/s23.jpg",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/john-ross-seventh-heaven-vans-old-skool-release",
+      "min": 3,
+      "img": "img/2026-12-15/s20.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "doublet's sneaker with a zipper mouth",
+      "why": "Weird, playful niche-label energy",
+      "sum": [
+        "Japanese label doublet has released the MONSTER MOUTH SNEAKER from its SS27 Paris show. A metal zipper runs across the toe so its teeth look like fangs. Unzipped, it shows a bright red inside. The finish is heavily distressed, inspired by crocodiles and snakes.",
+        "The main colourways are Black, Crocodile and Python. A Leopard version is exclusive to shop GR8, and a White one is sold only on doublet's own store. It came out in Japan on 12 December for ¥49,500."
+      ],
+      "pts": [
+        "Zipper-fang toe, red inside",
+        "Leopard and White exclusives",
+        "Japan release 12 Dec, ¥49,500"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/doublet-monster-mouth-sneaker-releas-gr8-info",
+      "min": 2,
+      "img": "img/2026-12-15/s21.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "adidas x HUNI: Y2K pink tracksuits",
+      "why": "Sporty tomboy look with colour",
+      "sum": [
+        "HUNI, the label of German artist Mona Thomas, has an adidas Originals capsule built on early-2000s sportswear. The Megaride S2 sneaker has a puffy soft-leather upper, padded Three Stripes, a panel that hides the laces, and electric pink accents on metallic silver cushioning.",
+        "A Teamgeist track top and trousers bring back the curved panels of adidas' 2000s football kits in looser fits, with pink piping throughout. It's on sale now on the adidas website. Prices weren't given."
+      ],
+      "pts": [
+        "Chunky Megaride S2 with pink accents",
+        "Relaxed Teamgeist tracksuit",
+        "On sale now via adidas"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/adidas-huni-teamgeist-tracksuit-megaride-s2-sneaker-collab-y2k-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-15/s22.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "fashion",
+      "kind": "Style note",
+      "h": "2026 was the year of the jaunty hat",
+      "why": "Playful add-on for casual outfits",
+      "sum": [
+        "Dazed argues that hats have taken over from strange shoes as fashion's main talking-point accessory. Shock looks have become normal, so attention moved from barefoot sandals and see-through heels to the head. Examples include Elle Fanning's Robert Wun ballerina hat, Rosalía's dove headpiece and Dua Lipa's huge Schiaparelli brim.",
+        "Milliners and designers interviewed say hats push back against quiet luxury. They are a low-commitment way to be bold because you can take one off, and an easy way to make a plain outfit more fun."
+      ],
+      "pts": [
+        "Hats replace freaky footwear",
+        "A pushback on quiet luxury",
+        "Easy way to liven up a basic outfit"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71496/1/how-jaunty-hats-became-the-freaky-footwear-of-2026-fashion-trends",
+      "min": 5,
+      "img": "img/2026-12-15/s23.jpg",
       "published": "2026-12-09"
     },
     {
       "t": "politics",
       "kind": "Indonesia",
-      "h": "RAPP concession revoked, handed to a Danantara-linked firm",
-      "why": "Land and environment conflicts",
+      "h": "Komnas HAM probes police shooting of Aceh farmers in palm oil land fight",
+      "why": "Land conflict, police violence, farmers' rights",
       "sum": [
-        "The Forestry Ministry revoked the 338,536-hectare concession of pulp giant PT RAPP in Riau on 19 November, citing peat fires, illegal oil palm and unpermitted mining inside the area. Management passed temporarily to PT Garuda Adidaya Nusantara, 99% held by a Danantara unit.",
-        "Environmental groups welcome the revocation but doubt state management will restore forests or return land to communities, pointing to the state-run Agrinas Palma, which harvests plantations without restoration. RAPP says it complied with regulations and is reviewing the legal basis, warning of job losses."
+        "On 5 December, armed police fired on residents of Jambo Reuhat, East Aceh, in a decades-old land dispute with palm oil company PT Bumi Flora. One farmer died and others were hurt. Komnas HAM condemned the killing, is investigating, and urged the police chief to hold any officers involved to account.",
+        "East Aceh's regent has asked the land ministry to review and possibly revoke the company's cultivation permits. The company's lawyers call that premature and deny it is an agrarian conflict. The farmers' union says it has faced about 114 incidents of intimidation since 2025, and YLBHI and Amnesty Indonesia criticise the security forces' role in land disputes."
       ],
       "pts": [
-        "Concession covers about 211,000 ha of peat",
-        "Groups question whether the state will restore forest",
-        "RAPP cites roughly 41,000 jobs at stake"
+        "One farmer killed, others injured on 5 Dec",
+        "Regent seeks review of Bumi Flora's HGU permits",
+        "KPA counts 80 deaths in agrarian conflicts, 2015-2025"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "http://mongabay.co.id/2026/12/13/komnas-ham-angkat-bicara-kasus-penembakan-petani-di-aceh-bupati-desak-evaluasi-perusahaan/",
+      "min": 7,
+      "img": "img/2026-12-15/s24.jpg",
+      "published": "2026-12-13"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Anthropologist: Papua's December violence is structural, not a hoax",
+      "why": "Papua, racism, state violence",
+      "sum": [
+        "In a Project Multatuli essay, anthropologist Veronika Kusumaryati examines the mass violence that hit Papua in early December. It followed attacks on Papuan students in Kendari around 1 December, the date independence movements mark, and echoed the 2019 unrest that began with racism in Surabaya.",
+        "She rejects blaming the violence mainly on disinformation and calls the idea that Papuans are easily misled paternalistic. She describes mass organisations (ormas) as hybrid actors backed by security forces. She argues the violence is a long-running colonial structure, and that the state's reliance on security approaches leaves Papuans few peaceful options."
+      ],
+      "pts": [
+        "Violence began after attacks on Papuan students in Kendari",
+        "Ormas described as acting with security-force backing",
+        "Author links 2026 events to 2019, 2000 and 2006 episodes"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/kekerasan-dan-emosi-yang-terealisasi-di-tanah-papua/",
+      "min": 10,
+      "img": "img/2026-12-15/s25.jpg",
+      "published": "2026-12-08"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "RAPP loses Riau concession, but a Danantara firm takes over",
+      "why": "Forests, corporate land grabs, Danantara",
+      "sum": [
+        "The government revoked pulp giant RAPP's 338,536-hectare forestry concession in Riau on 19 November, citing peat fires, illegal oil palm, unpermitted mining and damaged protected areas. The forestry ministry then handed temporary management to PT Garuda Adidaya Nusantara, a new company 99% owned by Danantara Asset Management.",
+        "Riau groups such as Jikalahari welcome the revocation but question giving the land to a state company. They want the land returned to communities and RAPP still held liable. The ministry says the arrangement is temporary and aimed at protection. RAPP's parent APRIL says it complied with the rules and is reviewing the decision."
+      ],
+      "pts": [
+        "338,536 ha permit revoked on 19 Nov",
+        "New Danantara-linked firm set up the same week",
+        "NGOs demand land go back to communities"
       ],
       "src": "Mongabay Indonesia",
       "site": "mongabay.co.id",
       "url": "http://mongabay.co.id/2026/12/12/dari-rapp-ke-danantara-siapa-jamin-pemulihan-hutan/",
-      "min": 6,
-      "img": "img/2026-12-13/s24.jpg",
+      "min": 8,
+      "img": "img/2026-12-15/s26.jpg",
       "published": "2026-12-12"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Israeli attacks kill at least 10 on first day of Eisenkot government",
-      "why": "Gaza and West Bank developments",
+      "h": "Settlers and soldiers target Palestinian cemeteries in West Bank",
+      "why": "West Bank settler violence",
       "sum": [
-        "Gadi Eisenkot took office after a 58-50 Knesset confidence vote, and on his first full day Israeli attacks killed at least 10 Palestinians, nine in Gaza and one in the occupied West Bank, according to Al Jazeera. Among them was 22-year-old Munir Rami Qadah, shot near Ramallah.",
-        "The deaths came despite the October 2025 US-backed ceasefire. Palestinian politician Mustafa Barghouti asked why 19 settler attacks occurred in the first 24 hours, and Al Jazeera's reporter said conditions on the ground had not changed."
+        "Al Jazeera reports that Palestinians across the occupied West Bank and East Jerusalem increasingly struggle to bury and visit their dead. In Silwad, near Ramallah, a new settler outpost sits beside the town's only cemetery. Residents say armed settlers have threatened mourners, blocked at least three burials and stopped an excavator, so graves are now dug by hand.",
+        "Data from the Palestinian Colonization and Wall Resistance Commission, obtained by Al Jazeera, record 52 attacks on cemeteries since 2023, with 18 so far in 2026. Israeli forces were involved in about half. On 6 December, headstones were smashed at Bab ar-Rahma cemetery beside Al-Aqsa."
       ],
       "pts": [
-        "Knesset vote was 58 to 50",
-        "Deaths continue despite the ceasefire",
-        "Settler attacks reported in the West Bank"
+        "52 cemetery incidents since 2023, per Palestinian commission",
+        "Settlers blocked at least three burials in Silwad",
+        "East Jerusalem accounts for about a third of cases"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
-      "min": 4,
-      "img": "img/2026-12-13/s25.jpg",
-      "published": "2026-12-11"
+      "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked",
+      "min": 6,
+      "img": "img/2026-12-15/s27.jpg",
+      "published": "2026-12-14"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Winter storms hit Gaza's displaced, infant among the dead",
-      "why": "Gaza humanitarian conditions",
+      "h": "Israel's new FM Lapid calls violent settlers terrorists but rejects statehood",
+      "why": "New Israeli government, same policies?",
       "sum": [
-        "Cold, rain and storms have killed at least 15 Palestinians in Gaza, including an 11-day-old baby at Nasser Medical Complex, the Health Ministry says. More than 100,000 tents were flooded or damaged in a week, and about 1.4 million people, roughly 65% of the population, live in tents.",
-        "Civil defence says more than 2,000 buildings risk collapse and up to 500 distress calls went unanswered, with the agency having lost 85% of its capacity. Islamic Relief reports over 350 children killed since the ceasefire was announced."
+        "Yair Lapid, foreign minister in Gadi Eisenkot's new Israeli government, said settlers who attack Palestinians or burn mosques and churches are criminals and terrorists. He said administrative detention would be used against them again. He also promised to fire ministers who endorse starving Gaza's civilians.",
+        "At the same time, Lapid denied that Israel practises apartheid, called genocide accusations a blood libel and said no Palestinian state would be created in the coming years. He said Israel would carry out Trump's Gaza plan. He also plans to send Israel's ambassador back to Spain and reopen the embassy in Ireland."
       ],
       "pts": [
-        "At least 15 storm deaths reported",
-        "100,000+ tents flooded or damaged",
-        "Civil defence has lost 85% of capacity"
+        "Settler attacks labelled terrorism; detention reinstated",
+        "Palestinian state ruled out for coming years",
+        "Ties with Spain and Ireland to be restored"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population",
-      "min": 4,
-      "img": "img/2026-12-13/s26.jpg",
-      "published": "2026-12-10"
+      "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
+      "min": 3,
+      "img": "img/2026-12-15/s28.jpg",
+      "published": "2026-12-13"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Gaza strikes continue in Eisenkot's first days as Israeli PM",
+      "why": "Gaza under the new government",
+      "sum": [
+        "Democracy Now! reports that at least 15 Palestinians were killed across Gaza during Gadi Eisenkot's first two days as Israel's prime minister. Among them were three people killed by a drone strike in Jabaliya refugee camp and a former national basketball star, Musa Khaled Musa.",
+        "A couple sheltering in a tent in al-Mawasi, an area Israel had called a safe zone, were killed in an airstrike. Doctors at Nasser Hospital delivered their baby, who is on a ventilator in critical condition. A neonatologist there said such deliveries have recurred throughout the war."
+      ],
+      "pts": [
+        "At least 15 killed in two days, per Democracy Now!",
+        "Strike hit tents in al-Mawasi 'safe zone'",
+        "Newborn in critical condition at Nasser Hospital"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/14/headlines/doctors_in_gaza_deliver_baby_from_palestinian_woman_killed_in_israeli_airstrike",
+      "min": 1,
+      "img": "img/2026-12-15/s29.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Al-Shifa engineers strip broken machines to keep Gaza's hospital running",
+      "why": "Gaza health system under blockade",
+      "sum": [
+        "At al-Shifa, Gaza's largest hospital, eight engineers keep equipment working by taking parts from damaged machines, Al Jazeera reports. No spare parts have entered Gaza since the war began. Israeli raids in 2023 and 2024 destroyed the workshop and more than $300,000 of stored parts.",
+        "All three CT scanners are down, the MRI cannot be repaired and only two of six X-ray machines work. The team has restored four ultrasound machines and eight incubators. Engineer Ahmed Younis says failures have tripled and supplies cost up to ten times more. He warns that under the blockade, broken devices will soon stay broken."
+      ],
+      "pts": [
+        "All three CT scanners out of service",
+        "No spare parts or special batteries allowed in",
+        "WHO warned on 3 Dec about generator supplies"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza",
+      "min": 6,
+      "img": "img/2026-12-15/s30.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Mohsen Mahdawi appeals ruling that he can be deported for Palestine speech",
+      "why": "Repression of Palestine solidarity in US",
+      "sum": [
+        "Palestinian activist Mohsen Mahdawi, a US green-card holder and Columbia graduate student, is appealing to the 1st Circuit. The Board of Immigration Appeals ruled that he has First Amendment rights, but that deporting him for lawful speech does not violate them. ICE arrested him in April 2025 at his citizenship interview over his campus organising.",
+        "His lawyer, David Cole, told Democracy Now! the case will decide whether millions of noncitizens have real free-speech protection. He called the government's foreign-policy argument baseless. Separately, the 2nd Circuit will hear arguments on Wednesday on whether courts can order the release of detainees like Mahdawi."
+      ],
+      "pts": [
+        "Immigration board says speech-based deportation allowed",
+        "Appeal goes to the 1st Circuit",
+        "2nd Circuit hearing on court release powers this week"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/14/mohsen_mahdawi_deportation_case_free_speech",
+      "min": 7,
+      "published": "2026-12-14"
     },
     {
       "t": "politics",
       "kind": "World",
-      "h": "Egyptian prison memoir wins National Book Award, review asks why it is ignored",
-      "why": "Political prisoners and a literary win",
+      "h": "Volunteer guard killed stopping gunman at Milwaukee mosque",
+      "why": "Islamophobia, community defence",
       "sum": [
-        "Mondoweiss reviews HUNA, Abdelrahman ElGendy's memoir of six years in Egyptian prison, which won the US National Book Award for Nonfiction. ElGendy was arrested at 17 in 2013 with his father and wrote the book in English on scraps smuggled out by family.",
-        "The reviewer argues it deserves more attention and ties the silence to Western support for Egypt, which gets about 1.3 billion dollars a year in US military aid, with an estimated 60,000 political prisoners. ElGendy dedicates the book to them."
+        "David \"Dawud\" Alston, a 21-year-old volunteer guard, was killed on Friday confronting a 19-year-old gunman wearing a swastika and body armour at Milwaukee's Islamic Dawah Center during Friday prayers. A second volunteer guard shot the attacker dead before he could enter. Community members credit Alston, on his first day as a guard, with preventing a massacre.",
+        "Police and the FBI are investigating it as a hate crime and domestic terrorism. Far-right figure Jake Lang was detained after confronting mourners outside the mosque. CAIR says US mosques faced at least 70 attacks in 2026, more than double last year's pace."
       ],
       "pts": [
-        "Won the National Book Award for Nonfiction",
-        "Reviewer cites about 60,000 political prisoners in Egypt",
-        "Written by an author now around 30"
+        "Attack treated as hate crime and domestic terrorism",
+        "Guard's sacrifice prevented gunman entering the mosque",
+        "CAIR: mosque attacks more than doubled in 2026"
       ],
-      "src": "Mondoweiss",
-      "site": "mondoweiss.net",
-      "url": "https://mondoweiss.net/2026/12/book-review-abdelrahman-elgendys-stunning-memoir-just-won-the-national-book-award-so-why-is-it-getting-ignored/",
-      "min": 5,
-      "img": "img/2026-12-13/s27.jpg",
-      "published": "2026-12-12"
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/14/headlines/david_dawud_alston_killed_by_swastika_clad_gunman_in_milwaukee_mosque_shooting",
+      "min": 2,
+      "img": "img/2026-12-15/s32.jpg",
+      "published": "2026-12-14"
     }
   ]
 }
