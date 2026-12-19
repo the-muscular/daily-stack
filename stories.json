@@ -1,318 +1,220 @@
 {
-  "date": "2026-12-18",
-  "generated": "2026-12-18T09:39:21.247587+07:00",
+  "date": "2026-12-19",
+  "generated": "2026-12-19T09:41:04.051242+07:00",
   "stories": [
     {
       "t": "movies",
       "kind": "Box office",
-      "h": "Avengers: Doomsday takes $101.3m on day one, sets Indonesia record",
-      "why": "Doomsday is breaking records in Indonesian cinemas",
+      "h": "Avengers: Doomsday opens with $101m overseas — and an Indonesian record",
+      "why": "Biggest release of the year, records in Indonesia",
       "sum": [
-        "Marvel's Avengers: Doomsday grossed an estimated $101.3m on its opening day across 28 international markets, debuting at number one everywhere it opened on 16 December. China led with $39.1m, Marvel's third-best opening day there, and the UK posted $15.4m, its biggest opening day ever, with a 91% market share.",
-        "Indonesia contributed $2.1m, the country's highest opening day of all time. Germany, France, South Korea and Italy also logged near-record starts, while Latin American previews added $34.6m that Disney kept out of the headline figure. The film reaches more markets this week, going head to head with Dune: Part Three."
+        "Marvel's Avengers: Doomsday took an estimated $101.3m on its first day across 28 international markets on Wednesday 16 December, ranking first everywhere. China led with $39.1m, Marvel's third-biggest opening day there, while the UK posted its biggest opening day ever at $15.4m with a 91% market share.",
+        "Indonesia set a new all-time opening-day high at $2.1m, and records also fell across much of Europe, the Middle East and South Africa. Latin American previews added roughly $34.6m on top, with records in Brazil and most of the region. The rollout continues through Sunday, when the Russo brothers' film will be open everywhere."
       ],
       "pts": [
-        "$101.3m from 28 markets on day one",
-        "Indonesia: $2.1m, an all-time opening-day record",
-        "UK and China lead; Dune: Part Three is the rival"
+        "$101.3m day one in 28 markets, #1 in all",
+        "Indonesia: $2.1m, highest opening day ever",
+        "UK record $15.4m; China $39.1m"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article",
-      "min": 3,
+      "min": 2,
       "q": "Avengers: Doomsday",
-      "img": "img/2026-12-18/s01.jpg",
+      "img": "img/2026-12-19/s01.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Little White Lies on Avengers: Doomsday: crowded and hollow",
-      "why": "A skeptic's take before you queue up",
+      "h": "Little White Lies finds Avengers: Doomsday overstuffed and exhausting",
+      "why": "Sharp critical counterweight to the hype",
       "sum": [
-        "Hannah Strong finds the new Avengers team-up badly overstuffed. With three universes of heroes up against Robert Downey Jr.'s Doctor Doom, most characters get a few minutes and a quip, and the film leans on fan-service moments rather than story. She also finds the action sequences interchangeable and the score built from recycled motifs.",
-        "She argues that death and resurrection have lost their weight in the Marvel films, so the stakes feel empty. She reads the film as a symptom of the studio's post-Endgame slide into risk-averse franchise upkeep, comparing it to Star Wars: The Rise of Skywalker. Screen Daily's review was similarly lukewarm, though it singled out Chris Evans and Chris Hemsworth."
+        "Hannah Strong's review argues the Russo brothers throw every available character and idea at the screen, leaving the huge returning ensemble with little real development. The action blurs into repetitive, interchangeable set pieces, and the score leans on familiar themes.",
+        "She contends the stakes have drained away since Endgame, so nothing feels at risk, and reads the film as a symptom of Marvel's creative stagnation and studio risk-aversion. Her screening crowd cheered the fan-service moments, but she found little beneath them, likening it to Star Wars: The Rise of Skywalker."
       ],
       "pts": [
-        "Rated 2/5 for enjoyment, 2/5 in retrospect",
-        "Huge cast, little room for any one hero",
-        "A blunt verdict on Marvel's post-Endgame run"
+        "Scores: anticipation 3, enjoyment 2, retrospect 2 (of 5)",
+        "Big cast, thin characters, repetitive action",
+        "151 minutes; in cinemas now"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
       "url": "https://www.lwlies.com/reviews/avengers-doomsday",
-      "min": 5,
+      "min": 4,
       "q": "Avengers: Doomsday",
       "score": "2/5",
-      "scoreNote": "Little White Lies (enjoyment)",
+      "scoreNote": "Little White Lies (Enjoyment)",
+      "img": "img/2026-12-19/s02.jpg",
       "published": "2026-12-16"
     },
     {
       "t": "movies",
-      "kind": "News",
-      "h": "Makoto Shinkai names his next anime: Window Between Us",
-      "why": "Shinkai's next film is confirmed for Indonesian cinemas",
+      "kind": "In cinemas",
+      "h": "'Dunesday' weekend: Dune: Part Three and Doomsday open head to head",
+      "why": "Two event films landing the same week",
       "sum": [
-        "Makoto Shinkai, director of Your Name and Suzume, revealed in Tokyo that his next feature is called Window Between Us and opens in 2027. He calls it his most epic story yet, spanning vast distances and thousands of years. It follows Inaho, a girl living alone with her father after losing her mother, whose world opens up when music from an old radio stirs something in her and her friends.",
-        "Fifteen-year-old Kurumi Inagaki voices Inaho, chosen from about 1,400 auditions. Toho releases the film in Japan, Crunchyroll and Sony handle most other territories, and Kadokawa has the rights for Indonesia and Thailand."
+        "UK cinemas are bracing for a record-breaking weekend as Dune: Part Three and Avengers: Doomsday open together. Doomsday's first day brought in about £12m, the second-biggest single day in UK history, and it plays 704 venues but no IMAX screens.",
+        "Denis Villeneuve's trilogy finale takes every IMAX screen across 695 sites, after previews of £1.4m. It is set 20 years on, with Timothée Chalamet's Paul now emperor and Anya Taylor-Joy and Robert Pattinson joining the cast. For comparison, Part Two opened with £9.3m in 2024. The only counterprogramming is a pair of Aardman Christmas shorts."
       ],
       "pts": [
-        "First Shinkai film since Suzume (2022)",
-        "2027 release; Kadokawa distributes in Indonesia",
-        "Newcomer Kurumi Inagaki voices the lead"
+        "Doomsday day one ~£12m in UK-Ireland",
+        "Dune: Part Three has all IMAX screens",
+        "Part Two benchmark: £9.3m opening"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-dunesday-arrives-as-cinemas-prepare-for-record-breaking-weekend/5223509.article",
+      "min": 2,
+      "q": "Dune: Part Three",
+      "img": "img/2026-12-19/s03.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Global box office forecast to dip slightly to $34.9bn in 2027",
+      "why": "What next year's cinema calendar looks like",
+      "sum": [
+        "Gower Street Analytics predicts worldwide ticket sales will slip by under 2% to $34.9bn in 2027, from an expected $35.5bn this year. That would still be the second-best total since the pandemic, though 13% below the 2017–2019 average. China is tipped to rebound 19% to $6.4bn, while North America is expected to fall 3% to $10.4bn.",
+        "The analysts point to a strong family slate, including Shrek 5, Frozen 3, a Zelda film and Star Wars: Starfighter, plus Avengers: Secret Wars and The Hunt for Gollum. They say adult-skewing breakouts, like this year's horror hits, could tip the balance."
+      ],
+      "pts": [
+        "2027 forecast: $34.9bn, down <2%",
+        "China up 19%; Asia Pacific down 4%",
+        "Big 2027 slate: Secret Wars, Frozen 3, Shrek 5"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/global-box-office-predicted-to-dip-slightly-in-2027/5223539.article",
+      "min": 2,
+      "img": "img/2026-12-19/s04.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Makoto Shinkai reveals next film, Window Between Us, for 2027",
+      "why": "Big anime coming to Indonesian screens",
+      "sum": [
+        "The Your Name and Suzume director announced his next anime feature at a Tokyo press conference. He calls Window Between Us possibly his most epic story yet, spanning huge distances and thousands of years. It follows Inaho, a girl raised by her father, whose world shifts when music from an old radio wakes something in her and her friends.",
+        "Newcomer Kurumi Inagaki, 15, won the lead from about 1,400 auditionees. Toho releases it in Japan, Crunchyroll and Sony handle most territories outside Asia, and Kadokawa has Indonesia and Thailand, so a local release is already lined up."
+      ],
+      "pts": [
+        "Release planned for 2027",
+        "Kadokawa will distribute in Indonesia",
+        "Suzume grossed over $300m worldwide"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/suzume-director-makoto-shinkai-reveals-next-film-window-between-us/5223473.article",
       "min": 2,
       "q": "Window Between Us",
-      "img": "img/2026-12-18/s03.jpg",
+      "img": "img/2026-12-19/s05.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "movies",
       "kind": "Festival",
-      "h": "Rotterdam unveils 2027 competition, with Mouly Surya on the jury",
-      "why": "An Indonesian director helps pick the winners",
+      "h": "Sing Sing director's Saturn Return to close Sundance 2027",
+      "why": "Next film from the Sing Sing team",
       "sum": [
-        "The International Film Festival Rotterdam has named its competition lineups for its 56th edition, running 28 January to 7 February 2027. The Tiger Competition has 12 world premieres, including Amin Sidi-Boumédiène's The Last Days of R.M. and Raccoon, Michael Basta's dark-comedy debut starring Tim Heidecker. Another 12 films compete in Big Screen, and the Bright Future section shows 20 debut features.",
-        "Indonesian director Mouly Surya sits on the Tiger jury, which awards a €40,000 top prize. Five films backed by the festival's Displacement Film Fund, including work by Annemarie Jacir and Rithy Panh, will also premiere."
+        "Sundance is reviving its closing-night slot for its first edition in Boulder, Colorado (21–31 January), and has picked the world premiere of Greg Kwedar's Saturn Return. It is his follow-up to Sing Sing, a decade-spanning drama about three friends from university in Chicago into adulthood, covering romance, loss and connection.",
+        "Rachel Brosnahan, Charles Melton and Will Poulter star; Plan B produced, and Netflix holds worldwide rights for a release later in 2027. The addition takes the festival to 116 features."
       ],
       "pts": [
-        "12 world premieres in the Tiger Competition",
-        "Mouly Surya (Marlina) is on the Tiger jury",
-        "Festival runs 28 Jan to 7 Feb 2027"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/rotterdam-film-festival-unveils-2027-competition-lineup/5223416.article",
-      "min": 2,
-      "img": "img/2026-12-18/s04.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "movies",
-      "kind": "Trailer",
-      "h": "First trailer for Rotterdam opener Candy Kings",
-      "why": "An early look at an offbeat festival opener",
-      "sum": [
-        "Screen Daily has the first trailer for Candy Kings, the Danish drama by Ulaa Salim that will open the 2027 International Film Festival Rotterdam. Besir Zeciri plays a small-time crook trying to break into a lucrative black market in smuggled candy while raising his young son, with Sofie Torp co-starring.",
-        "This is Salim's third world premiere at Rotterdam, after his political thriller Sons of Denmark (2019) and the sci-fi melodrama Eternal (2024). Reinvent Yellow Sales handles international sales."
-      ],
-      "pts": [
-        "Opens IFFR 2027 in late January",
-        "Crime drama set around candy smuggling",
-        "Third Rotterdam premiere for Ulaa Salim"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/first-trailer-for-rotterdam-opening-film-candy-kings-directed-by-ulaa-salim/5223508.article",
-      "min": 1,
-      "q": "Candy Kings",
-      "img": "img/2026-12-18/s05.jpg",
-      "published": "2026-12-17"
-    },
-    {
-      "t": "movies",
-      "kind": "Festival",
-      "h": "Sing Sing director's Saturn Return to close Sundance",
-      "why": "A likely Netflix pick from the Sing Sing team",
-      "sum": [
-        "Sundance has brought back a closing-night film for its first edition in Boulder, Colorado (21 to 31 January 2027). It will be the world premiere of Saturn Return, Greg Kwedar's follow-up to Sing Sing. The film tracks three friends over the ten years between falling in love at university in Chicago and the realities of adulthood.",
-        "Rachel Brosnahan, Charles Melton and Will Poulter star in the Plan B production, which Kwedar co-wrote with Clint Bentley and Gaelyn Golde. Netflix holds worldwide rights and will release it later in 2027. The festival's lineup now stands at 116 features."
-      ],
-      "pts": [
-        "World premiere on 29 January in Boulder",
-        "Stars Brosnahan, Melton and Poulter",
-        "Netflix will stream it worldwide later in 2027"
+        "World premiere 29 January in Boulder",
+        "Stars Brosnahan, Melton, Poulter",
+        "Netflix has worldwide rights"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
       "url": "https://www.screendaily.com/news/2027-sundance-film-festival-announces-closing-night-selection/5223468.article",
       "min": 2,
       "q": "Saturn Return",
-      "img": "img/2026-12-18/s06.jpg",
-      "published": "2026-12-17"
-    },
-    {
-      "t": "movies",
-      "kind": "News",
-      "h": "The Odyssey leads London Critics' Circle nominations",
-      "why": "A useful guide to the year's critics' favourites",
-      "sum": [
-        "Christopher Nolan's The Odyssey leads the 2027 London Critics' Circle Film Awards with seven nominations, including film, director and actor of the year for Matt Damon. Olivia Wilde's The Invite follows with six, two of them for Wilde as director and actress.",
-        "Nathan Fielder and Lance Oppenheim's documentary You Can See Everything, Simon Stone's Elsinore, Ryusuke Hamaguchi's All of a Sudden and Lee Chang-dong's Possible Love have five each. Fatherland, I See Buildings Fall Like Lightning, Teenage Sex and Death at Camp Miasma and Wild Horse Nine complete the film-of-the-year list. The actress category grew to six nominees because the vote was so close. Winners will be announced on 7 February."
-      ],
-      "pts": [
-        "The Odyssey: 7 nominations; The Invite: 6",
-        "Asian auteurs Hamaguchi and Lee in the top category",
-        "Winners announced 7 February in London"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/london-critics-circle-unveils-nominations-for-2027-film-awards/5223466.article",
-      "min": 2,
-      "img": "img/2026-12-18/s07.jpg",
+      "img": "img/2026-12-19/s06.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "movies",
       "kind": "Festival",
-      "h": "Gus Van Sant to get Berlinale's honorary Golden Bear",
-      "why": "A good prompt to revisit a modern indie great",
+      "h": "Randy Newman documentary heads to the Berlinale",
+      "why": "Music doc on a Pixar-score legend",
       "sum": [
-        "The Berlin International Film Festival will give Gus Van Sant an honorary Golden Bear for lifetime achievement at its opening ceremony on 10 February. Festival director Tricia Tuttle credits him with reshaping American independent cinema through films such as Drugstore Cowboy, My Own Private Idaho, Good Will Hunting, Elephant and Milk.",
-        "The award marks 40 years of ties with Berlin: his debut Mala Noche played Panorama in 1986, and he won a Teddy, the festival's queer film prize, in its first year. Several of his later films, including Good Will Hunting, have competed there."
+        "I Think It's Going To Rain Today, a feature documentary about singer-songwriter and film composer Randy Newman, will screen in the Berlinale Special section of the 2027 Berlin Film Festival. It is the feature directing debut of Brian Bennett and is billed as an intimate portrait of the man behind the Toy Story, Seabiscuit and Marriage Story scores.",
+        "Sony Pictures Classics has backed the project from the start. Matt Broad wrote it, and Newman's son Amos is among the producers, alongside Warner Music Entertainment and Fifth Season."
       ],
       "pts": [
-        "Presented at the 10 February opening night",
-        "Honours a career in US indie film",
-        "Comes 40 years after his first Berlin screening"
+        "Berlinale Special slot, February 2027",
+        "Sony Pictures Classics distributing",
+        "Directing debut of Brian Bennett"
       ],
       "src": "Screen Daily",
       "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/gus-van-sant-to-receive-honorary-golden-bear-at-berlinale/5223421.article",
-      "min": 2,
-      "img": "img/2026-12-18/s08.jpg",
-      "published": "2026-12-16"
+      "url": "https://www.screendaily.com/news/randy-newman-doc-joins-berlinale-lineup/5223563.article",
+      "min": 1,
+      "q": "I Think It's Going To Rain Today",
+      "img": "img/2026-12-19/s07.jpg",
+      "published": "2026-12-18"
     },
     {
-      "t": "music",
-      "kind": "Your artists",
-      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
-      "why": "Checked every morning",
+      "t": "movies",
+      "kind": "Trailer",
+      "h": "First trailer for Rotterdam opener Candy Kings",
+      "why": "Offbeat festival opener to watch for",
       "sum": [
-        "No releases, tour dates, features or announcements in the last 24 hours."
-      ],
-      "pts": [],
-      "src": "Watchlist",
-      "site": "checked daily",
-      "url": null,
-      "min": 0
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Michael Stipe previews solo song \"I'm The Charge\"",
-      "why": "R.E.M. frontman, alt-rock royalty",
-      "sum": [
-        "Michael Stipe has launched michaelstipe.com as the home base for his long-awaited debut solo album, and it carries a studio clip of a new song, \"I'm The Charge\", filmed at Electric Lady in New York. The song was first mentioned in a 2023 profile, with LCD Soundsystem's Pat Mahoney on drums.",
-        "In October Stipe said a first single would land on New Year's Eve, with the album due in May. The site now says nothing is coming on New Year's Eve beyond a hello. In an email to R.E.M. fans he said he'd rather talk to fans there than on social media. He has also been playing live a lot lately, including reuniting with Peter Buck."
+        "Screen has the first trailer for Candy Kings, the Danish drama by Ulaa Salim that will open International Film Festival Rotterdam in 2027. Besir Zeciri and Sofie Torp star in the story of a small-time criminal who tries to break into the lucrative black market in smuggled sweets while raising his young son.",
+        "It is Salim's third world premiere at Rotterdam, after the political thriller Sons of Denmark and the sci-fi melodrama Eternal. Reinvent Yellow Sales handles international sales."
       ],
       "pts": [
-        "New site michaelstipe.com is the hub for the solo album",
-        "New Year's Eve single is off; album was said to be due in May",
-        "Clip shows Stipe singing at Electric Lady Studios"
+        "Opens IFFR 2027",
+        "Crime drama about a smuggled-candy racket",
+        "Salim's third Rotterdam premiere"
       ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2552191/michael-stipe-previews-new-song-im-the-charge-on-new-solo-website/news/",
-      "min": 3,
-      "q": "Michael Stipe I'm The Charge",
-      "img": "img/2026-12-18/s10.jpg",
-      "published": "2026-12-17"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Phoebe Bridgers puts 47 Lost Demos on streaming",
-      "why": "Indie favourite, deep-cut drop",
-      "sum": [
-        "Phoebe Bridgers has released Lost Demos on Dead Oceans, a 47-track set of outtakes, alternate arrangements and early sketches tied to her 2026 album Lost Weekend. Some songs grew into finished tracks, and collaborators such as Alex G turn up.",
-        "The demos first leaked out as a stunt: fans at her Berlin show found a flash drive with 57 minutes of music in their Yondr phone pouches, and she repeated it in Copenhagen and Stockholm. Stereogum, which ranked Lost Weekend among the year's best albums, says the set gives an inside view of how that album was made."
-      ],
-      "pts": [
-        "47 tracks of demos and alternates, out now",
-        "Began as flash drives handed out at European shows",
-        "Companion to her 2026 album Lost Weekend"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2542109/phoebe-bridgers-lost-demos-are-now-on-streaming/news/",
-      "min": 2,
-      "q": "Phoebe Bridgers Lost Demos",
-      "img": "img/2026-12-18/s11.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Sorry drop free surprise mixtape Ass",
-      "why": "Off-kilter UK alt-rock, free",
-      "sum": [
-        "London art-rock band Sorry have released Ass, a surprise 12-song mixtape that is free to download on their Bandcamp. It arrived with a new acoustic song, \"Ambulance In My Head\", and a video directed by singer Asha Lorenz with three co-directors.",
-        "The tape includes a piano version of the recent single \"Tom Will Smack Your Ass\", which gives it its name, plus a Christmas song and a track nodding to Wilco's \"Jesus, Etc.\" Stereogum calls it a scrappier, looser take on the band's wry but sincere style, a low-pressure holiday listen."
-      ],
-      "pts": [
-        "12 songs, free on Bandcamp",
-        "New acoustic song \"Ambulance In My Head\" with video",
-        "Includes a Christmas song and a piano alternate"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2542121/download-sorrys-new-surprise-mixtape-ass/music/",
-      "min": 2,
-      "q": "Sorry Ass mixtape",
-      "img": "img/2026-12-18/s12.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Hot Joy announce debut album Passing Day",
-      "why": "New indie-rock band to watch",
-      "sum": [
-        "Hot Joy, the band co-led by Nicole Bonura that made a splash with the catchy 2024 EP Small Favor, have announced their first full-length, Passing Day. It's produced by Eric Hudson of Foxing and comes out 26 February 2027 on Tiny Engines.",
-        "The lead single \"Mean Again\" is out now with a video by Larry Claudin. Bonura says it's about leaving an unkind period behind, and the chorus came out of a late-night writing session with bandmates Curt and Austin. The album has ten tracks, including \"Twenty Somethings\" and closer \"The Party's Over\"."
-      ],
-      "pts": [
-        "Debut LP out 26 Feb 2027 on Tiny Engines",
-        "Produced by Foxing's Eric Hudson",
-        "Lead single \"Mean Again\" out now"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2542270/hot-joy-announce-debut-album-passing-day-hear-mean-again/music/",
-      "min": 2,
-      "q": "Hot Joy Mean Again",
-      "img": "img/2026-12-18/s13.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Olivia Rodrigo's Third Man live LP and White Stripes cover",
-      "why": "Pop star leaning into indie rock",
-      "sum": [
-        "Olivia Rodrigo is releasing Live At Third Man Records today, 18 December, on vinyl limited to 300 copies per store and sold only at Jack White's shops in Nashville, Detroit and London. It was recorded at an invite-only show in the Nashville Blue Room last month and includes a cover of the White Stripes' \"Dead Leaves And The Dirty Ground\".",
-        "She also shared a live \"cigarette smoke\" from her current tour and a video for her cover of the Magnetic Fields' \"The Book Of Love\", made for War Child's HELP(2) compilation. The video was filmed entirely by children in Sudan, Ukraine, Gaza and Yemen, with creative direction from Jonathan Glazer."
-      ],
-      "pts": [
-        "Store-only vinyl out 18 Dec",
-        "Covers the White Stripes and the Magnetic Fields",
-        "Charity video shot by children in war zones"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2552805/olivia-rodrigo-announces-third-man-records-live-album-shares-cigarette-smoke-tour-recording-and-the-book-of-love-video/news/",
-      "min": 3,
-      "q": "Olivia Rodrigo The Book Of Love",
-      "img": "img/2026-12-18/s14.jpg",
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/first-trailer-for-rotterdam-opening-film-candy-kings-directed-by-ulaa-salim/5223508.article",
+      "min": 1,
+      "q": "Candy Kings",
       "published": "2026-12-17"
     },
     {
       "t": "music",
       "kind": "Album review",
-      "h": "Father Hell: Trust Some Machines",
-      "why": "Raw UK indie rock reinvention",
+      "h": "ionnalee finally lands her long-shelved saga, MOUTH OF A RIVER",
+      "why": "Art-pop with an indie cult following",
       "sum": [
-        "Father Hell is the new solo project of Mattie Vant, who fronted the indie-rock band VANT until it ended in 2021. His debut has 13 songs in about half an hour, written and recorded in seven days of 12-hour sessions, mostly on a four-track. It was co-produced with Mike Halls of Clean Cut Kid, with cello from Sophie Sayer on most tracks.",
-        "The sound is low, tense vocals over dark textures with flashes of odd synths. The lyrics deal with guilt, cover-ups and handing life over to machines. Highlights are \"I Try\", the lo-fi \"Bottle That Happiness\" and the noisy closer \"Live Laugh Love\". Best Fit calls it a scrappy success and a creative reset, though some ideas needed more time."
+        "ionnalee, the Swedish artist behind the cult audiovisual project iamamiwhoami, has released MOUTH OF A RIVER in full. She started the record while rebuilding herself as a solo artist, shelved it for other releases, then revived it in 2026 as three volumes plus four bonus tracks. Her mother's illness and death came during the final stretch of work.",
+        "Best Fit's Alan Pedder gives it 8/10. He hears an enigmatic story about a heroine called Mouth, told through water imagery, pursuit and a slow reclaiming of power, ending hopeful but unresolved. He praises the blunt, chant-like writing and frank treatment of the body, reads the bonus tracks as an epilogue closer to ionnalee herself, and calls the whole thing a triumph of patience that rewards repeat listens."
       ],
       "pts": [
-        "Ex-VANT singer's solo debut, made in a week",
-        "Lo-fi, cello-tinged and dark",
-        "Standouts: \"I Try\", \"Live Laugh Love\""
+        "Three 2026 volumes plus four bonus tracks",
+        "Scored 8/10 by Alan Pedder",
+        "Finished around her mother's death"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/on-mouth-of-a-river-the-full-work-ionnalee-brings-her-long-lost-saga-to-shore",
+      "min": 5,
+      "q": "ionnalee MOUTH OF A RIVER",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "img": "img/2026-12-19/s09.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "Ex-VANT frontman's Father Hell debut is scrappy but cathartic",
+      "why": "Lo-fi, dark UK indie rock",
+      "sum": [
+        "Father Hell is the new project of Mattie Vant, formerly of UK indie rockers VANT, who split in 2021. His debut, Trust Some Machines (out 4 December), was made in a seven-day burst of 12-hour sessions, mostly on a four-track in a thin-walled room. That limit pushes the record towards something raw and almost experimental, with low, dark vocals, sombre textures and sudden synth oddities.",
+        "Reviewer Guilherme Santana gives it 7/10. Songs circle guilt, a recurring crime and its victim, the gap between wanting to grow up and being able to care for others, and the false comfort of handing life to machines. It often sounds rushed and some ideas needed more time, but as a creative reset for an artist trying to stop overthinking, it works."
+      ],
+      "pts": [
+        "Recorded in seven days on a four-track",
+        "Scored 7/10",
+        "Themes: guilt, tech dependence, burnout"
       ],
       "src": "The Line of Best Fit",
       "site": "thelineofbestfit.com",
@@ -321,44 +223,110 @@
       "q": "Father Hell Trust Some Machines",
       "score": "7/10",
       "scoreNote": "The Line of Best Fit",
-      "img": "img/2026-12-18/s15.jpg",
-      "published": "2026-12-17"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Qvora IV's \"Salemba Raya\" takes its cue from The Upstairs",
-      "why": "Local alt-rock from Jakarta's edge",
-      "sum": [
-        "Bekasi alternative band Qvora IV have released \"Salemba Raya\", a song built on memories of someone who used to walk the band around Jakarta's Salemba area. It moves from struggling to accept a breakup towards making peace with it. The trigger was The Upstairs' \"Matraman\", since the two neighbourhoods sit side by side and both songs use a place to hold the past.",
-        "The four-piece spent about three months workshopping it and recorded at Amplop Records, fitting sessions around university and day jobs. Despite mixed tastes they share a love of pop, which survives their tempo changes and distortion. They want to play Bekasi's collective scene, from Bekasi Padat Karya to Districalling."
-      ],
-      "pts": [
-        "Single out since 20 Nov",
-        "Inspired by The Upstairs' \"Matraman\"",
-        "Part of Bekasi's growing DIY scene"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/news/qvora-iv-terinspirasi-the-upstairs-dalam-singel-terbaru-salemba-raya/",
-      "min": 3,
-      "q": "Qvora IV Salemba Raya",
-      "img": "img/2026-12-18/s16.jpg",
+      "img": "img/2026-12-19/s10.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "music",
       "kind": "New list",
-      "h": "Pophariini picks the Indonesian concerts that stuck in 2026",
-      "why": "Jakarta alt-rock year in review",
+      "h": "Stereogum's 5 best songs of the week: Awning's 'Play Dumb' on top",
+      "why": "Fresh alt-rock and indie picks",
       "sum": [
-        "For its KALEIDOSPOP 2026 year-end series, Pophariini picked the gigs in Indonesia that left a mark this year. Top of the list is The Jesus and Mary Chain's first Indonesian shows, in Bali and Jakarta, praised for starting on time and keeping crowds comfortable. My Chemical Romance's Black Parade tour at Jakarta International Stadium on 22 November is there as a long-awaited singalong.",
-        "Also listed: Joyland Session with Slowdive, valued for its smaller and less tiring format. There's FILM.'s album showcase in Fatmawati, the Dust Cult stoner-rock night at M Bloc with Seringai and a re-formed Suri, and a pay-what-you-wish powerviolence split release party."
+        "Stereogum's weekly picks are led by New Zealand rock band Awning, whose 'Play Dumb' pairs heavy, churning guitars with Christian Dimick's thick, bleary vocals and a bitter, melodramatic look back at an ex. At No. 2, Toronto's Vivians (with two members of hardcore band Mil-Spec) go baggy and hazy on 'C'mon Believe', a groove that could pass for 1990s Madchester.",
+        "Also on the list: Stove God Cooks with Pusha T and Swizz Beatz on the six-minute crime-rap epic 'Stained Ceilings (Part 2)', Hot Joy's 'Mean Again', which swells from sparse to a full-band chorus and a triumphant synth solo, and Sophia Stel's smouldering, dreamy cover of Justin Bieber's 'Mistletoe'."
       ],
       "pts": [
-        "The Jesus and Mary Chain's first Indonesia shows lead",
-        "MCR in Jakarta and Slowdive at Joyland feature",
-        "Underground nights sit beside stadium shows"
+        "No. 1: Awning, 'Play Dumb'",
+        "Vivians channel Madchester on 'C'mon Believe'",
+        "Pusha T guests on Stove God Cooks single"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week",
+      "min": 4,
+      "q": "Awning Play Dumb",
+      "img": "img/2026-12-19/s11.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Moontype share two wintry songs, 'Santa Baby 2' and 'Lover Like The Corn'",
+      "why": "Gentle Chicago indie rock",
+      "sum": [
+        "Chicago indie band Moontype, led by Margaret McCarthy, have released a two-song single. 'Santa Baby 2' has almost nothing to do with the standard: it is a dreamy, oblique song about holiday loneliness after a breakup, with a narrator waiting for a Santa who never shows. 'Lover Like The Corn' is not a Christmas song but shares the same longing, and Stereogum likens it to a very soft take on krautrock.",
+        "The release follows McCarthy's backing vocals on Advance Base's breakup carol 'The 1st Noelle' in November. Moontype's second album, I Let The Wind Push Down On Me, was a Stereogum Album of the Week in 2025."
+      ],
+      "pts": [
+        "Holiday-breakup theme, not a standard cover",
+        "Follows work with Advance Base",
+        "2025 album was a Stereogum Album of the Week"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music",
+      "min": 2,
+      "q": "Moontype Santa Baby 2",
+      "img": "img/2026-12-19/s12.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Fat Dog turn Missy Elliott's 'Get Ur Freak On' into dance-rock chaos",
+      "why": "Rowdy UK alt-rock band",
+      "sum": [
+        "UK dance-rock band Fat Dog covered Missy Elliott's 2001 Timbaland-produced hit 'Get Ur Freak On' for Australian radio station Triple J's Like A Version series. Frontman Joe Love barks the vocals, and the band rebuilds the sparse beat as a distorted guitar riff with saxophone and violin on top.",
+        "Stereogum's Tom Breihan argues the original was meant to be silly and spacey rather than sexy; Fat Dog's take keeps the silliness but loses the space. The cover comes after the band's second album, Cancel Me (I'm Tired), and what appears to be their first Australian tour. Eels and Thao & The Get Down Stay Down have covered the song before."
+      ],
+      "pts": [
+        "Recorded for Triple J's Like A Version",
+        "Sax and violin over a distorted riff",
+        "Follows second album Cancel Me (I'm Tired)"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2571465/fat-dog-cover-missy-elliott/news",
+      "min": 2,
+      "q": "Fat Dog Get Ur Freak On Like A Version",
+      "img": "img/2026-12-19/s13.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Bali alt-rockers Sourmilk release maxi single Inside Out / Pining",
+      "why": "Indonesian alt-rock scene",
+      "sum": [
+        "Sourmilk, an alternative rock quartet from Bali formed in 2022, released the maxi single Inside Out / Pining on 15 December via Kolibri Rekords. It runs about seven minutes and is the first release with Chandra, drummer of Astera, as a full member after several stage appearances with them. Their debut album, A Collection of Absurd Ideas, came out in July 2025.",
+        "The two songs look at a breakup from two angles. 'Inside Out' starts with small memories of an ex and turns them into irritation as the person keeps coming back to mind. Lead track 'Pining' is the regretful side, open to starting over if the feeling is mutual."
+      ],
+      "pts": [
+        "Out 15 Dec on Kolibri Rekords",
+        "New drummer Chandra (Astera)",
+        "Two songs about longing turning to resentment"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/news/sourmilk-ceritakan-rasa-rindu-yang-berubah-jadi-kesal-lewat-inside-out-pining/",
+      "min": 2,
+      "q": "Sourmilk Pining",
+      "img": "img/2026-12-19/s14.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Pophariini's most memorable Indonesian gigs of 2026",
+      "why": "Alt-rock live highlights in Jakarta",
+      "sum": [
+        "For its KALEIDOSPOP 2026 year-end series, Pophariini's writers picked the concerts that stayed with them. The list includes The Jesus and Mary Chain's first Indonesian shows (praised for running on time with a comfortable crowd), Slowdive at the smaller-format Joyland Session, and My Chemical Romance's Black Parade tour at Jakarta International Stadium on 22 November.",
+        "The underground gets space too: a pay-what-you-want Basted/Gravepile powerviolence split launch, the Dust Cult stoner-rock night at M Bloc with Seringai, Kelelawar Malam and a re-formed Suri, and FILM.'s Manuskrip album showcase at Rossi Musik in Fatmawati."
+      ],
+      "pts": [
+        "Jesus and Mary Chain's first Indonesian visit",
+        "Slowdive at Joyland Session",
+        "MCR at JIS on 22 Nov"
       ],
       "src": "Pophariini",
       "site": "pophariini.com",
@@ -368,359 +336,380 @@
     },
     {
       "t": "fashion",
-      "kind": "Collab",
-      "h": "Hysteric Glamour revives its Sonic Youth-inspired ABCDEFUCK logo",
-      "why": "Rock-band roots, tomboy workwear",
+      "kind": "Restock",
+      "h": "Telfar's Holiday Sale cuts Shopping Bags and colourful Duffles",
+      "why": "Telfar at its cheapest, in loud colours",
       "sum": [
-        "Hysteric Glamour's Nobuhiko Kitamura has teamed up again with stylist Tsuyoshi Noguchi, a partnership that goes back to 2005. The new three-piece drop brings back their ABCDEFUCK logo, originally inspired by a T-shirt Thurston Moore of Sonic Youth once wore.",
-        "The set is an M-65 field jacket with the logo across the back (¥110,000), a Thurston Moore photo tee (¥16,500) and wide, rugged work pants in heavy Katsuragi twill (¥44,000). It mixes military and workwear with the pair's love of vintage American casual. It is on sale now in Hysteric Glamour stores and on its online store."
+        "Telfar's site is running a Holiday Sale across most of the line. Apparel is up to 70% off. Shopping Bags, Circle Bags, String Bags and the UGG and Eastpak collabs are up to 50% off. Plastic Bags, Sequin Bags and wallets are up to 40% off, and Duffles, Tie Bags and leather Carry Bags are up to 30% off.",
+        "Examples: a Small Black Shopping Bag is $100 (was $150), and the Small Duffle in Highlighter Yellow, Greenscreen, Painter's Tape or Lavender is $109. The Puff Hoodie drops from $400 to $100, and bag charms are two for $100. Several colourways are already sold out, and the page doesn't give an end date. Telfar says it restocks and drops new bags every week."
       ],
       "pts": [
-        "3 pieces: M-65 jacket, photo tee, work pants",
-        "Logo traces back to Thurston Moore's tee",
-        "Available now, Hysteric Glamour stores and webstore"
+        "Shopping Bag Small Black $100 (was $150)",
+        "Bright Duffles from $109; Puff Hoodie $100",
+        "No end date shown; some colours sold out"
       ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/hysteric-glamour-tsuyoshi-noguchi-collaboration-v3-abcdefuck-sonic-youth-info",
-      "min": 2,
-      "img": "img/2026-12-18/s18.jpg",
-      "published": "2026-12-17"
+      "src": "Telfar",
+      "site": "telfar.net",
+      "url": "https://telfar.net/collections/bfcm-2026",
+      "min": 3,
+      "img": "img/2026-12-19/s16.jpg",
+      "published": "2026-12-19"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "Vans and Lil Uzi Vert drop pink-accented skate classics",
-      "why": "Colourful, easy tomboy skate shoe",
+      "h": "New Balance 1890A Hybrid goes pink snakeskin",
+      "why": "Playful pink twist on a sporty runner",
       "sum": [
-        "Lil Uzi Vert's first Vans capsule is two shoes. The Authentic 44 LX gets a woven textile upper in pink cosmos-like tones and a custom pink hangtag. The Old Skool 36 LX mixes suede, canvas and cowhide with pink accents.",
-        "To launch it, Vans drove a branded 1-802-LUV-VANS truck around New York with skaters Beatrice Domond, Etienne Gagne and Max Wasungu; calling the number plays a recorded message from Uzi. The pairs released December 17 on vans.com and at select retailers. No price was listed."
+        "New Balance is following its summer snakeskin 1890A with a 'Snakeskin/Pink Eraser' version of the 1890A Hybrid. The moc-toe shape moves away from running-shoe cues toward something closer to a loafer.",
+        "Pink snakeskin-textured leather overlays sit on a smooth leather base, with an eraser-pink moc toe and a black ABZORB midsole for contrast. It's a Holiday 2026 release, coming 'soon' via New Balance's website and select retailers worldwide. Hypebae gives no exact date or price yet."
+      ],
+      "pts": [
+        "Pink snakeskin leather, eraser-pink moc toe",
+        "Black ABZORB midsole",
+        "Release 'soon'; no price yet"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/new-balance-1890a-hybrid-pink-eraser-snakesin-moc-toe-sneaker-release-info-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-19/s17.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Vans and Lil Uzi Vert drop pink skate classics",
+      "why": "Colourful skate shoes, easy tomboy staple",
+      "sum": [
+        "Lil Uzi Vert's first capsule with Vans reworks two skate staples. The Authentic 44 LX has a woven textile upper in Pink Cosmos-inspired shades and a custom pink hangtag. The Old Skool 36 LX mixes suede, canvas and cowhide with pink accents.",
+        "Both pairs went on sale on 17 December on Vans' website and at select retailers. To launch them, Uzi drove a branded Vans truck around New York with skaters Beatrice Domond, Etienne Gagne and Max Wasungu. A hotline number on the truck played a recorded message from Uzi. No price was given."
       ],
       "pts": [
         "Authentic 44 LX and Old Skool 36 LX",
-        "Out Dec 17 on vans.com and select stores",
-        "Pink textures on classic skate shapes"
+        "Pink-led palette, mixed textures",
+        "Out since 17 Dec at Vans"
       ],
       "src": "Hypebae",
       "site": "hypebae.com",
       "url": "https://hypebae.com/2026/12/vans-lil-uzi-vert-collab-authetic-44-lx-old-skool-36-sneakers-info-where-to-buy",
       "min": 2,
-      "img": "img/2026-12-18/s19.jpg",
+      "img": "img/2026-12-19/s18.jpg",
       "published": "2026-12-15"
     },
     {
       "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Converse x Phantaci bubble-tea Chucks with pink polka dots",
-      "why": "Playful, whimsical everyday sneaker",
+      "kind": "Collab",
+      "h": "Collina Strada and Converse launch the ballet-grunge Chuck Plié",
+      "why": "Whimsical niche label meets an everyday Chuck",
       "sum": [
-        "Jay Chou's label Phantaci marks its 20th anniversary with two Converse shoes woven to look like bubble tea. The Chuck 70 X has a rich brown jacquard upper scattered with Phantaci's pink polka dots, read as pink boba. The Jack Purcell PDM keeps its smile toe cap in quieter interwoven browns.",
-        "Both get co-branded insoles and a tongue graphic styled like a milk tea nutrition label. They landed in Phantaci stores December 17, with a Milk Tea Lab pop-up in Shanghai until December 20, then roll out to select Converse stores worldwide on December 19. Price not given."
+        "Hillary Taymour's Collina Strada has reworked the Chuck Taylor into the Plié, a low, lightweight sneaker that mixes ballet with grunge street style. It borrows a split sole from dance shoes, with a two-piece midsole that flexes as you move. It also has asymmetric square toes, frayed raw-edge uppers and custom charms.",
+        "It first appeared at Collina Strada's NYFW show at Storm King Art Center, where Carly Rae Jepsen performed in a pair. It went on sale on 15 December at Collina Strada, Converse US and select retailers. Price and colours weren't listed."
       ],
       "pts": [
-        "Chuck 70 X and Jack Purcell PDM",
-        "Global Converse release Dec 19",
-        "Milk tea label graphic on the tongue"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/converse-phantaci",
-      "min": 2,
-      "img": "img/2026-12-18/s20.jpg",
-      "published": "2026-12-15"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Collina Strada's Chuck Taylor Plié is out",
-      "why": "Whimsical niche label, grungy edge",
-      "sum": [
-        "Collina Strada founder Hillary Taymour reworked the Chuck Taylor into the Plié, built like a split-sole dance shoe. It is light and low, with a two-piece midsole, squared asymmetric toes, frayed raw-edged uppers and custom charms.",
-        "It mixes balletcore with grungy street style and first showed at the label's NYFW presentation at Storm King Art Center, where Carly Rae Jepsen wore a pair onstage. A new campaign stars Kai Schreiber and Jordan Daniels. It went on sale December 15 on the Collina Strada and Converse sites and at select retailers; price not listed."
-      ],
-      "pts": [
-        "Split-sole dance-shoe build",
-        "Frayed edges and charms, grunge meets ballet",
-        "On sale since Dec 15"
+        "Split-sole, dance-inspired Chuck",
+        "Frayed edges, square toe, charms",
+        "Out since 15 Dec"
       ],
       "src": "Hypebae",
       "site": "hypebae.com",
       "url": "https://hypebae.com/2026/12/converse-collina-strada-chuck-taylor-plie-sneaker-nyfw-collab-where-to-buy",
       "min": 2,
-      "img": "img/2026-12-18/s21.jpg",
+      "img": "img/2026-12-19/s19.jpg",
       "published": "2026-12-14"
     },
     {
       "t": "fashion",
       "kind": "Sneaker drops",
-      "h": "New Balance 1890A hybrid goes bubblegum-pink snakeskin",
-      "why": "Bold colour, odd-shape sneaker",
+      "h": "Lil Yachty's scarlet patent AF1 Mid lands for Atlanta",
+      "why": "Bold red high-shine sneaker",
       "sum": [
-        "New Balance's 1890A hybrid, a running shoe crossed with a moc-toe loafer, is back in a loud holiday colourway. Bright bubblegum-pink snakeskin-textured leather overlays sit on a smooth leather base, with an eraser-pink moc toe.",
-        "A black ABZORB midsole gives the contrast underneath. It follows a snakeskin version from the summer with the same layered blocking. No price or exact date yet; it is due soon on the New Balance site and at select retailers worldwide for the festive season."
+        "Lil Yachty's third Air Force 1 is the AF1 Mid 'Forever I Love Atlanta', first shown at NBA All-Star 2026. The colourway is Team Scarlet, White and Deep Royal Blue, as a nod to his hometown. It has a patent leather upper, metal eyelets and an early-2000s feel.",
+        "Concrete Boys logos are 3D-embroidered and embossed on the tongue and heel. The 'It's Us' tagline is on the tongue label and hangtag, and his name is hidden under the tongue. It released on 16 December on SNKRS US for $140 (style IW9834-600)."
       ],
       "pts": [
-        "Pink snakeskin over smooth leather",
-        "Loafer moc-toe on a runner base",
-        "Release date and price still to come"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/new-balance-1890a-hybrid-pink-eraser-snakesin-moc-toe-sneaker-release-info-where-to-buy",
-      "min": 1,
-      "img": "img/2026-12-18/s22.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Fugazi x New Balance Niobium C_1: one shoe, three ways",
-      "why": "Utility sneaker with a pop of red",
-      "sum": [
-        "New Balance's Tokyo Design Studio made the Niobium C_1 with Fugazi as a three-in-one shoe. The outer high-top boot has a zip-around collar and red pull laces; unzip it and you have a green ripstop slip-on trail shoe; pull that off and there is a bootie you can wear alone like a water shoe.",
-        "The colourway is Rifle Green with High Risk Red on the laces, outsole accents, toe branding and tongue logo, for a utilitarian outdoor look. It costs US$300 and releases December 21 at New Balance."
-      ],
-      "pts": [
-        "Boot, trail shoe and bootie in one",
-        "Rifle Green / High Risk Red",
-        "US$300, out Dec 21"
+        "Scarlet/white/royal patent upper",
+        "US$140, SNKRS US, 16 Dec",
+        "Hidden details under the tongue"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/fugazi-new-balance-tokyo-design-studio-niobium-c1-msnb18gx-release-info",
+      "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info",
       "min": 2,
-      "img": "img/2026-12-18/s23.jpg",
-      "published": "2026-12-16"
+      "img": "img/2026-12-19/s20.jpg",
+      "published": "2026-12-13"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "BAPE x LISA \"Alter Ego\" capsule lands Dec 19",
-      "why": "Colourful, playful streetwear",
+      "h": "Kiko Kostadinov and Crocs return with the VAALS II",
+      "why": "Odd, niche designer take on Crocs",
       "sum": [
-        "BAPE and LISA built a capsule around Kiki, the pink-haired, Y2K-styled character from LISA's 2025 solo album Alter Ego. A new BABY LISA mascot with a microphone and beauty mark debuts, and the collection runs on an exclusive pink BAPE x LISA camo.",
-        "Pieces include matching camo hoodies and pants, graphic tees, cropped shapes, a crochet shark hoodie and rhinestone details, plus a sparkly headscarf, trucker caps, keychains and plush charms. LISA says she wanted fun pieces that add pink to everyday streetwear. It drops December 19 on BAPE's site and at select global stores."
+        "Kiko Kostadinov's second Crocs shoe keeps the original VAALS sole and moves further from the clog. Leather covers the toe and quarters, with breathable mesh in between. It has four-eyelet lacing, heel and tongue pull tabs, and clog-style vent holes in the leather side panels.",
+        "A moulded TPU band runs diagonally from heel to forefoot around a chunky sole with an open arch cutout. Inside is Crocs' LiteRide footbed. It comes in Black, Espresso and a Kiko-exclusive Black/Blue, available now from kikokostadinov.com. Price hasn't been confirmed."
       ],
       "pts": [
-        "Exclusive pink camo and crochet shark hoodie",
-        "BABY LISA charms and accessories",
-        "Out Dec 19, BAPE online and stores"
+        "Leather-and-mesh upper, TPU wrap",
+        "Black, Espresso, Black/Blue (exclusive)",
+        "Out now at Kiko Kostadinov"
       ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/bape-lisa-alter-ego-album-streetwear-collaboration-release-date-where-to-buy",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/kiko-kostadinov-crocs-vaals-ii-collaboration-black-blue-black-espresso-release-info",
       "min": 2,
-      "img": "img/2026-12-18/s24.jpg",
+      "img": "img/2026-12-19/s21.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "BAPE x LISA turns the camo pink for her Kiki persona",
+      "why": "Playful pink streetwear, drops today",
+      "sum": [
+        "BAPE's capsule with BLACKPINK's LISA is built around Kiki, the pink-haired Y2K character from her 2025 solo album Alter Ego. BAPE's BABY LISA character borrows Kiki's microphone, beauty mark and pink palette. An exclusive pink BAPE x LISA camo covers a hoodie and matching pants.",
+        "There are also graphic tees, cropped tops, long sleeves and a crochet hoodie, some with rhinestones. Accessories include a rhinestone head scarf, hats, keychains and plush charms. It launches today, 19 December, at select BAPE stores and on bape.com. Prices weren't given."
+      ],
+      "pts": [
+        "Exclusive pink camo hoodie and pants",
+        "Rhinestone scarf, plush charms",
+        "Launches 19 Dec at BAPE and bape.com"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/id/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
+      "min": 3,
+      "img": "img/2026-12-19/s22.jpg",
       "published": "2026-12-14"
     },
     {
       "t": "fashion",
       "kind": "News",
-      "h": "Gucci x Supreme posters appear across New York",
-      "why": "Big streetwear news to watch",
+      "h": "Billy Idol x Ann Demeulemeester, plus Yaku Stapleton's party crowns",
+      "why": "Rock-star capsule plus niche indie labels",
       "sum": [
-        "Black posters with Gucci's red-and-green stripe and Supreme branding showed up on New York walls and billboards on December 16, setting off talk of a collaboration. Neither brand has confirmed anything, and there are no products or dates.",
-        "Hypebae lays out the clues: Supreme founder James Jebbia attended Gucci's Cruise 2027 show, Supreme has used Gucci-like stripe colours for years, and Gucci creative director Demna had planned a Supreme collab at Balenciaga in 2023 that was cancelled. Gucci has done skate collabs before, with Palace in 2022."
+        "Dazed's 18 December round-up leads with London designer Yaku Stapleton's pre-Christmas pop-up, open 18 and 19 December. It has archive pieces at sale prices and a limited run of Christmas crowns, an upgraded cracker hat. On the rock side, Ann Demeulemeester has released EYES WITHOUT A FACE, a capsule built from Billy Idol's archive, out now on its website.",
+        "Also in the round-up: Oklou is partnering with Converse to relaunch Rubber Tracks, a studio platform for musicians. Kiko Kostadinov has released Oakley Terraforma frames in Bonalumi-inspired colours. Pharrell has a surprise LV LVTITUDE line, and Miista has a playful AW26 campaign starring Lily McMenamy."
       ],
       "pts": [
-        "Posters only, nothing confirmed",
-        "Demna's earlier Supreme plan was cancelled",
-        "Watch for an official announcement"
+        "Billy Idol capsule at Ann Demeulemeester",
+        "Yaku Stapleton pop-up ends today",
+        "Oklou x Converse; Kiko x Oakley"
       ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/supreme-gucci-collaboration-news-information-demna",
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+      "min": 4,
+      "img": "img/2026-12-19/s23.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "NEIGHBORHOOD and Jeff Hamilton make a hand-studded biker varsity",
+      "why": "Rock-and-biker outerwear with varsity ease",
+      "sum": [
+        "Japanese label NEIGHBORHOOD has teamed up with LA leather-jacket maker Jeff Hamilton on an FW26 Stadium Jacket. NEIGHBORHOOD's season mixes biker, military and punk references. The jacket pairs a wool melton body with leather sleeves, finished one at a time by US artisans with a vintage wash and hand-set studs.",
+        "It has embroidered patches across the body, a woven side-seam label, diamond-quilted satin lining and its own garment bag. It releases today, 19 December, on neighborhood.jp. Colours and price weren't stated."
+      ],
+      "pts": [
+        "Wool body, leather sleeves, hand studs",
+        "Vintage-treated, made in the US",
+        "Out 19 Dec on neighborhood.jp"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/neighborhood-jeff-hamilton-fw26-stadium-jacket-release-info",
       "min": 2,
-      "img": "img/2026-12-18/s25.jpg",
-      "published": "2026-12-16"
+      "img": "img/2026-12-19/s24.jpg",
+      "published": "2026-12-17"
     },
     {
       "t": "fashion",
       "kind": "Style note",
-      "h": "Dazed ranks the 26 most important outfits of 2026",
-      "why": "Year-end style recap, some band-tee casual",
+      "h": "Dazed picks 2026's most memorable street style, from gigs to fashion weeks",
+      "why": "Real-world street looks to borrow from",
       "sum": [
-        "Dazed's year-end list ranks the looks that shifted culture in 2026. Zendaya's archival McQueen at the Dune: Part Three premiere is number one, followed by Bob Dylan meeting the Pope in a Fursac zip jacket with a hoodie up, and Hunter Schafer in Rick Owens.",
-        "Colour shows up too: Olivia Rodrigo's dress melting onstage to reveal a red one, Alexander Skarsgård's hot-pink JW Anderson shorts and Harry Styles' mint ballet flats. For casual inspiration, Ayo Edebiri's vintage Björk tee street look makes the list at 24."
+        "Dazed's year-end gallery argues that gig dress codes became a real thing in 2026. Artists like Doechii and Zara Larsson shared mood boards for fan outfits, and some fans planned their looks for months. Galleries cover angelic fans at Rosalía's Lux Tour, Slayyyter fans in Atlanta, and London shows by kwn, Rico Ace and Fcukers.",
+        "It also rounds up street style from London, New York, Paris men's and Copenhagen fashion weeks. It makes a case for Dublin as one of the world's best-dressed cities and asks readers to vote for the year's best."
       ],
       "pts": [
-        "No. 1: Zendaya in archival McQueen",
-        "Bob Dylan's hoodie look at No. 2",
-        "Ayo Edebiri's band-tee street style at No. 24"
+        "Gig outfits got their own dress codes",
+        "Galleries from five fashion weeks",
+        "Dublin named a style city to watch"
       ],
       "src": "Dazed",
       "site": "dazeddigital.com",
-      "url": "https://www.dazeddigital.com/fashion/article/71533/1/the-26-most-important-outfits-of-2026-zendaya-bob-dylan-harry-styles-best-looks",
-      "min": 8,
-      "img": "img/2026-12-18/s26.jpg",
-      "published": "2026-12-15"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Java's giant sea wall pushed ahead with little say for coastal residents",
-      "why": "Land, coast and community consent under a national project",
-      "sum": [
-        "Mongabay Indonesia reports that the giant sea wall planned along Java's north coast, a national strategic project, is being prepared without public access to key documents such as the environmental impact assessment, strategic environmental study, engineering design and masterplan. In Bedono, Demak, where homes and mangroves are already lost to flooding, fishers say they were never invited to consultations and their catches have collapsed.",
-        "The Maleh Dadi Segoro coalition, Walhi and LBH Semarang say participation has been deliberately limited and may breach environmental law and free, prior and informed consent. The project agency says it held 17 consultations since July, denies breaking the law, and plans groundbreaking in April 2027."
-      ],
-      "pts": [
-        "Residents and local officials say they have not seen the Amdal, KLHS or masterplan",
-        "Environment ministry says no formal Amdal or KLHS had been submitted as of mid-December",
-        "Groundbreaking targeted for April 2027"
-      ],
-      "src": "Mongabay Indonesia",
-      "site": "mongabay.co.id",
-      "url": "http://mongabay.co.id/2026/12/17/proyek-tanggul-raksasa-pantura-tak-transparan-dan-minim-partisipasi-warga/",
-      "min": 8,
-      "img": "img/2026-12-18/s27.jpg",
+      "url": "https://www.dazeddigital.com/fashion/article/71555/1/in-pictures-the-most-memorable-and-best-street-style-2026",
+      "min": 5,
+      "img": "img/2026-12-19/s25.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "politics",
-      "kind": "Indonesia",
-      "h": "Papuan protesters clash with police outside UN office in Jakarta",
-      "why": "Papua, protest rights and state force",
+      "kind": "Free Palestine",
+      "h": "Israel's new PM Eisenkot says troops will stay in Gaza 'a very long time'",
+      "why": "Occupation continues under a 'centrist' Israeli government",
       "sum": [
-        "Papuan protesters clashed with police in Jakarta during a demonstration outside the United Nations office that has now run for about a week, according to an Al Jazeera video report. The demonstrators are calling for independence and for an end to violence in Papua.",
-        "The protest follows deadly riots across the Papua region earlier this month, which Al Jazeera says killed at least 64 people and displaced thousands more. The report does not give a figure for injuries or arrests from the Jakarta clash."
+        "Gadi Eisenkot, the former army chief who became Israel's prime minister on 10 December after ousting Benjamin Netanyahu's hard-right government, said on Friday that Israeli troops will remain in Gaza for the foreseeable future. Touring the Gaza border, he said the war aim of dismantling Hamas and Islamic Jihad has not been met after three years and set an 18-month target for destroying Hamas's capabilities.",
+        "Al Jazeera notes Israel has kept up strikes across Gaza despite the October 2025 US-brokered ceasefire, with most of Gaza's roughly two million people displaced. Gaza civil defence told AFP that a strike near Shujayea junction on Friday killed two children. Eisenkot said Netanyahu's cabinet had approved international troops under the US plan, but insisted only Israel's army can eliminate Hamas."
       ],
       "pts": [
-        "Week-long sit-in outside the UN office in Jakarta",
-        "Demands: independence and an end to violence in Papua",
-        "Follows riots that killed at least 64 people"
+        "New government signals no withdrawal despite a softer tone from FM Yair Lapid",
+        "Two children killed in Gaza City strike, per civil defence via AFP",
+        "18-month goal set to destroy Hamas capabilities"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+      "min": 3,
+      "img": "img/2026-12-19/s26.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Gaza winter: infant dies of cold as 200+ camps flood and dialysis runs short",
+      "why": "Humanitarian siege continues under ceasefire",
+      "sum": [
+        "Democracy Now! reports that a 33-day-old girl, Raja Abu Hatab, has died from the cold, the third Palestinian child killed by extreme cold this winter. Gaza's Winter Emergency Committee says more than 200 displacement centres and camps have been completely flooded, with sewage and uncollected rubbish raising disease risks. Israeli forces also killed a 36-year-old woman after firing on shelters in Jabaliya camp; the ceasefire-era death toll is cited at at least 1,788.",
+        "The Palestinian Health Ministry warns nearly 700 kidney patients are at risk, with only about two weeks of dialysis supplies left, which it blames on Israel denying aid. Amnesty researcher Budour Hassan told the UN Security Council that Israel blocks assistive devices and prosthetics."
+      ],
+      "pts": [
+        "Third child death from cold this winter",
+        "Dialysis supplies for ~700 patients may last two weeks, per Health Ministry",
+        "Amnesty briefed UN Security Council on disabled Palestinians"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/18/headlines/33_day_old_baby_girl_dies_in_gaza_as_winter_storms_devastate_enclave",
       "min": 2,
-      "img": "img/2026-12-18/s28.jpg",
-      "published": "2026-12-16"
+      "img": "img/2026-12-19/s27.jpg",
+      "published": "2026-12-18"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Fresh rain floods Gaza camps and field hospitals",
-      "why": "Gaza's humanitarian siege, winter edition",
+      "h": "Settlers try to torch mosque in Tulkarem village, mocking new detention policy",
+      "why": "Settler violence persists despite government change",
       "sum": [
-        "Heavy rain on 17 December flooded more displacement camps, streets and shelters across Gaza, Middle East Eye reports, with water entering an emergency department at Nasser Medical Complex and field hospitals run by MSF and the Palestinian Red Crescent. The Gaza Winter Emergency Committee called conditions intolerable, and Civil Defence warned of sewage-contaminated floodwater.",
-        "Gaza's Government Media Office says more than 160,000 tents have been flooded or damaged this winter, affecting about half a million people, with at least 18 winter-related deaths including two children from hypothermia. Officials and Hamas urged mediators to force in pumps, tents and mobile homes, as Israel keeps tight aid restrictions despite the ceasefire."
+        "Israeli settlers attempted to set fire to a mosque in Kur village, Tulkarem, early on Thursday, according to Al Jazeera's correspondent and the village council head speaking to Wafa. The mosque was locked after earlier attacks, so the four settlers burned a nearby truck instead and left burn marks and Hebrew graffiti, including a slogan dismissing the new government's move to reinstate administrative detention for violent settlers.",
+        "The Israeli army called it a serious criminal act and said it is searching for those responsible. Settlers separately tried to burn a house in Taybeh, where a church was torched on 1 December. The Palestinian Colonization and Wall Resistance Commission counted 729 settler attacks in November."
       ],
       "pts": [
-        "About 1.6 million people live in makeshift tents, per the article",
-        "Municipalities say they run at roughly 15% capacity",
-        "At least 18 winter-related deaths reported"
+        "Graffiti taunted the reinstated administrative detention for settlers",
+        "Taybeh house targeted after earlier church arson",
+        "729 settler attacks recorded in November, per Palestinian commission"
       ],
-      "src": "Middle East Eye",
-      "site": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/gazas-intolerable-humanitarian-crisis-worsens-fresh-rain-floods-camps",
-      "min": 4,
-      "img": "img/2026-12-18/s29.jpg",
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank",
+      "min": 2,
+      "img": "img/2026-12-19/s28.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Families fear loved ones' remains lost behind Gaza's 'Yellow Line'",
-      "why": "Gaza's missing and the occupation's new map",
+      "h": "CUNY union says adjunct fired over $5 pro-Palestine pamphlet donation; 18 arrested",
+      "why": "Labor and Palestine solidarity under repression",
       "sum": [
-        "Al Jazeera follows Gaza families who cannot reach the sites where relatives were killed because the areas now sit behind the Yellow Line, the ceasefire boundary that UN OCHA says leaves nearly 65 percent of Gaza under restricted access or Israeli control. One young man lost his parents, siblings and other relatives in a 2023 strike and fears their remains have been moved.",
-        "Euro-Med Monitor says Israeli forces and contractors have crushed or moved at least 10 million tonnes of rubble there, which could destroy remains and evidence. The UN estimates at least 8,000 bodies remain under rubble, while Civil Defence crews dig largely by hand and forensic kits are restricted."
+        "The Intercept reports that CUNY's staff union, the Professional Staff Congress, says an adjunct professor was terminated for 'conduct unbecoming' and placed on an internal no-hire list over an alleged $5 donation linked to a socialist pamphlet with CUNY in its title. The union ties the firing to her Palestine advocacy; its president likened it to McCarthy-era purges.",
+        "More than 100 faculty and students protested at CUNY headquarters during a trustees meeting, and police arrested 18 union members who blocked the entrance. The union says she is one of four faculty let go after attending a pro-Palestine protest; the other three were reinstated. CUNY declined to comment on personnel matters."
       ],
       "pts": [
-        "At least 1,783 killed since the ceasefire, per the article",
-        "Rights group calls for a halt to rubble removal at possible grave sites",
-        "DNA and fingerprint kits are restricted from entering Gaza"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line",
-      "min": 7,
-      "img": "img/2026-12-18/s30.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Union says CUNY fired adjunct over pro-Palestine activism; 18 arrested at rally",
-      "why": "Campus crackdown on Palestine solidarity",
-      "sum": [
-        "The Intercept reports that CUNY's faculty union, the Professional Staff Congress, says an adjunct professor was terminated and placed on an internal no-hire list over her pro-Palestine advocacy, with the university citing conduct unbecoming over an alleged $5 donation to a socialist pamphlet with CUNY in its title. The union calls the firing arbitrary, compares it to a Red Scare, and is pursuing arbitration.",
-        "More than 100 faculty and students rallied at CUNY's Manhattan headquarters on Monday during a trustees meeting, and police arrested 18 union members. CUNY says it respects the right to protest but will not comment on personnel matters."
-      ],
-      "pts": [
-        "Union says four faculty were let go after a 2025 encampment; three were later rehired",
-        "A professor says CUNY blocked her from hiring the adjunct as a researcher",
-        "Grievance has dragged on for more than 18 months"
+        "18 union members arrested in blockade",
+        "Grievance pending 18+ months; union expects arbitration win",
+        "Part of wider campus discipline of pro-Palestine faculty"
       ],
       "src": "The Intercept",
       "site": "theintercept.com",
-      "url": "https://theintercept.com/2026/12/17/cuny-professor-fired-palestine",
-      "min": 5,
-      "img": "img/2026-12-18/s31.jpg",
-      "published": "2026-12-17"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Mohsen Mahdawi takes deportation fight to full US appeals court",
-      "why": "Palestine solidarity vs. state repression in the US",
-      "sum": [
-        "Palestinian activist and Columbia student Mohsen Mahdawi, detained by ICE in April 2025 over his Gaza solidarity activism, is going before the full bench of the 2nd US Circuit Court of Appeals, Al Jazeera reports. Such full-court hearings are rare. A three-judge panel ruled in July that a lower court lacked jurisdiction to release him.",
-        "The core question is whether non-citizens can challenge their detention in federal court during deportation proceedings. The government argues his activism has serious foreign policy consequences; his ACLU lawyers say the ruling could chill the speech of millions of non-citizens. No decision date has been set."
-      ],
-      "pts": [
-        "Rare en banc hearing before 13 active judges",
-        "Government cites a 1952 law's foreign-policy grounds",
-        "Outcome could shape protections for non-citizen protesters"
-      ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court",
-      "min": 5,
-      "img": "img/2026-12-18/s32.jpg",
-      "published": "2026-12-16"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Congress drops US-Israel military integration clause, but the push isn't over",
-      "why": "US complicity and the military-aid fight",
-      "sum": [
-        "Mondoweiss reports that Congress removed Section 219 from the 2027 defense bill, a provision that would have further merged US and Israeli military cooperation. The piece argues it is part of a wider shift from US aid grants toward Israel buying its own arms while gaining deeper access to the US military, which the author sees as a rebrand rather than a real change.",
-        "Analysts quoted expect similar provisions to return in future defense bills, though one says the fight has drawn new scrutiny to existing US-Israel military programmes. The article also criticises Kentucky governor Andy Beshear's stance on Gaza and AIPAC money ahead of a possible 2028 run."
-      ],
-      "pts": [
-        "Section 219 cut from the NDAA",
-        "Elbit's CEO told Reuters the aid shift would benefit the company",
-        "Advocates warn the provision may come back"
-      ],
-      "src": "Mondoweiss",
-      "site": "mondoweiss.net",
-      "url": "https://mondoweiss.net/2026/12/the-shift-the-vision-of-section-219-isnt-going-anywhere/",
+      "url": "https://theintercept.com/2026/12/17/cuny-professor-fired-palestine/",
       "min": 4,
-      "img": "img/2026-12-18/s33.jpg",
+      "img": "img/2026-12-19/s29.jpg",
       "published": "2026-12-17"
     },
     {
       "t": "politics",
       "kind": "World",
-      "h": "Pro-Netanyahu mobs target Arab citizens as Israel's political crisis turns violent",
-      "why": "Anti-Arab racism inside Israel",
+      "h": "Netanyahu calls new mass rally after Jerusalem protest turns into racist violence",
+      "why": "Far right mobilises against Palestinian citizens",
       "sum": [
-        "Al Jazeera reports another night of violent right-wing protests in Israel by supporters of ousted prime minister Benjamin Netanyahu against Gadi Eisenkot's new minority government. In the north, dozens reportedly chanted death to Arabs and targeted Arab drivers; in Nahariya, protesters surrounded a bus and attacked its Arab driver, who said police arrived late.",
-        "In Jerusalem, protesters reportedly went car to car looking for Arab citizens, which Eisenkot condemned as racist and a red line. Police made 18 arrests, about 40 in total since the protests began. Commentators warn of civil conflict and say violence long seen in the West Bank has spread into Israel."
+        "Ousted prime minister Benjamin Netanyahu has called supporters to a Saturday rally in Tel Aviv against Gadi Eisenkot's government, a day after a right-wing protest in Jerusalem turned into racial violence. Police arrested 11 people, and public broadcaster Kan said two of its reporters were assaulted. Organisers accused the government of a pact with supporters of terrorism because it relies on Arab parties.",
+        "Eisenkot called the violence racist, and Public Security Minister Yair Golan, who replaced Itamar Ben-Gvir, said Netanyahu bears full responsibility. The minority government won a confidence vote on 10 December with backing from the United Arab List (Ra'am), which is not formally in the coalition."
       ],
       "pts": [
-        "Protests nearly nightly since the 10 December swearing-in",
-        "Netanyahu reportedly vowed to set the streets on fire",
-        "Around 40 arrests so far"
+        "11 arrested; journalists attacked in Jerusalem",
+        "Netanyahu refuses to accept October election loss, Golan says",
+        "Government depends on Arab party votes"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night",
-      "min": 4,
-      "img": "img/2026-12-18/s34.jpg",
+      "url": "https://aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
+      "min": 2,
+      "img": "img/2026-12-19/s30.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Nickel park in Morowali closes in on Tau Taa Wana customary forest",
+      "why": "Land grab and extractivism against Indigenous people",
+      "sum": [
+        "A Project Multatuli field report says the Indonesia Huabao Industrial Park, a National Strategic Project for nickel downstreaming in Bungku Barat, Morowali, is expanding toward the Sigendo Forest, home and livelihood of the Tau Taa Wana Indigenous community. Citing research group AEER, it says the park runs on a 3x250 MW captive coal plant and overlaps about 3,080 hectares of forest rich in endemic species and a sacred cave.",
+        "Reporters found red-painted trees about a kilometre from homes, which a resident said mark company boundaries. WALHI Central Sulawesi counts 125 mining permits across 371,000+ hectares in the region. The author argues 'green' nickel is costing forests and Indigenous ways of life."
+      ],
+      "pts": [
+        "Park targets 20,000 ha; 7,376 ha in first phase",
+        "Coal-powered smelting undercuts 'energy transition' framing",
+        "Indigenous farmers face boundary markers near homes"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/ekspansi-nikel-morowali-di-antara-ancaman-kerusakan-hutan-adat-tau-taa-wana/",
+      "min": 7,
+      "img": "img/2026-12-19/s31.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Activists demand apologies from Prabowo and Pigai over sexist remarks",
+      "why": "Feminist pushback against state patriarchy",
+      "sum": [
+        "Konde.co reports that a civil liberties coalition is demanding public apologies from President Prabowo Subianto and Human Rights Minister Natalius Pigai. Prabowo joked at a Bandung graduation on 6 December about a young female dentist's gentle touch; Pigai, responding to sexual violence allegations against the Kupang regent, called women the 'seedbed of humanity' to be protected.",
+        "Speaking at a Gerakan Kebebasan Sipil press conference, groups including Perempuan Mahardhika, Marsinah.id, Kolektif Buruh Perempuan and LBH APIK Jayapura argued such words from officials legitimise patriarchy and normalise violence. They cite Komnas Perempuan's count of 376,529 gender-based violence cases in 2025, up 14% year on year, and call for stronger TPKS Law enforcement."
+      ],
+      "pts": [
+        "Coalition wants remarks retracted and publicly apologised for",
+        "Komnas Perempuan logged 376,529 GBV cases in 2025",
+        "Women workers' groups among the critics"
+      ],
+      "src": "Konde.co",
+      "site": "konde.co",
+      "url": "https://www.konde.co/2026/12/seksisme-dari-mulut-prabowo-hingga-natalius-pigai-cerminan-negara-langgengkan-patriarki/",
+      "min": 10,
+      "img": "img/2026-12-19/s32.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Lombok fishers' customary rules vs lobster farms and investor permits",
+      "why": "Coastal communities resist investor-led enclosure",
+      "sum": [
+        "Project Multatuli, with Mongabay Indonesia, examines awik-awik, customary rules in South and East Lombok that ban fish bombs and poison, protect mangroves and regulate lobster cage placement. Gatherers report steep declines in shellfish and shrimp, while lobster cage farming backed by Jakarta investors has spread in Teluk Jor; hundreds of fishers protested a planned 400-cage expansion in 2025.",
+        "The rules lack legal recognition, and the Job Creation Law's OSS licensing lets investors bypass communities; one 2023 permit clash was settled through awik-awik dialogue. As the fisheries ministry weighs a conservation designation, KIARA and Auriga warn community management could be absorbed by the state or private interests. Advocates want provincial recognition."
+      ],
+      "pts": [
+        "Mangroves in Teluk Jor shrank ~73 ha in two decades, per a 2024 study",
+        "Job Creation Law licensing sidesteps customary authority",
+        "Community replanting has partly restored cover"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/lobster-versus-kerang-bagaimana-praktik-adat-melindungi-pengelolaan-laut-di-pesisir-lombok/",
+      "min": 12,
+      "img": "img/2026-12-19/s33.jpg",
       "published": "2026-12-17"
     }
   ]
