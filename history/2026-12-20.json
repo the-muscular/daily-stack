@@ -1,0 +1,736 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-20T09:07:41.183263+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Avengers: Doomsday hits $318.4m worldwide in two days",
+      "why": "Biggest release of the year, in cinemas now",
+      "sum": [
+        "Marvel's Avengers: Doomsday took $318.4m globally in its first two days. That includes a record $75m from Thursday previews in North America, beating the $72m set earlier this year by Spider-Man: Brand New Day. Industry estimates put the full US weekend at up to $380m, which would top Brand New Day's $360.1m record opening.",
+        "Internationally it made $243.4m from 49 markets, led by China ($53.4m), the UK ($24.9m), Mexico and India. It set all-time opening-day records in Spain and Malaysia, and the biggest Hollywood opening day ever in India. Dune: Part Three, opening the same weekend, took $20m from US previews."
+      ],
+      "pts": [
+        "Record $75m US Thursday previews",
+        "$243.4m international from 49 markets",
+        "Weekend could reach $380m in the US"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/record-us-box-office-previews-power-avengers-doomsday-to-318-4m-global-after-two-days/5223567.article",
+      "min": 2,
+      "q": "Avengers: Doomsday",
+      "img": "img/2026-12-20/s01.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "LWLies finds Avengers: Doomsday bloated and samey",
+      "why": "A sceptical take before you buy a ticket",
+      "sum": [
+        "Little White Lies' Hannah Strong gives the Russo brothers' Avengers: Doomsday a lukewarm verdict. She argues Marvel has lost its way since Endgame: a huge returning cast leaves almost no room for character work, the big battles blur together, the score leans on old themes, and the stakes feel weightless when anyone can come back.",
+        "She reads the film mainly as a parade of existing characters, compares the approach to the Star Wars sequel trilogy, and sees a studio avoiding risk. The crowd at her screening cheered, but she takes that as a sign of lowered expectations rather than a sign the film works."
+      ],
+      "pts": [
+        "Rated 3/2/2 (anticipation, enjoyment, retrospect)",
+        "Overcrowded cast crowds out character",
+        "Familiar pleasures, no sense of wonder"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/avengers-doomsday",
+      "min": 5,
+      "q": "Avengers: Doomsday",
+      "score": "2/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-20/s02.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "'Dunesday' weekend set to break UK box office records",
+      "why": "How the big double bill is landing",
+      "sum": [
+        "Screen's UK-Ireland preview sets up a record weekend as Doomsday and Dune: Part Three open together. Doomsday took £12m on its Wednesday opening day, the biggest opening day ever in the market and its second-biggest day overall, just behind Endgame's £12.2m. It plays in 704 venues but has no IMAX screens.",
+        "Dune holds every IMAX venue across 695 sites. Its previews made £1.4m on Tuesday plus £538,000 on Wednesday from IMAX alone. For comparison, Part Two opened to £9.3m in the UK and Ireland and finished on £39.7m. Aardman's two Christmas shorts are the family counterprogramming."
+      ],
+      "pts": [
+        "Doomsday: £12m record opening day",
+        "Dune holds all IMAX screens",
+        "Part Two benchmark: £9.3m opening"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-dunesday-arrives-as-cinemas-prepare-for-record-breaking-weekend/5223509.article",
+      "min": 3,
+      "q": "Dune: Part Three",
+      "img": "img/2026-12-20/s03.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Makoto Shinkai unveils next anime, Window Between Us",
+      "why": "Big anime release coming to Indonesia",
+      "sum": [
+        "Makoto Shinkai, director of Your Name and Suzume, announced his next film, Window Between Us, at a Tokyo press conference. It is set for 2027, and he called it possibly his most epic work, spanning vast distances and long stretches of time. The story follows Inaho, a girl raised by her father, whose world shifts when music from an old radio opens a 'window' for her and her friends.",
+        "Fifteen-year-old Kurumi Inagaki voices Inaho, chosen from about 1,400 auditionees. Toho releases it in Japan, Crunchyroll and Sony handle most of the world, and Kadokawa has Thailand and Indonesia, so a local release is lined up."
+      ],
+      "pts": [
+        "Shinkai's first film since Suzume",
+        "Due 2027; Kadokawa distributes in Indonesia",
+        "Newcomer Kurumi Inagaki leads"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/suzume-director-makoto-shinkai-reveals-next-film-window-between-us/5223473.article",
+      "min": 2,
+      "q": "Window Between Us Makoto Shinkai",
+      "img": "img/2026-12-20/s04.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Global box office forecast to dip slightly in 2027",
+      "why": "Where the cinema business is heading",
+      "sum": [
+        "Gower Street Analytics forecasts 2027 global box office at $34.9bn, down less than 2% from a projected $35.5bn in 2026, which would still be the second-best year since the pandemic. China is expected to rebound 19% to $6.4bn, while North America slips 3% to $10.4bn and the rest of the world falls 7%.",
+        "The firm says China is the hardest market to call because its release calendar is still thin. It also notes that surprise adult-skewing hits, like this year's horror breakouts Obsession and Backrooms, could beat the forecast. The 2027 slate includes Zelda, Star Wars: Starfighter, Shrek 5, Frozen 3 and Avengers: Secret Wars."
+      ],
+      "pts": [
+        "$34.9bn forecast, down under 2%",
+        "China expected up 19%",
+        "Asia Pacific seen down 4%"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/global-box-office-predicted-to-dip-slightly-in-2027/5223539.article",
+      "min": 2,
+      "img": "img/2026-12-20/s05.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Six questions facing Hollywood in 2027",
+      "why": "Context on the industry behind the films",
+      "sum": [
+        "Screen lists six issues for the US film business next year. A bipartisan federal production incentive now waits for the new Congress. Smaller independent distributors struggle to sell films to pay-TV. The Paramount-Warner Bros Discovery merger came with a $5m-a-year indie fund that producers call far too small.",
+        "It also looks at possible deals: Mediawan is reportedly in talks for Lionsgate, and Netflix could eye NBCUniversal. Netflix's new film label, run by Pam Abdy and Mike De Luca, will be tested by Greta Gerwig's Narnia in February. And the new TIFF market faces cuts after a weak debut."
+      ],
+      "pts": [
+        "Federal film incentive waits on new Congress",
+        "Netflix's theatrical push faces Narnia test",
+        "More studio mergers possible"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/six-talking-points-for-the-us-film-industry-in-2027/5223461.article",
+      "min": 5,
+      "img": "img/2026-12-20/s06.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Randy Newman documentary heads to the Berlinale",
+      "why": "Music doc for Pixar-score fans",
+      "sum": [
+        "I Think It's Going To Rain Today, a documentary about songwriter and composer Randy Newman, will premiere in the Berlinale Special section of the 2027 Berlin Film Festival. It is the feature directing debut of Brian Bennett, written by Matt Broad, and Sony Pictures Classics has backed it from the start.",
+        "The film is billed as an intimate portrait of the Oscar winner, known for scores such as the Toy Story films, Seabiscuit and Marriage Story. Producers include his son Amos Newman, with Warner Music Entertainment and Fifth Season among the production companies."
+      ],
+      "pts": [
+        "Premieres in Berlinale Special 2027",
+        "Brian Bennett's feature debut",
+        "Sony Pictures Classics on board"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/randy-newman-doc-joins-berlinale-lineup/5223563.article",
+      "min": 1,
+      "q": "I Think It's Going To Rain Today Randy Newman",
+      "img": "img/2026-12-20/s07.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Beyoncé's 'empty' $948 box arrives full of vinyl",
+      "why": "Beyoncé watchlist",
+      "sum": [
+        "Months ago Beyoncé's webstore sold a limited wooden crate for $948.01, a nod to her birthday, as part of the 20th anniversary of B'Day. The listing implied it held no records, and many fans doubted it was worth buying.",
+        "Boxes are now reaching buyers, and they reportedly contain her entire 12-record discography, including first pressings of Everything Is Love, 4 and I Am… Sasha Fierce, a rare pressing of Irreemplazable, and a signed copy of RENAISSANCE. Fans think the vague listing was meant to put off scalpers; one box has reportedly already resold on eBay for $6,000."
+      ],
+      "pts": [
+        "Full 12-LP discography inside",
+        "Signed RENAISSANCE copy reported",
+        "Resold for about $6,000"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2572792/beyonces-1000-collectors-box-wasnt-empty-after-all/news",
+      "min": 2,
+      "img": "img/2026-12-20/s08.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Kendrick Lamar quits the South Park creators' movie",
+      "why": "Kendrick Lamar watchlist",
+      "sum": [
+        "Kendrick Lamar and Dave Free, who run pgLang, have pulled out as producers of Whitney Springs, the live-action musical from Trey Parker and Matt Stone. In a joint statement they said their creative processes had turned out to be fundamentally different and that the film had moved away from the idea they helped build.",
+        "Parker and Stone said they were disappointed but remain friends and fans. The satire, written by Vernon Chatman and announced in 2022, was reportedly filmed, then delayed, and taken off Paramount's schedule in November 2025. It still has no release date, and it is unclear what happens to the Lamar music it was meant to include."
+      ],
+      "pts": [
+        "Lamar and Free cite creative differences",
+        "Film still has no release date",
+        "Both sides say they're still friends"
+      ],
+      "src": "Rolling Stone",
+      "site": "rollingstone.com",
+      "url": "https://au.rollingstone.com/music/music-news/kendrick-lamar-dave-free-movie-south-park-creators",
+      "min": 3,
+      "img": "img/2026-12-20/s09.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Parquet Courts play their first show in four years",
+      "why": "Indie rock comeback",
+      "sum": [
+        "Parquet Courts returned on 18 December with a surprise gig at TV Eye, a 250-capacity club in Ridgewood, Queens. Tickets sold out in about a minute and demand crashed the venue's website. New supergroup Silk Fence opened.",
+        "The 14-song set leaned on early material: it opened with Total Football, included four Light Up Gold songs and a cover of Grauzone's Eisbär, and closed with Stoned and Starving. Only one song came from 2021's Sympathy for Life. Stereogum's reviewer called it a near-perfect rock show, helped by a crowd that mostly kept their phones down."
+      ],
+      "pts": [
+        "Sold out in about a minute",
+        "Set heavy on Light Up Gold",
+        "Stage dives, few phones"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2572852/parquet-courts-play-first-show-in-over-four-years/news",
+      "min": 3,
+      "img": "img/2026-12-20/s10.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Faith No More reunite on stage after a decade",
+      "why": "Alt-rock legends return",
+      "sum": [
+        "Faith No More played their first concert in more than ten years on 18 December at Oakland's Fox Theater, close to their San Francisco home. Phones were checked at the door. Mike Patton, Roddy Bottum, Billy Gould and Mike Bordin were joined by guitarist Trey Spruance, who played on 1995's King for a Day but had never toured with the band.",
+        "The 18-song set included covers of the Commodores' Easy and the Bee Gees' I Started a Joke. Bottum said the no-phones request paid off. The show warms up a 2027 run already announced across Australia, New Zealand, Brazil, Europe and the US, including festival slots."
+      ],
+      "pts": [
+        "No-phones show in Oakland",
+        "Trey Spruance joins the lineup",
+        "2027 world tour already booked"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2572738/faith-no-more-reunite-for-first-show-in-more-than-a-decade/news",
+      "min": 3,
+      "img": "img/2026-12-20/s11.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Stereogum's five best songs of the week",
+      "why": "Fresh indie and alt-rock finds",
+      "sum": [
+        "Stereogum's weekly picks mix indie, rock and rap. Sophia Stel turns Justin Bieber's Mistletoe into a dreamy, trance-tinged cover. Hot Joy's Mean Again builds from sparse drums and synths into a full band with a big synth solo. Stove God Cooks teams with Pusha T and Swizz Beatz on a six-minute crime-rap epic.",
+        "For guitar fans, Toronto's Vivians (ex-hardcore band Mil-Spec) offer a baggy, Madchester-style groove on C'mon Believe. New Zealand's Awning take the top spot with Play Dumb, a heavy, churning rock song about bitter heartbreak."
+      ],
+      "pts": [
+        "Awning's Play Dumb tops the list",
+        "Vivians bring a Madchester groove",
+        "Pusha T guests on Stove God Cooks"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week",
+      "min": 5,
+      "q": "Awning Play Dumb",
+      "img": "img/2026-12-20/s12.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Best New Track",
+      "h": "Moontype share a sad, gentle Christmas double single",
+      "why": "Indie holiday listening",
+      "sum": [
+        "Chicago indie band Moontype, whose 2025 album I Let the Wind Push Down on Me Stereogum liked, have released two new songs. Singer Margaret McCarthy recently sang backup on Advance Base's breakup carol The 1st Noelle, and these songs explore the same feelings.",
+        "Santa Baby 2 has little to do with the standard: it's a hazy song about holiday loneliness after a breakup, with Santa imagined as comfort that never comes. Lover Like the Corn isn't a Christmas song but shares the yearning, set to a soft, krautrock-tinged pulse that Stereogum calls strange but beautiful."
+      ],
+      "pts": [
+        "Two songs: Santa Baby 2 and Lover Like the Corn",
+        "Post-breakup holiday mood",
+        "Soft krautrock influence"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music",
+      "min": 2,
+      "q": "Moontype Santa Baby 2",
+      "img": "img/2026-12-20/s13.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "ionnalee finally completes her long-shelved saga",
+      "why": "Ambitious art-pop for indie ears",
+      "sum": [
+        "Swedish artist Jonna Lee, formerly of the cryptic audiovisual project iamamiwhoami, has collected MOUTH OF A RIVER, a three-part project she shelved around 2011, into one release of more than two hours. It brings together 30 released tracks plus four new bonus songs, all produced, mixed and mastered by her.",
+        "The story follows a heroine called Mouth through hunting, transformation and rebirth, with water as a recurring motif. Best Fit highlights the driving electropop of word of mouth, the soaring closer open sea, and blue hour, which samples her late mother's voice. It's long and sometimes hard to follow, but the review calls it a reward for patience."
+      ],
+      "pts": [
+        "34 tracks, over two hours",
+        "Self-produced electropop",
+        "Late songs carry her mother's memory"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/on-mouth-of-a-river-the-full-work-ionnalee-brings-her-long-lost-saga-to-shore",
+      "min": 6,
+      "q": "ionnalee MOUTH OF A RIVER the full work",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "img": "img/2026-12-20/s14.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "Ex-VANT frontman resets as Father Hell",
+      "why": "Lo-fi indie rock, raw and personal",
+      "sum": [
+        "Father Hell is the solo project of Mattie Vant, who fronted indie-rock band VANT until it split in 2021. His debut, Trust Some Machines, was recorded in seven days, mostly on a four-track, with cello from Sophie Sayer throughout. It's rough, low-voiced and moody, with bursts of odd synth.",
+        "The songs deal with guilt, cover-ups and the pull to hand our lives over to machines while human love stays the same. Best Fit picks out I Try, the long I Still Love You the Same as I Always Did, and the noisy closer Live Laugh Love. Some ideas feel rushed, but the review sees it as a successful creative reset."
+      ],
+      "pts": [
+        "Recorded in seven days on four-track",
+        "Themes of guilt and AI-age anxiety",
+        "Lead single: I Try"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/father-hell-turns-searching-into-liberation-on-trust-some-machines",
+      "min": 5,
+      "q": "Father Hell Trust Some Machines",
+      "score": "7/10",
+      "scoreNote": "The Line of Best Fit",
+      "img": "img/2026-12-20/s15.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Bali's Sourmilk return with a breakup double single",
+      "why": "Indonesian alt-rock pick",
+      "sum": [
+        "Bali alternative rock quartet Sourmilk, who debuted in 2022 and released their first album A Collection of Absurd Ideas in July 2025, put out the two-song single Inside Out / Pining on 15 December via Kolibri Rekords. It's their first release with new drummer Chandra from Astera, who had already played live with the band.",
+        "Inside Out starts with small memories of an ex and slowly turns longing into irritation that they won't leave the narrator's head. The lead track Pining comes from someone who regrets keeping their distance and would start over if the feeling were mutual. Together the songs show missing someone and resenting it at the same time."
+      ],
+      "pts": [
+        "Out now on Kolibri Rekords",
+        "New drummer Chandra (Astera)",
+        "About seven minutes, two songs"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/news/sourmilk-ceritakan-rasa-rindu-yang-berubah-jadi-kesal-lewat-inside-out-pining/",
+      "min": 3,
+      "q": "Sourmilk Inside Out Pining",
+      "img": "img/2026-12-20/s16.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Feature x Saucony turn an abandoned water park into a rainbow runner",
+      "why": "Loud, colourful, niche-shop sneaker",
+      "sum": [
+        "Las Vegas boutique Feature and Saucony took the ProGrid Omni 9 to Lake Dolores, the derelict Mojave Desert water park between LA and Vegas that skaters and graffiti artists have claimed since it closed. The shoe starts from a sandy beige mesh and piles on green, orange, red, blue and fuchsia overlays, pulled from the sun-faded colours of the old slides, with black strips weaving between them.",
+        "Details are playful: the tongues don't match (Feature on one foot, Saucony on the other, both in green mesh) and the insoles carry Lake Dolores nods. It's unisex, $165, and went on general release 19 December through Feature stores and feature.com."
+      ],
+      "pts": [
+        "ProGrid Omni 9, multicolour slide-inspired overlays on beige",
+        "Mismatched tongues, unisex sizing, $165",
+        "General release 19 Dec via Feature"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/feature-saucony-progrid-omni-9-lost-in-the-desert-collaboration-release-info",
+      "min": 2,
+      "img": "img/2026-12-20/s17.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "LINKIN PARK and Dickies finally team up",
+      "why": "Rock merch meets tomboy workwear",
+      "sum": [
+        "LINKIN PARK and Dickies have released their first joint collection, a pairing Mike Shinoda and Joe Hahn frame as overdue: they say Dickies has been in their wardrobes since the Hybrid Theory days. The range covers the Eisenhower jacket, 874 work pants, work shirts, tees, hoodies and socks.",
+        "Graphics borrow from the band's artwork and symbols, with a new co-branded logo, custom embroidery, prints and exclusive woven labels. It dropped 15 December via the band's Japan web store, Dickies Japan online and its Shibuya and Umeda flagships, plus JOYCE and Brooklyn Projects. Prices and colours weren't listed."
+      ],
+      "pts": [
+        "First LINKIN PARK x Dickies capsule: 874s, Eisenhower jacket, tees, hoodies",
+        "Band artwork, custom embroidery and woven labels",
+        "Out since 15 Dec, mainly Japan plus JOYCE and Brooklyn Projects"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
+      "min": 2,
+      "img": "img/2026-12-20/s18.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "Accessories",
+      "h": "NEIGHBORHOOD and Hollywood Trading Company drop studded leather belts",
+      "why": "Rock-edged finish for casual fits",
+      "sum": [
+        "Tokyo label NEIGHBORHOOD has teamed with Hollywood Trading Company on two vintage-style studded belts. The statement piece is wide black leather with reptile-textured panels, framed by silver ball-stud chains in a diamond pattern, brass studs spelling out lettering, pyramid studs at the ends and a heavy square antique-silver buckle.",
+        "The slimmer option is a black strap with a brown underside, studded with clusters of four silver pyramids split by small brass domes, finished with a roller buckle and a D-ring. Both launched 19 December on NEIGHBORHOOD's web store and in its shops; prices weren't given."
+      ],
+      "pts": [
+        "Two belts: wide reptile-panel statement and slim pyramid-stud",
+        "Oxidised nickel and brass hardware",
+        "Released 19 Dec via neighborhood.jp"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/neighborhood-hollywood-trading-company-leather-stud-belts-release-info",
+      "min": 2,
+      "img": "img/2026-12-20/s19.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Vans and Lil Uzi Vert go pink",
+      "why": "Colourful take on easy skate classics",
+      "sum": [
+        "Lil Uzi Vert's first proper capsule with Vans landed on 17 December, after the rapper fronted an earlier Old Skool 36 LX campaign. It reworks two premium Vans LX shapes in a pink palette.",
+        "The Authentic 44 LX gets a woven textile upper in Pink Cosmos-inspired tones and a custom pink hangtag, while the Old Skool 36 LX mixes suede, canvas and cowhide with pink accents for a textured look. Both are on vans.com and at select retailers; Hypebae didn't list prices."
+      ],
+      "pts": [
+        "Authentic 44 LX and Old Skool 36 LX in pink",
+        "Woven, suede, canvas and cowhide textures",
+        "Out now on vans.com since 17 Dec"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/vans-lil-uzi-vert-collab-authetic-44-lx-old-skool-36-sneakers-info-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-20/s20.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "New Balance 992 \"Donatello\" lands in green and purple",
+      "why": "Playful colour-blocked dad shoe",
+      "sum": [
+        "New Balance closed its FW26 Made in USA run with a 992 that fans quickly nicknamed Donatello. Sport Green suede overlays cover most of the upper, with Interstellar purple and Arctic Grey on the underlays, laces and lining, echoing the turtle's skin, shell and bandana.",
+        "Hypebeast stresses it isn't an official TMNT collaboration, just a colour coincidence the internet ran with. It follows a 990v4 in red, maize and orange, and released 17 December for $200 at New Balance and select retailers."
+      ],
+      "pts": [
+        "Sport Green / Interstellar / Arctic Grey, SKU U992GP",
+        "Not an official TMNT collab, fan nickname only",
+        "Out 17 Dec, $200"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/new-balance-992-donatello-u992gp-release-info",
+      "min": 2,
+      "img": "img/2026-12-20/s21.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "New Balance wraps the 1890A in pink snakeskin",
+      "why": "Whimsical pink, niche silhouette",
+      "sum": [
+        "New Balance's 1890A hybrid, which swaps running cues for a loafer-like moc-toe shape, returns in a \"Snakeskin/Pink Eraser\" colourway. Pink snake-textured leather overlays sit on a smooth leather base, with an eraser-pink moc toe and a black ABZORB midsole for contrast.",
+        "It follows an earlier snakeskin 1890A from this year and is timed for the holidays. No exact date or price yet: Hypebae says it arrives soon on the New Balance site and at select global retailers, so it's one to watch rather than buy today."
+      ],
+      "pts": [
+        "Moc-toe hybrid in pink snake texture",
+        "Black ABZORB midsole contrast",
+        "Dropping soon, date and price TBC"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/new-balance-1890a-hybrid-pink-eraser-snakesin-moc-toe-sneaker-release-info-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-20/s22.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "BAPE and LISA drop a pink camo \"Alter Ego\" capsule",
+      "why": "Bright, playful streetwear with K-pop pull",
+      "sum": [
+        "BAPE's collection with LISA is built around Kiki, one of the five personas on her 2025 album Alter Ego. BAPE's BABY LISA character takes on Kiki's look, microphone and beauty mark included, and a new exclusive pink camo runs through the range.",
+        "Pieces include graphic tees, a pink camo hoodie-and-pants set, cropped tops, a mixed-yarn crochet hoodie, rhinestone details and a studded headscarf, plus caps, keychains and plush charms. It launched 19 December at select BAPE stores and bape.com; prices and Asian stores weren't named."
+      ],
+      "pts": [
+        "Exclusive pink BAPE x LISA camo",
+        "Crochet hoodie, rhinestones, plush charms",
+        "Out 19 Dec at BAPE stores and bape.com"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
+      "min": 2,
+      "img": "img/2026-12-20/s23.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "Accessories",
+      "h": "Yaku Stapleton's Christmas crowns and this week's small drops",
+      "why": "Quirky indie designer and niche collabs",
+      "sum": [
+        "Dazed's weekly round-up leads with London independent designer Yaku Stapleton, who ran an IYKYK Christmas pop-up and winter sale on 18–19 December with archive pieces at reduced prices and a limited run of Christmas crowns: a dressed-up take on the paper hats from crackers.",
+        "The round-up also notes Kiko Kostadinov's continuing Oakley partnership with limited Terraforma frame colours, Pharrell's LV LVTITUDE menswear line for Louis Vuitton, and singer Oklou teaming with Converse as it relaunches Converse Rubber Tracks."
+      ],
+      "pts": [
+        "Yaku Stapleton pop-up with limited Christmas crowns",
+        "Kiko Kostadinov x Oakley Terraforma colourways",
+        "Oklou x Converse tied to Rubber Tracks relaunch"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71567/1/yaku-stapleton-christmas-party-hat-sorted-kiko-oakley-pharrell-oklou-converse",
+      "min": 4,
+      "img": "img/2026-12-20/s24.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "fashion",
+      "kind": "Guide",
+      "h": "This week's eight drops: Palace darts, Andor jackets and more",
+      "why": "One-stop scan of the week's drops",
+      "sum": [
+        "Hypebeast's week-three December list is Palace-heavy: a Japan-only THE NORTH FACE Purple Label capsule, a darts collab with Winmau in black and vivid green (jerseys, polos, a multicolour dart board), and a holiday range with reflective jogger sets and a Tri Tone hood in purple, green, brown and more.",
+        "Also on the list: LINKIN PARK x Dickies workwear, Kith's Doctor Doom-themed Avengers: Doomsday collection, a 50-pair Jacques Marie Mage x Maxfield frame, a Star Wars Andor outerwear capsule from Columbia ($45–$600), and Tokyo Drive Car Club's FW26 debut in LA."
+      ],
+      "pts": [
+        "Palace x Winmau darts capsule in black and vivid green",
+        "LINKIN PARK x Dickies and Kith x Marvel",
+        "Columbia x Andor jackets from $200 to $600"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia",
+      "min": 5,
+      "img": "img/2026-12-20/s25.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Eisenkot gives Hamas four months to disarm or face renewed assault",
+      "why": "New Israeli government, same war on Gaza",
+      "sum": [
+        "Israel's new prime minister, Gadi Eisenkot, has told Hamas it has four months to disarm or Israel will restart a full-scale offensive on Gaza, Middle East Eye reports, citing the Times of Israel. That report said a new campaign could include reoccupying Gaza City, and Defence Minister Avigdor Liberman has ordered the army to prepare plans.",
+        "In a leaked meeting with border-town mayors, Eisenkot said he doubts Hamas will disarm willingly and that targeted strikes will continue. MEE notes Israel has kept up daily bombardment and aid restrictions despite the October 2025 ceasefire, killing at least 1,788 people since, according to its figures."
+      ],
+      "pts": [
+        "Four-month deadline tied to the US Board of Peace disarmament plan",
+        "Liberman orders the army to draw up assault plans",
+        "At least 1,788 killed since the ceasefire, per MEE"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+      "min": 2,
+      "img": "img/2026-12-20/s26.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Gaza's displaced see no change under Israel's 'change' government",
+      "why": "Ground-level Gaza reporting by a Palestinian journalist",
+      "sum": [
+        "Gaza journalist Ibtisam Mahdi reports from Al-Qastal displacement camp near Deir Al-Balah, where a six-year-old girl was killed by gunfire in her family's tent on 13 December, the day Yair Lapid became foreign minister. Witnesses said the shots came from the direction of an Israeli tank; a relative was also wounded.",
+        "Residents say the Yellow Line marking Israeli military control has crept from about three kilometres to under one kilometre from the camp since the ceasefire. Gaza's Health Ministry says at least 38 Palestinians, including five children, were killed in the new government's first eight days. The army and Lapid's office did not respond."
+      ],
+      "pts": [
+        "Health Ministry: 38 killed in Eisenkot's first eight days",
+        "Yellow Line has moved much closer to displacement camps, residents say",
+        "Most interviewees expect no real policy change"
+      ],
+      "src": "+972 Magazine",
+      "site": "972mag.com",
+      "url": "https://972mag.com/eisenkot-government-israel-palestinian-victims-gaza",
+      "min": 8,
+      "img": "img/2026-12-20/s27.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Reuters: Israel funds and arms five Gaza militias accused of abuses",
+      "why": "Exposes Israel's proxy forces inside Gaza",
+      "sum": [
+        "A Reuters investigation, explained by Al Jazeera, found Israel funds and arms five Palestinian armed groups fighting Hamas in Gaza, based on about 70 interviews. Commanders describe monthly payments in the hundreds of thousands of dollars plus intelligence, drones and ammunition; one claims about $150,000 a month. Israel has acknowledged backing anti-Hamas groups.",
+        "ACLED data links the groups, with roughly 700 to 1,000 fighters, to incidents causing over 100 deaths since October 2025. Five international law scholars told Reuters the abuses likely amount to war crimes, and Israel could be liable if it has effective control. Four of five commanders are ex-PA security officers; the PA denies ties."
+      ],
+      "pts": [
+        "Groups operate in Rafah, Khan Younis, central Gaza and Gaza City",
+        "Accused of killings and helping push the Yellow Line deeper",
+        "Board of Peace plan calls for their dissolution"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
+      "min": 5,
+      "img": "img/2026-12-20/s28.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "France moves to restore ties with Israel without Palestine conditions",
+      "why": "European complicity watch after Netanyahu's exit",
+      "sum": [
+        "France is resetting relations with Israel's new Eisenkot government, with Foreign Minister Jean-Noel Barrot visiting West Jerusalem to meet his counterpart Yair Lapid this weekend. Citing Le Monde, Middle East Eye reports Paris has set no preconditions, even as Israel advances plans for more than 3,000 settler homes in the occupied West Bank.",
+        "Israel's ambassador to France called it a new chapter but ruled out freeing jailed Palestinian leader Marwan Barghouti, despite French calls for Palestinian elections. France recognised Palestine in 2025 and in September joined 11 countries planning curbs on settlement trade. MEE counts at least 1,794 Palestinians killed since the October 2025 ceasefire."
+      ],
+      "pts": [
+        "Barrot meets Lapid with no demands on Palestine",
+        "3,000-plus new settler homes are in the pipeline",
+        "Israel rejects releasing Marwan Barghouti"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
+      "min": 3,
+      "img": "img/2026-12-20/s29.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "House Democrats demand Israel free Gaza doctor Hussam Abu Safiya",
+      "why": "US pressure campaign for a jailed Gaza doctor",
+      "sum": [
+        "Several House Democrats, including co-author Rashida Tlaib, have introduced a resolution urging Israel to immediately release Hussam Abu Safiya, the former director of Gaza's Kamal Adwan Hospital, seized by Israeli soldiers in late 2024. Tlaib said the military killed his son, his patients and more than 1,700 health colleagues.",
+        "Abu Safiya is held without charge under Israel's Unlawful Combatants Law, with no family contact and tight limits on lawyer visits. His lawyers say his health is failing after beatings, solitary confinement and starvation. Doctors Without Borders says over 80 health workers, including at least 14 Gaza doctors, remain in Israeli custody."
+      ],
+      "pts": [
+        "Resolution led by Palestinian American Rep. Rashida Tlaib",
+        "Held without charge for about two years",
+        "MSF: 80-plus health workers still detained"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/18/headlines/democratic_lawmakers_press_for_israel_to_release_jailed_gaza_pediatrician_hussam_abu_safiya",
+      "min": 1,
+      "img": "img/2026-12-20/s30.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "CPJ: Israel jails 37 Palestinian journalists, most without charge",
+      "why": "Press freedom and Palestinian detainees",
+      "sum": [
+        "The Committee to Protect Journalists' annual prison census ranks Israel as the world's second-biggest jailer of journalists after China, and the biggest per capita. Israel holds 37 journalists, all Palestinian, and 24 of them are in administrative detention with no charge or trial, more held without charge than any other country.",
+        "China holds 45 journalists, and CPJ counts 341 imprisoned worldwide for their work. CPJ's chief Jodie Ginsberg said governments increasingly use prison to silence independent reporting."
+      ],
+      "pts": [
+        "37 Palestinian journalists in Israeli custody",
+        "24 held under administrative detention",
+        "341 journalists jailed worldwide"
+      ],
+      "src": "Democracy Now!",
+      "site": "democracynow.org",
+      "url": "https://www.democracynow.org/2026/12/18/headlines/israel_accused_of_jailing_37_palestinian_journalists_without_charge",
+      "min": 1,
+      "img": "img/2026-12-20/s31.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Women's groups demand apology for sexist remarks by Prabowo and Pigai",
+      "why": "Feminist pushback against the Prabowo government",
+      "sum": [
+        "Konde.co reports that the 16 Days of Activism against gender-based violence were overshadowed by sexist comments from President Prabowo Subianto and Human Rights Minister Natalius Pigai. At a Bandung graduation on 6 December, Prabowo joked about a young female dentist's touch; in November, Pigai described women as humanity's seedbed while responding to a sexual violence case.",
+        "At a 14 December press conference, the Gerakan Kebebasan Sipil coalition and groups including Perempuan Mahardhika, Marsinah.id and LBH APIK Jayapura called the remarks political, not jokes. They demand retractions and public apologies, an end to sexist language by officials, and concrete commitments under CEDAW and the sexual violence law."
+      ],
+      "pts": [
+        "Four demands, led by a public apology",
+        "Komnas Perempuan logged 376,529 GBV cases in 2025",
+        "Critics link officials' sexism to wider violence"
+      ],
+      "src": "Konde.co",
+      "site": "konde.co",
+      "url": "https://www.konde.co/2026/12/seksisme-dari-mulut-prabowo-hingga-natalius-pigai-cerminan-negara-langgengkan-patriarki/",
+      "min": 9,
+      "img": "img/2026-12-20/s32.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Java giant sea wall pushed ahead with little say for coastal residents",
+      "why": "Land, coastal communities and PSN megaprojects",
+      "sum": [
+        "Mongabay Indonesia reports that residents of Bedono, Demak, whose homes and land are sinking under tidal floods, say they were not invited to consultations on the giant sea wall, a national strategic project on Java's north coast. The Maleh Dadi Segoro coalition and LBH Semarang list six problems, including limited participation, a flawed environmental assessment and undisclosed documents.",
+        "Walhi says consent has been meaningless and wants the project halted. The implementing agency, BOPPJ, says it held 17 consultations since July, denies breaking environmental law, and plans groundbreaking in April 2027. Local officials say they have not seen the design, and the environment ministry had received no formal assessment as of 14 December."
+      ],
+      "pts": [
+        "Fishers report sharply lower catches",
+        "Coalition cites six procedural failures",
+        "Groundbreaking planned for April 2027"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "http://mongabay.co.id/2026/12/17/proyek-tanggul-raksasa-pantura-tak-transparan-dan-minim-partisipasi-warga/",
+      "min": 9,
+      "img": "img/2026-12-20/s33.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Morowali nickel park closes in on Tau Taa Wana forest",
+      "why": "Indigenous land vs the nickel downstreaming push",
+      "sum": [
+        "A Project Multatuli field essay describes how the Indonesia Huabao Industrial Park, a national strategic nickel project in Bungku Barat, Morowali, is expanding toward the Sigendo forest that the Indigenous Tau Taa Wana rely on. Citing an AEER report, it says the park runs on a captive coal plant and overlaps about 3,080 hectares of forest rich in endemic species.",
+        "The author found trees painted red as company boundaries about a kilometre from homes, new roads cut through hills and limestone quarried for smelters. Walhi Central Sulawesi counted 125 mining permits covering about 371,772 hectares in four regencies. For the community, the forest means housing, food and kinship, not just resources."
+      ],
+      "pts": [
+        "Park targets 20,000 hectares, now about 7,376",
+        "Coal-powered smelters behind 'energy transition' nickel",
+        "Customary swidden farms sit beside the expansion"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/ekspansi-nikel-morowali-di-antara-ancaman-kerusakan-hutan-adat-tau-taa-wana/",
+      "min": 7,
+      "img": "img/2026-12-20/s34.jpg",
+      "published": "2026-12-15"
+    }
+  ]
+}
