@@ -1,0 +1,779 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T10:17:46.689912+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Avengers: Doomsday opens to $975m worldwide; Dune: Part Three takes $181m",
+      "why": "The 'Dunesday' weekend you're likely watching",
+      "sum": [
+        "Marvel's Avengers: Doomsday earned about $975m globally over its first weekend (18–20 December), the second-biggest worldwide opening ever behind Avengers: Endgame. That includes a record $365m in North America and $610m internationally, with China ($120.9m), UK-Ireland, India and Mexico leading. It set opening records in 28 markets, and its $41.6m in India is the best ever there for a US film.",
+        "Warner Bros' Dune: Part Three opened to $181m, roughly level with Part Two, and set a record for a global IMAX debut outside China. Its China release on 31 December hit a snag when advance screenings were cancelled. Together the two films took 96% of the global top-10 total."
+      ],
+      "pts": [
+        "Doomsday: $975m global, $365m US record",
+        "Dune: Part Three: $181m, $59m from IMAX",
+        "Marvel now holds the five biggest global openings"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-delivers-second-biggest-ever-global-opening-with-975m-dune-part-three-debuts-on-181m/5223584.article",
+      "min": 5,
+      "q": "Avengers: Doomsday",
+      "img": "img/2026-12-22/s01.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Doomsday grabs 75% of South Korea's box office",
+      "why": "How the blockbusters are landing in Asia",
+      "sum": [
+        "Avengers: Doomsday dominated South Korea's weekend with $13.9m and 1.72m admissions on 2,444 screens, 75.5% of the market. It has reached $22.2m since its 16 December opening and hit 2m admissions by Saturday, matching Spider-Man: Brand New Day as 2026's fastest to that mark.",
+        "Dune: Part Three came second with $3.4m (18.4%), so the two Hollywood films took almost 94% of ticket sales. Local titles were pushed far down: the Korean mystery thriller White Blast, top for the previous four weeks, slipped to fourth. The weekend total jumped from $5.3m to $18.4m."
+      ],
+      "pts": [
+        "$13.9m weekend, 75.5% market share",
+        "Dune: Part Three second with $3.4m",
+        "Korean thriller White Blast falls to No. 4"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-claims-75-market-share-in-south-korea/5223607.article",
+      "min": 3,
+      "q": "Avengers: Doomsday",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Little White Lies on Avengers: Doomsday: stuffed and stale",
+      "why": "A sceptical take before you buy a ticket",
+      "sum": [
+        "Hannah Strong's review finds the Russo brothers' huge team-up, with Robert Downey Jr. as Victor von Doom alongside heroes from the Avengers, Fantastic Four and X-Men films, crammed so full that most characters get a few minutes and a quip each. She says the battles blur together, the plot is hard to follow and badly motivated, and the stakes feel hollow because no one stays dead.",
+        "She allows that fans who just want their favourites on screen together may enjoy it. Her overall verdict is that the film works as a tiring advert for existing franchises, a sign of an industry short on new ideas. Screen Daily's critic was similarly cool, calling it overcrowded but praising Chris Evans and Chris Hemsworth."
+      ],
+      "pts": [
+        "Too many heroes, too little story",
+        "Repeats earlier Avengers music and story beats",
+        "Fans may still enjoy the reunion"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/avengers-doomsday",
+      "min": 5,
+      "q": "Avengers: Doomsday",
+      "score": "2/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-22/s03.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Screen's guide to the 15 films on the international Oscar shortlist",
+      "why": "Your world-cinema watchlist for the new year",
+      "sum": [
+        "The Academy has cut 104 eligible films to a 15-title shortlist for best international feature, and Screen profiles each one. Four come from Asia: Japan's All Of A Sudden by Ryusuke Hamaguchi, South Korea's Possible Love by Lee Chang-dong, China's Once Upon A Time In The Middle East and the Philippines' Filipiñana. There is no Indonesian entry.",
+        "Screen names Spain's La Bola Negra, All Of A Sudden and Possible Love as the titles with the most awards momentum, and calls Hamaguchi a hot favourite after his Drive My Car win. Romania's Cannes Palme d'Or winner Fjord also stands out. Oscar round-two voting runs 11–15 January."
+      ],
+      "pts": [
+        "15 films left; 5 will be nominated",
+        "Hamaguchi, Lee Chang-dong and La Bola Negra lead",
+        "Four Asian titles, none from Indonesia"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/screens-guide-to-the-2027-international-feature-oscar-shortlist/5223608.article",
+      "min": 12,
+      "img": "img/2026-12-22/s04.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "movies",
+      "kind": "Festival",
+      "h": "Sámi drama Brace Your Heart wins top prize at Les Arcs",
+      "why": "European festival films to watch for",
+      "sum": [
+        "Amanda Kernell's Brace Your Heart won the Crystal Arrow for best film at France's Les Arcs Film Festival. It follows a 20-year-old in a Sámi mountain village who inherits her father's reindeer herd, and it had already won best director at San Sebastián after premiering in Toronto.",
+        "Aina Clotet's Viva took the grand jury prize. Faraz Shariat's Poursuite won three prizes, including the audience award. Jacqueline Lentzou's A Day In The Life Of Jo: Chapter Phaedra won for Colin Stetson's score and for its cinematography, and the Bulgarian comedy-drama Black Money For White Nights won a shared acting award."
+      ],
+      "pts": [
+        "Crystal Arrow: Brace Your Heart",
+        "Poursuite won three awards",
+        "Viva took the grand jury prize"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/les-arcs-film-festival-unveils-2026-winners/5223570.article",
+      "min": 2,
+      "q": "Brace Your Heart",
+      "img": "img/2026-12-22/s05.jpg",
+      "published": "2026-12-20"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Céline Dion parody musical Titanique is heading to cinemas",
+      "why": "A fun event-cinema musical on the way",
+      "sum": [
+        "Titanique, the Olivier-winning stage comedy that retells the 1997 film Titanic through Céline Dion and her songs, will be filmed before live audiences in London in January 2027. It is due in cinemas in autumn 2027. Universal Pictures Content Group bought most international rights, and Bleecker Street's event-cinema arm Crosswalk and LD Entertainment will release it in North America.",
+        "Brett Sullivan directs. The Broadway cast returns, including Jim Parsons, Melissa Barrera, Deborah Cox, Frankie Grande and Layton Williams. Which countries outside North America get it has not been decided."
+      ],
+      "pts": [
+        "Filmed live in London, January 2027",
+        "Cinema release planned for autumn 2027",
+        "Jim Parsons and Melissa Barrera star"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/universal-pictures-content-group-bleecker-street-and-ld-entertainment-acquire-titanique/5223612.article",
+      "min": 2,
+      "q": "Titanique",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Makoto Shinkai's next anime, Window Between Us, is coming to Indonesia",
+      "why": "A big anime release confirmed for Indonesia",
+      "sum": [
+        "Makoto Shinkai, director of Your Name and Suzume, has revealed his next feature, Window Between Us, due in 2027. He calls it his most epic story yet. It is set in a place called Asia, about 200 million kilometres from Earth, and follows Inaho, a girl raised by her father after her mother's death. Music from an old radio stirs something in her and her friends.",
+        "Fifteen-year-old Kurumi Inagaki voices Inaho; she was picked from about 1,400 auditionees. A teaser key visual is out. Kadokawa will release the film in Indonesia and Thailand, Toho in Japan, and Crunchyroll with Sony outside Asia."
+      ],
+      "pts": [
+        "Due in 2027 from the Suzume director",
+        "Kadokawa has Indonesian rights",
+        "Newcomer Kurumi Inagaki voices the lead"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/suzume-director-makoto-shinkai-reveals-next-film-window-between-us/5223473.article",
+      "min": 2,
+      "q": "Window Between Us",
+      "img": "img/2026-12-22/s07.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Kendrick Lamar and Dave Free walk away from the South Park creators' film",
+      "why": "Kendrick watch",
+      "sum": [
+        "Kendrick Lamar and pgLang partner Dave Free have left the live-action comedy they were co-producing with Trey Parker and Matt Stone for Paramount, a project first announced in 2022. The pair cited creative differences, saying the film had drifted from the idea they helped shape; Parker and Stone said they were disappointed but still friends with the pgLang team.",
+        "The Vernon Chatman script follows a young Black man working as a slave reenactor who learns his white girlfriend's family once owned his ancestors. Already pushed from July 2025 to March 2026 and then pulled from the schedule, the film stays at Paramount with no release date. No Beyoncé news surfaced in the last 48 hours."
+      ],
+      "pts": [
+        "Exit announced over creative differences; film continues without them",
+        "No release date after repeated delays",
+        "Parker and Stone's studio made the deepfakes in 'The Heart Part 5' video"
+      ],
+      "src": "SPIN",
+      "site": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/kendrick-lamar-matt-stone-trey-parker-film/",
+      "min": 2,
+      "img": "img/2026-12-22/s08.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Pophariini names its 10 Indonesian albums of 2026",
+      "why": "Indonesian indie year-end",
+      "sum": [
+        "Pophariini's editors have picked ten Indonesian albums that stayed with them this year: Kelelawar Malam's Kesurupan, Seringai's IV: Anastasis, Raim Laode's Iqro, Idgitaf's Berusaha di Bawah Hujan, Black Horses' Jahanam, eleventwelfth's 11, Andien's Sehidup Semusik, FILM.'s Manuskrip, Avhath's self-titled record and mpq's Dignified Losers.",
+        "The team stresses it is not a definitive best-of or ranking. Each pick comes from staff listening over the year, for reasons ranging from a viral single to a band's growth or a switch to Indonesian-language lyrics."
+      ],
+      "pts": [
+        "Spans metal (Seringai, Avhath) to pop (Andien, Idgitaf)",
+        "Personal editors' picks, not a ranking",
+        "Good year-end catch-up list for the local scene"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/kaleidospop-2026/10-album-pilihan-pophariini-2026/",
+      "min": 6,
+      "q": "Seringai IV: Anastasis",
+      "img": "img/2026-12-22/s09.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "ionnalee finally lands her lost 2011 saga, Mouth of a River",
+      "why": "Art-pop indie epic",
+      "sum": [
+        "The former iamamiwhoami singer wrote and produced Mouth of a River in a Stockholm flat in 2011, then shelved it when the band moved on. This year she reworked it into three monthly volumes, and this compiled edition adds four new tracks to the original 30, running over two hours. She mixed and mastered it herself and kept much of the original production.",
+        "Alan Pedder calls it a reward for patience and almost a historical document. He finds the story cryptic and the ending open, and he praises the direct, chant-like writing and the more hopeful late singles, though the bonus tracks feel like an epilogue."
+      ],
+      "pts": [
+        "Over two hours, 34 tracks",
+        "Begun in 2011, finished after her mother's death",
+        "Self-mixed and self-mastered"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/on-mouth-of-a-river-the-full-work-ionnalee-brings-her-long-lost-saga-to-shore",
+      "min": 5,
+      "q": "ionnalee Mouth of a River",
+      "score": "8/10",
+      "scoreNote": "The Line of Best Fit",
+      "img": "img/2026-12-22/s10.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "Album review",
+      "h": "Ex-VANT frontman resets as Father Hell on Trust Some Machines",
+      "why": "Lo-fi indie rock rebirth",
+      "sum": [
+        "Mattie Vant, who led Sunderland indie-rock band VANT for three albums until 2021, debuts as Father Hell with a 13-track, half-hour record made in seven days. He tracked it mostly in 12-hour sessions on a four-track with Clean Cut Kid's Mike Halls, and cellist Sophie Sayer plays on most songs.",
+        "Reviewer Guilherme Santana calls it a scrappy success and a real creative reset. A few ideas could have used more time, but the speed got Vant out of his overthinking and brought back a sense of discovery."
+      ],
+      "pts": [
+        "Recorded in one week on four-track",
+        "Half an hour, 13 songs",
+        "Cello runs through most tracks"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/albums/father-hell-turns-searching-into-liberation-on-trust-some-machines",
+      "min": 3,
+      "q": "Father Hell Trust Some Machines",
+      "score": "7/10",
+      "scoreNote": "The Line of Best Fit",
+      "img": "img/2026-12-22/s11.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Frank Carter rejoins Gallows, with two new songs and a Brixton show",
+      "why": "Punk/alt-rock reunion",
+      "sum": [
+        "Frank Carter is back in Gallows, the UK punk band he fronted until 2011, alongside his brother Steph, who left in 2013. Carter had been singing for the Sex Pistols, but their UK farewell tour ended early when Steve Jones was hospitalised with heart trouble.",
+        "The reunited band has released two new songs, 'Chaos' and 'Rot', with a double A-side 7-inch up for pre-order. They play a comeback show at London's O2 Academy Brixton on 17 March, the venue where Carter was due to play one of his last Sex Pistols shows."
+      ],
+      "pts": [
+        "New songs 'Chaos' and 'Rot' out now",
+        "Brixton comeback show on 17 March",
+        "Both Carter brothers are back"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2575515/frank-carter-reunites-with-gallows-following-abbreviated-sex-pistols-farewell/music/",
+      "min": 1,
+      "q": "Gallows Chaos Rot",
+      "img": "img/2026-12-22/s12.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Frank Iero fills in for James Iha at Smashing Pumpkins' New Year's Eve set",
+      "why": "Alt-rock crossover",
+      "sum": [
+        "My Chemical Romance guitarist Frank Iero will play with the Smashing Pumpkins on ABC's New Year's Rockin' Eve on 31 December. He fills in for James Iha and Kiki Wong, who are away for family reasons. The bands go back: MCR brought Billy Corgan onstage in Chicago in 2025 to play 'Bullet With Butterfly Wings'.",
+        "After a big 2025 that included a Mellon Collie anniversary arena tour and a Lollapalooza headline set, the Pumpkins plan a European anniversary tour in 2027, with Iha and Wong back in the band."
+      ],
+      "pts": [
+        "Airs 31 Dec, 8 p.m. ET on ABC and Disney+",
+        "Iha and Wong return for the 2027 Europe tour",
+        "Corgan and MCR crossover continues"
+      ],
+      "src": "SPIN",
+      "site": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/smashing-pumpkins-frank-iero/",
+      "min": 2,
+      "img": "img/2026-12-22/s13.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Cult jazz-pop duo Fievel Is Glauque calls it quits",
+      "why": "Indie cult favourite ends",
+      "sum": [
+        "Zach Phillips said on Instagram that Fievel Is Glauque, his duo with Ma Clément, has concluded, and that the band's large vault of unreleased music can't come out for now. He gave no reason, asked fans to respect the members' privacy during a difficult transition, and promised another statement later.",
+        "Their last wide release was 2024's Rong Weicknes on Fat Possum. Two albums, Doppelgangers Of Themselves and a demos set, leaked in 2025, and the post links to those leaks. Remaining merch is still on sale."
+      ],
+      "pts": [
+        "Unreleased archive is on hold for now",
+        "Last official album: Rong Weicknes (2024)",
+        "More news promised later"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2574012/fievel-is-glauque-is-done/news/",
+      "min": 2,
+      "q": "Fievel Is Glauque Rong Weicknes",
+      "img": "img/2026-12-22/s14.jpg",
+      "published": "2026-12-20"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Have Heart's Pat Flynn shows a synthpop side in How Much Art",
+      "why": "Punk-meets-new-wave pick",
+      "sum": [
+        "How Much Art, the six-piece led by Pat Flynn of Have Heart and Fiddlehead, will release its debut EP Public Relations on 8 January via Convulse Records. The band mixes synthpop and new wave with a punk backbone, with members from GEL, Qualms and Downtalker.",
+        "New single 'How Much Art (II)' is a tribute to SSD's Al Barile, and its video was shot at Gallery X in New Bedford. The five-track EP also includes earlier singles 'PR' and 'XO'. The band plays Gallery X on New Year's Eve."
+      ],
+      "pts": [
+        "EP out 8 January",
+        "Hardcore members playing new wave",
+        "Five tracks, including 'PR' and 'XO'"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2575508/how-much-art-announce-debut-ep-public-relations-hear-how-much-art-ii/music/",
+      "min": 2,
+      "q": "How Much Art How Much Art (II)",
+      "img": "img/2026-12-22/s15.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "King Gizzard explain their two-album turn to modular techno",
+      "why": "Restless indie-rock lifers",
+      "sum": [
+        "This long SPIN feature looks at Alien Metal and Entropy, King Gizzard & the Lizard Wizard's two synth-driven records released four months apart. The writer hears Alien Metal as a loose rush through rave, jungle and house, and Entropy as its smoother, more melodic partner, singling out 'Rogue Wave' as a highlight.",
+        "Through interviews, the band describe modular synths as a group instrument rather than a solo toy. The piece also covers their year, including Grand Theft Auto VI contributions and a planned collaboration with Billy Strings, and confirms their Field of Vision festival won't return in 2027."
+      ],
+      "pts": [
+        "Two LPs: Alien Metal and Entropy",
+        "Billy Strings collaboration planned",
+        "Field of Vision festival off for 2027"
+      ],
+      "src": "SPIN",
+      "site": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/king-gizzard-two-new-albums/",
+      "min": 10,
+      "q": "King Gizzard & the Lizard Wizard Entropy",
+      "img": "img/2026-12-22/s16.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Chairlift's Patrick Wimberly launches ALBM, an album format built for phones",
+      "why": "Indie musician vs streaming",
+      "sum": [
+        "Patrick Wimberly, the former Chairlift member who has since produced for MGMT, Lil Yachty and Tei Shi, spent 2026 building Longplay Media and ALBM, a digital album format designed for phones. He admits people are sceptical, but argues it is a better way to experience an album on a phone and says the company will stay small.",
+        "A first beta is live, with a full launch planned for 2027 and sign-ups at albm.store. Stereogum's Chris DeVille signed up but says it is not yet clear how it differs from streaming or an MP3 library."
+      ],
+      "pts": [
+        "Beta live, full launch in 2027",
+        "Pitched as a creative fix, not just a revenue fix",
+        "How it differs from streaming is still unclear"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2575902/chairlifts-patrick-wimberly-announces-new-digital-album-format-albm/news/",
+      "min": 2,
+      "img": "img/2026-12-22/s17.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Corteiz x Nike Shox 'Black Widow' lands Christmas Day",
+      "why": "Hyped, rock-dark sneaker drop this week",
+      "sum": [
+        "Corteiz is closing its Marvel-themed run of Nike Shox R419 pairs with 'Black Widow', the darkest of the three after the purple 'Mystique' and metallic 'Silver Surfer'. The upper is black with a ribbed carbon-fibre texture and a tonal Swoosh, set off by a bright red Shox plate, red heel details and silver columns.",
+        "A one-day pop-up at Seward Park on Manhattan's Lower East Side has already ended, but the online drop is still on. Corteiz's web store countdown points to 25 December at 4:19 pm London time, which is 11:19 pm in Jakarta. Early-access sign-up runs through R419.com. No retail price has been given."
+      ],
+      "pts": [
+        "Online on corteiz.com, 25 Dec, 11:19 pm WIB",
+        "Early access via R419.com",
+        "Final pair in the Marvel R419 trilogy"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info",
+      "min": 3,
+      "img": "img/2026-12-22/s18.jpg",
+      "published": "2026-12-20"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Collina Strada turns the Chuck into a ballet shoe",
+      "why": "Whimsical, colourful niche-label sneaker",
+      "sum": [
+        "Converse and Collina Strada have released the Chuck Taylor Plié, a pointe-shoe take on the classic shaped by founder Hillary Taymour. It has a squared-off toe, a removable tongue, rippling pleated recycled-polyester uppers, a memory-foam insole and a rubber outsole that flares and splits at the midfoot like a dance sneaker.",
+        "There are two versions. The low-top slip-on has a watercolour print in pastel yellow, green, pink and peach, with 'Collina' and 'Strada' embroidered on the two tongues. The black high-top has a butterfly patch at the ankle and clip-on charms (stars, pearls, pink gems). Both are out now on the Converse and Collina Strada sites for US$145–155."
+      ],
+      "pts": [
+        "Pastel watercolour low or black charm-laden high",
+        "US$145–155, out since 15 Dec",
+        "Debuted at Collina Strada's NYFW show"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/converse-collina-strada-the-chuck-taylor-plie-multi-egret-silver-birch-black-black-sand-thunderstorm-collaboration-release-info",
+      "min": 3,
+      "img": "img/2026-12-22/s19.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "New Balance 992 'Donatello' is green and purple",
+      "why": "Playful colour on a casual classic",
+      "sum": [
+        "New Balance has released a Made in USA 992 in 'Sport Green/Interstellar/Arctic Grey', the last pair in its Fall/Winter 2026 USA lineup. The upper has green suede overlays, with purple-grey Interstellar and Arctic Grey on the underlays, laces and lining.",
+        "Fans nicknamed it 'Donatello' because the green-and-purple mix looks like the Ninja Turtle, though it isn't an official TMNT collaboration. It costs US$200 and has been out since 17 December on New Balance and at select retailers. The linked product code doesn't quite match the listed SKU (U992GP), so check the model before buying."
+      ],
+      "pts": [
+        "SKU U992GP, US$200",
+        "Out now at New Balance",
+        "Unofficial TMNT nickname"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/new-balance-992-donatello-u992gp-release-info",
+      "min": 2,
+      "img": "img/2026-12-22/s20.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "New Balance 1890A hybrid goes pink snakeskin",
+      "why": "Loud pink pair with a tomboy loafer twist",
+      "sum": [
+        "New Balance is bringing back its moc-toe hybrid 1890A, a cross between a loafer and a sneaker, in a new 'Snakeskin/Pink Eraser' colourway. It follows a snakeskin version from the summer and keeps the same layered material blocking.",
+        "Bright pink snake-textured leather overlays sit on a smooth leather base, with an eraser-pink moc toe and a black ABZORB midsole for contrast. Hypebae calls it a holiday release coming 'soon' to the New Balance website and select retailers worldwide. No price or exact date has been confirmed yet."
+      ],
+      "pts": [
+        "Pink snakeskin over a loafer-like moc toe",
+        "Black ABZORB sole",
+        "Date and price still to be confirmed"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/new-balance-1890a-hybrid-pink-eraser-snakesin-moc-toe-sneaker-release-info-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-22/s21.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Lil Uzi Vert's first Vans pairs go pink",
+      "why": "Colourful skate-casual with rock-star energy",
+      "sum": [
+        "Lil Uzi Vert has designed their first Vans capsule, two skate classics with pink accents. The Authentic 44 LX has a woven textile upper in Pink Cosmos tones and a custom pink hangtag. The Old Skool 36 LX mixes premium suede, canvas and cowhide with pink details.",
+        "To launch it, Uzi drove a branded Vans truck around New York with skaters Beatrice Domond, Etienne Gagne and Max Wasungu, and calling the number on the truck played a recorded message from Uzi. The pairs went on sale 17 December on vans.com and at select retailers. The article doesn't give prices."
+      ],
+      "pts": [
+        "Authentic 44 LX and Old Skool 36 LX",
+        "Out since 17 Dec",
+        "Skate-crew launch in NYC"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/vans-lil-uzi-vert-collab-authetic-44-lx-old-skool-36-sneakers-info-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-22/s22.jpg",
+      "published": "2026-12-15"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "LINKIN PARK and Dickies make band workwear",
+      "why": "Rock-influenced, tomboy-friendly workwear",
+      "sum": [
+        "LINKIN PARK and Dickies have made their first collection together, pairing Dickies workwear with the band's artwork, graphics and symbols. Mike Shinoda and Joe Hahn say they have worn Dickies since the Hybrid Theory era.",
+        "The range includes the Eisenhower Jacket, 874 Work Pants, work shirts, tees, hoodies and socks. It carries a co-branded logo, custom embroidery, prints, exclusive woven labels and flashers. It dropped 15 December through the band's Japan online store, Dickies Japan online and its Shibuya and Osaka stores, plus JOYCE and Brooklyn Projects online. No prices were listed."
+      ],
+      "pts": [
+        "Eisenhower jacket and 874 pants in the range",
+        "Sold via Japan stores, JOYCE and Brooklyn Projects",
+        "Nu-metal nostalgia meets workwear"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
+      "min": 2,
+      "img": "img/2026-12-22/s23.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "BAPE x LISA is a pink camo capsule",
+      "why": "Playful, colourful streetwear with Asian pop pull",
+      "sum": [
+        "BAPE and LISA have released a capsule based on Kiki, the pink-haired, Y2K-styled character from LISA's 2025 solo album Alter Ego. Its mascot, BABY LISA, has Kiki's pink hair, a microphone and a beauty mark, and the collection uses an exclusive pink BAPE X LISA camo.",
+        "Pieces include matching pink camo hoodies and pants, graphic tees, cropped cuts and a crochet shark hoodie. Accessories include a rhinestone headscarf, trucker caps, keychains and plush BABY LISA charms. It launched 19 December on BAPE's site and at select stores worldwide. Prices weren't listed."
+      ],
+      "pts": [
+        "Pink BAPE camo with a BABY LISA mascot",
+        "Crochet shark hoodie, plush charms",
+        "Out since 19 Dec"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/bape-lisa-alter-ego-album-streetwear-collaboration-release-date-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-22/s24.jpg",
+      "published": "2026-12-14"
+    },
+    {
+      "t": "fashion",
+      "kind": "New label",
+      "h": "Stockholm's playful indie labels, via i-D",
+      "why": "Niche, playful labels off the main radar",
+      "sum": [
+        "i-D's Alex Kessler joined the Swedish Fashion Council's Fashion X, its alternative to fashion week, which helps independent designers with funding, production and buyers. Highlights: Petra Fagerström's pleats that shift images as you move, and LLL's theatre piece where clothes become evidence in a police raid, including a champagne-bottle gown.",
+        "The most whimsical stop was Love is Shouty but Iconic, whose archive show at No Cricket had shoe sculptures and a Björk-style swan dress made of badminton shuttlecocks. Visitors could try on one-off tees. Borås label Vidic showed knit-meets-tailoring with a scissors-and-bobbins motif, and Our Legacy hosted a dinner."
+      ],
+      "pts": [
+        "Love is Shouty but Iconic: one to watch for fun pieces",
+        "Petra Fagerström's motion-shifting pleats",
+        "Fashion X backs independent Swedish designers"
+      ],
+      "src": "i-D",
+      "site": "i-d.co",
+      "url": "https://substack.i-d.co/p/stockholm-puts-on-a-show",
+      "min": 6,
+      "img": "img/2026-12-22/s25.jpg",
+      "published": "2026-12-19"
+    },
+    {
+      "t": "fashion",
+      "kind": "News",
+      "h": "Dazed rounds up 2026's wildest fashion moments",
+      "why": "Quick catch-up on fashion's year",
+      "sum": [
+        "Dazed's end-of-year list picks fashion's strangest and most argued-over moments of 2026. They include Demna's Gucci debut among replica Roman statues, Kate Moss closing it in a diamond thong, Heidi Klum's full-body marble-statue Met Gala look, and the Met cancelling its John Galliano exhibition after backlash.",
+        "The SS27 shows bring more: Di Petsa's motherhood finale, Glenn Martens' Diesel send-off with dancers in the crowd, and Anthony Vaccarello's apparent Saint Laurent goodbye. Off the runway, the list covers Matières Fécales' leap onto red carpets, Jude Bellingham in his briefs for Calvin Klein, and the Dune: Part Three press tour."
+      ],
+      "pts": [
+        "Demna's first Gucci show tops the chaos",
+        "Matières Fécales broke into the mainstream",
+        "Dune: Part Three tour hailed as a premiere 'Met Gala'"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71565/1/wildest-fashion-moments-of-2026-jude-bellingham-diesel-orgy-chanel-gucci",
+      "min": 8,
+      "img": "img/2026-12-22/s26.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "Accessories",
+      "h": "Telfar's Tail Bag is out in five colours",
+      "why": "Telfar news, straight from the source",
+      "sum": [
+        "The Tail Bag is the top 'Out Now' item on Telfar's homepage. It costs US$120 and comes in Black, Fox, Red, Arctic and Blue. The product page shows a model carrying it around the city and a white-background shot of it unzipping, but gives no size or material details.",
+        "Also on the homepage: a sale section, the new FW26 collection, utility canvas bags, the braided T-shirt bag and collaborations with Eastpak, Timberland and Melissa. There's a row of skullies (beanies) at US$68–78, in leopard red and grey, star green and varsity blue. The Snow Leopard Brown one is sold out."
+      ],
+      "pts": [
+        "Tail Bag US$120, five colours",
+        "Leopard, star and varsity skullies US$68–78",
+        "Sale section live on telfar.net"
+      ],
+      "src": "Telfar",
+      "site": "telfar.net",
+      "url": "https://telfar.net/collections/tail-bag",
+      "min": 1,
+      "img": "img/2026-12-22/s27.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Villagers blame Sarulla geothermal plant for toxic gas and deaths",
+      "why": "Energy-transition land conflict, rural livelihoods",
+      "sum": [
+        "Residents of Banuaji Raya in North Tapanuli, North Sumatra, say sulfur vents and foul gas have spread through their rice fields, benzoin gardens and river since around 2018–2020. They link the damage to the nearby 330 MW Sarulla geothermal plant, run by a Medco-led consortium with Japanese partners. Mining watchdog Jatam measured hydrogen sulfide above 200 ppm at one spot and highly acidic water, and residents suspect gas exposure in three deaths in the fields.",
+        "Church records count more than 100 families and over 200 hectares of farmland affected, with incomes reportedly down by two-thirds. The operator did not answer Mongabay's questions; Pertamina Geothermal said claims need joint study. Jatam is demanding an independent audit and compensation."
+      ],
+      "pts": [
+        "Jatam readings: H2S over 200 ppm, water pH near 2",
+        "Three deaths suspected from gas exposure, per residents",
+        "Operator silent; local government offered relocation or review"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/21/gas-beracun-panas-bumi-renggut-kehidupan-warga-banuaji/",
+      "min": 9,
+      "img": "img/2026-12-22/s28.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Land seized by Satgas PKH task force kept burning",
+      "why": "State land grabs, militarised business, haze",
+      "sum": [
+        "An IndonesiaLeaks investigation published by Project Multatuli found that at least 26 plantation and mining concessions already seized by the state's Forest Area Enforcement Task Force (Satgas PKH) were hit by fires. More than 10,000 hotspots were detected on such land between January 2025 and September 2026, and Greenpeace Indonesia separately counted at least 5,380 hectares burned across eight concessions in mid-2026.",
+        "In one case, the former PT Globalindo Alam Perkasa concession in Central Kalimantan logged over 3,300 hotspots in September 2026 alone, nearly a year after state firm Agrinas Palma took over. The piece is part of a series on military-linked state businesses."
+      ],
+      "pts": [
+        "26 seized concessions burned, per IndonesiaLeaks",
+        "Fires peaked under new state-linked manager Agrinas Palma",
+        "Part of #BadanUsahaMiliterNegara series"
+      ],
+      "src": "Project Multatuli",
+      "site": "projectmultatuli.org",
+      "url": "https://projectmultatuli.org/setelah-disita-satgas-pkh-kebun-sawit-dan-lahan-tambang-justru-terbakar/",
+      "min": 2,
+      "img": "img/2026-12-22/s29.jpg",
+      "published": "2026-12-16"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "New VP Amran's Rp200bn Tempo suit stokes press-freedom fears",
+      "why": "Civil liberties and press freedom under Prabowo",
+      "sum": [
+        "Magdalene examines what Andi Amran Sulaiman's rise to vice president means for the press. As agriculture minister he sued Tempo for Rp200 billion over a report on rotten rice stocks; a South Jakarta court threw the case out, ruling press disputes belong under the Press Law, and an appeal failed. Early in his vice-presidency, his camp also reported an NGO head to police over corruption allegations.",
+        "LBH Pers calls the Tempo case a lawsuit designed to silence critics and warns such damages could shut an outlet, while a media researcher says the new office gives Amran more reason to reject criticism. The Press Council chair declined to comment in substance."
+      ],
+      "pts": [
+        "Rp200bn claim against Tempo dismissed; appeal rejected",
+        "LBH Pers: suit is a tool to silence criticism",
+        "Growing self-censorship and intimidation of Tempo noted"
+      ],
+      "src": "Magdalene",
+      "site": "magdalene.co",
+      "url": "https://magdalene.co/story/amran-sulaiman-gugat-tempo/",
+      "min": 4,
+      "img": "img/2026-12-22/s30.jpg",
+      "published": "2026-12-17"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Culture minister's May 1998 rape denial keeps victims waiting",
+      "why": "Impunity, historical memory, gender justice",
+      "sum": [
+        "A Konde.co analysis traces Culture Minister Fadli Zon's shifting statements on the mass rapes of May 1998, mostly targeting ethnic Chinese women. It follows his move from questioning whether they happened (June 2025) to disputing the word 'mass' after a film producer called his denial disgusting at the 2026 Indonesian Film Festival. A civil society lawsuit at the Jakarta administrative court was rejected on jurisdiction, so its substance was never heard.",
+        "The writer notes the 1998 fact-finding team recorded 52 rape victims and Komnas HAM found crimes against humanity in 2003, yet the Attorney General never investigated. She argues the 2022 sexual violence law, which accepts victim testimony, should apply."
+      ],
+      "pts": [
+        "TGPF documented 85 sexual-violence victims, 52 raped",
+        "Komnas HAM findings untouched by prosecutors since 2003",
+        "Lawsuit against the minister dismissed on jurisdiction"
+      ],
+      "src": "Konde.co",
+      "site": "konde.co",
+      "url": "https://www.konde.co/2026/12/menggugat-penyangkalan-perkosaan-mei-1998-negara-terus-mengelak-korban-dipaksa-membuktikan/",
+      "min": 10,
+      "img": "img/2026-12-22/s31.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israel orders Anata families to demolish their own homes",
+      "why": "West Bank displacement and annexation",
+      "sum": [
+        "Israeli authorities have ordered Palestinians in the al-Buqan area of Anata, northeast of occupied East Jerusalem, to tear down 11 buildings themselves by January 7, including seven family homes and an industrial site employing dozens. Residents say the owners held Palestinian Authority permits and that the area is Area B, where the PA controls civil planning; Israel cited security near the separation wall. A court petition is pending.",
+        "The PA's Jerusalem governorate recorded 10 forced self-demolitions in November. UN OCHA reported 30 structures demolished across the West Bank and East Jerusalem in one week this month, displacing 60 people, including 27 children."
+      ],
+      "pts": [
+        "11 properties; deadline 7 January 2027",
+        "Area B site where PA handles planning",
+        "OCHA: 60 displaced by demolitions in one week"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
+      "min": 4,
+      "img": "img/2026-12-22/s32.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israeli shelling hits UNRWA shelter in Gaza as strikes continue",
+      "why": "Gaza ceasefire violations, aid blockade",
+      "sum": [
+        "Israeli shelling struck a UNRWA warehouse in eastern Gaza City being used by displaced Palestinians, killing at least three people, including a five-year-old, according to Gaza's Civil Defence. AFP counted at least nine Palestinians killed across Gaza on Monday, and more than 40 are reported killed since Gadi Eisenkot became Israeli prime minister despite the October 2025 ceasefire.",
+        "The same day, French Foreign Minister Jean-Noël Barrot briefly entered Gaza with aid trucks, the first such ministerial visit since the war began, and urged Israel to lift its blockade. Israel's defence minister reportedly told the Board of Peace that Gaza cannot be rebuilt until Hamas disarms. Eisenkot meets Trump on Tuesday."
+      ],
+      "pts": [
+        "At least 3 killed at UNRWA site, per Civil Defence",
+        "40+ killed since Eisenkot took office, reports say",
+        "French FM enters Gaza, calls for end to blockade"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+      "min": 3,
+      "img": "img/2026-12-22/s33.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "US slaps visa bans on four jailed Palestine Action members",
+      "why": "Criminalisation of Palestine solidarity",
+      "sum": [
+        "The US State Department imposed visa restrictions on four members of UK direct-action group Palestine Action, who were jailed in June for damaging an Elbit Systems weapons factory near Bristol in 2024. Washington had earlier labelled the group a Specially Designated Global Terrorist organisation; a spokesman framed the move as protecting the homeland from far-left violence.",
+        "Co-founder Huda Ammori called it a cynical bid to sway the four's appeal against their terrorism sentences. Britain proscribed the group in July 2025, and government data shows at least 2,779 people were arrested in 2025 for showing support for it."
+      ],
+      "pts": [
+        "Four activists jailed over Elbit factory damage targeted",
+        "Group says move aims to influence their appeal",
+        "2,779 UK arrests in 2025 for supporting the group"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
+      "min": 2,
+      "img": "img/2026-12-22/s34.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "Italy writes IHRA antisemitism definition into national law",
+      "why": "Europe's crackdown on antizionist speech",
+      "sum": [
+        "Mondoweiss reports that Italy's Law 215, passed in November, makes it the first EU country to put the IHRA working definition of antisemitism, with all 11 examples, into national law. Examples include calling Israel's existence racist or comparing its policies to the Nazis. Days later, a Forte dei Marmi council rejected a memorial to Gaza's children after an objector called it antisemitic under the new law.",
+        "Anti-Zionist Jewish collective Tikkun, UN rapporteur Francesca Albanese and the European Legal Support Center warn it will chill Palestine solidarity; Amnesty Italy says it creates no new crimes but risks self-censorship. The Democratic Party voted against the final bill."
+      ],
+      "pts": [
+        "First EU country to legislate the IHRA definition",
+        "Gaza children memorial rejected 11–1 citing the law",
+        "Albanese, ELSC, Amnesty Italy warn of chilling effect"
+      ],
+      "src": "Mondoweiss",
+      "site": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/",
+      "min": 7,
+      "img": "img/2026-12-22/s35.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Muslim wins",
+      "h": "Lecturer referred to Prevent over Gaza posts wins compensation",
+      "why": "Muslim academic's win against Prevent",
+      "sum": [
+        "Amira Abdelhamid, an Egyptian former international relations lecturer at the University of Portsmouth, has won an undisclosed settlement after the university referred her to the UK's Prevent counter-extremism scheme over October 2023 posts supporting Palestinian resistance. The referral led to a police raid, 12 hours in custody and seven months on bail before prosecutors dropped the case in 2024.",
+        "She says the ordeal delayed her visa for 19 months and cost her a job offer, and that an apology acknowledging Gaza would have mattered more than money. She now works at the European Legal Support Center helping others in similar cases. The university did not comment."
+      ],
+      "pts": [
+        "Settlement reached via mediation; amount undisclosed",
+        "Prosecutors dropped the case in 2024",
+        "She now supports others at the ELSC"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/uk-academic-wins-compensation-after-university-refers-her-prevent-social-media-posts-october-7",
+      "min": 5,
+      "img": "img/2026-12-22/s36.jpg",
+      "published": "2026-12-21"
+    }
+  ]
+}
