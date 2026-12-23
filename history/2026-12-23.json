@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T08:44:29.271350+07:00",
+  "stories": [
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Avengers: Doomsday passes $1bn in six days",
+      "why": "The blockbuster everyone is watching this week",
+      "sum": [
+        "Marvel's Avengers: Doomsday has crossed $1bn worldwide six days after opening, tying Spider-Man: Brand New Day as the second-fastest film to get there. Only Avengers: Endgame was quicker, at five days. Monday alone added $102.7m, taking the total to $1.08bn.",
+        "North America accounts for $412.5m and the rest of the world $667.7m, led by China on $123.6m and the UK on $62.9m. It is fourth on the 2026 chart and should pass Toy Story 5 ($1.15bn) within a day or two. That leaves The Odyssey at $1.8bn and Brand New Day at $2.5bn ahead of it."
+      ],
+      "pts": [
+        "Sixth film of 2026 to reach $1bn",
+        "Disney's 40th $1bn release",
+        "China is the top market outside North America"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1bn-at-global-box-office-in-six-days/5223644.article",
+      "min": 2,
+      "q": "Avengers: Doomsday",
+      "img": "img/2026-12-23/s01.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "Review",
+      "h": "Jumanji: Open World is the weakest of the reboot films, says Screen",
+      "why": "A new holiday release to weigh up",
+      "sum": [
+        "Dwayne Johnson, Karen Gillan, Jack Black and Kevin Hart return for a third Jumanji under director Jake Kasdan, rolling out globally from 23 December. Picking up straight after The Next Level, it lets the game's jungle animals loose in a small New Hampshire town, so the friends must go back in to save both worlds.",
+        "Critic Wendy Ide finds it flat: few fresh ideas, little humour, low tension and body-swap gags that become confusing. The cast works hard and the production design is the strongest element, but Ide calls it the weakest of Kasdan's three and doubts it will match the earlier films' takings. Screen gives no star rating."
+      ],
+      "pts": [
+        "Global rollout starts 23 December",
+        "Praise for the sets and world-building, not the jokes",
+        "The previous two films made about $950m and $800m"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/reviews/jumanji-open-world-review-flat-fantasy-adventure-fails-to-level-up-the-video-game-franchise/5223596.article",
+      "min": 4,
+      "q": "Jumanji: Open World",
+      "img": "img/2026-12-23/s02.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "Robert Eggers on making Werwulf, his bleakest film yet",
+      "why": "Auteur horror with real craft behind it",
+      "sum": [
+        "After Nosferatu, Robert Eggers wanted to go as dark as he could, and chose a werewolf story set in medieval England. Aaron Taylor-Johnson plays the cursed man, Lily-Rose Depp his wife and Willem Dafoe the hunter. It opens in the US on Christmas Day and in the UK on 1 January.",
+        "Eggers wrote it with Icelandic poet Sjón and had Oxford academics check the Middle English dialogue, then softened it so audiences could follow. The shoot used Dartmoor and Welsh forest, where usable daylight was short. Black-and-white wasn't an option at this budget, so the team shot in colour, scanned it to monochrome stock and drained almost all the colour."
+      ],
+      "pts": [
+        "In US cinemas 25 December, UK 1 January",
+        "Dialogue is based on Middle English",
+        "Shot in a near-square 1.37:1 frame"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/robert-eggers-on-the-dirt-darkness-and-copious-bodily-fluids-of-werwulf/5223560.article",
+      "min": 7,
+      "q": "Werwulf",
+      "img": "img/2026-12-23/s03.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Screen's critics name their best films of 2026",
+      "why": "A ready-made year-end watchlist",
+      "sum": [
+        "Screen's reviewers have each published a personal top five for 2026, and there is no single consensus winner. Ryusuke Hamaguchi's All Of A Sudden, about two strangers who quickly become close, is number one for two critics. So is You Can See Everything, the documentary-style film by Nathan Fielder and Lance Oppenheim.",
+        "Lee Chang-dong's Possible Love tops nobody's list but appears on six of them. Other first places go to Clio Barnard's Birmingham friendship drama I See Buildings Fall Like Lightning, Marine Atlan's La Gradiva, Pawel Pawlikowski's Fatherland and Rafael Manuel's Filipiñana, set at a Manila golf club."
+      ],
+      "pts": [
+        "Possible Love features in six top fives",
+        "Southeast Asia is represented by Filipiñana",
+        "Project Hail Mary and Backrooms also make lists"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/screen-critics-top-films-of-2026/5223510.article",
+      "min": 10,
+      "img": "img/2026-12-23/s04.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "The 15 documentaries still in the Oscar race",
+      "why": "Documentaries to catch before awards season",
+      "sum": [
+        "Screen has profiled the 15 documentaries shortlisted for the Oscars from 190 eligible features. Migration and resistance run through many of them. Two deal with Gaza: American Doctor, following three US medics, and NAZA, from two of the directors of No Other Land, which has made $15m worldwide.",
+        "Also in the running are Ava DuVernay's 14th, on Netflix; Alex Gibney's 232-minute Musk; Ross McElwee's Remake, about his late son; and Once Upon A Time In Harlem, built from footage of a 1972 party. Academy documentary members vote from 11 to 15 January, and the five nominees are announced on 21 January."
+      ],
+      "pts": [
+        "Nominations are due 21 January",
+        "NAZA streams free on the Guardian's site",
+        "14th is a Netflix title"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/screens-guide-to-the-2027-documentary-oscar-shortlist/5223633.article",
+      "min": 12,
+      "img": "img/2026-12-23/s05.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "South Korea puts record money into reviving its films",
+      "why": "More Korean films in the pipeline",
+      "sum": [
+        "South Korea's film council will put $81m into its Film Development Fund in 2027, up 23.4% on this year and the most since the fund began in 2007. Mid-budget films get $20.2m, independent and art films $7.6m, and international co-productions $12.2m. Festival support more than doubles to $7.7m.",
+        "Regional film funding also returns after being suspended in 2023. The industry has struggled since the pandemic, though admissions for Korean films rose 75% in the first half of 2026, helped by Yeon Sang-ho's Colony and The King's Warden. A mandatory six-month gap between cinema release and streaming has also been proposed."
+      ],
+      "pts": [
+        "Largest budget in the fund's history",
+        "Mid-budget support rises 35.6%",
+        "A six-month streaming window is under discussion"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/south-korea-commits-record-spend-in-2027-to-revive-local-film-production/5223635.article",
+      "min": 3,
+      "img": "img/2026-12-23/s06.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Gen Z is going to the cinema 35% more than in 2022",
+      "why": "Good news for the big-screen habit",
+      "sum": [
+        "People aged 14 to 29 went to the cinema 6.2 times on average this year, up from 4.6 in 2022, according to a report from US exhibitors' group Cinema United. They also named new cinema releases as their top talking point with friends. The group is seen as a key reason 2026 passed $10bn in North American ticket sales.",
+        "The habit is spreading more widely: 34% of Americans aged 12 to 74 saw at least six films in the past year, against 22% in 2022. Films ranked 21 to 100 took 8% more than in 2025. A separate TikTok report says 50m Americans went to a cinema after seeing a video there."
+      ],
+      "pts": [
+        "Gen Z averages 6.2 visits a year",
+        "118 wide releases are projected for 2027, up from 110",
+        "Mid-ranking films grew too, not just the blockbusters"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/gen-z-cinema-attendance-climbs-35-in-four-years-cinema-united-report-says/5223645.article",
+      "min": 2,
+      "img": "img/2026-12-23/s07.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Little Shop of Horrors at 40: why the musical still blooms",
+      "why": "A cult musical to rewatch over the holidays",
+      "sum": [
+        "Little White Lies looks back at Frank Oz's 1986 musical about a flower-shop worker and his man-eating plant. It began as Roger Corman's cheap 1960 monster film, which Howard Ashman and Alan Menken turned into a small off-Broadway hit. Ashman refused a Broadway transfer to protect the show's intimacy.",
+        "Writer Ariana Martinez reads the film, starring Rick Moranis and Ellen Greene, as a sympathetic story about class and the false promises of getting rich. The piece also covers its famous behind-the-scenes fight: a $5m effects-heavy finale was dropped and reshot after test audiences reacted badly."
+      ],
+      "pts": [
+        "Written for the screen by Howard Ashman",
+        "Its original $5m ending was replaced",
+        "Frank Oz is also a famed Muppets performer"
+      ],
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/in-praise-of/little-shop-of-horrors-40",
+      "min": 6,
+      "q": "Little Shop of Horrors 1986",
+      "img": "img/2026-12-23/s08.jpg",
+      "published": "2026-12-18"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "SPIN's 26 great 2026 albums you probably missed",
+      "why": "A ready-made indie listening queue",
+      "sum": [
+        "SPIN has rounded up 26 strong records that got lost in a crowded year. For guitar fans, the picks include Krill's Secret Language, a melodic but wild return after a decade away that tackles history and parenting, and Pet Fox's Balance, a crunchy fourth album from members of Ovlov, Gouge Away and Palehound.",
+        "Mandy, Indiana's URGH is the intense one: noisy, glitchy and oddly danceable, sung mostly in French. Surfbort bring eccentric punk, Aldous Harding brings off-centre alt-rock, and Violet Grohl, 20, is praised for a hard-rocking debut with its own voice. The rest runs through jazz, soul, reggae, electronic music and hip-hop."
+      ],
+      "pts": [
+        "Start with Krill, Pet Fox and Mandy, Indiana",
+        "Violet Grohl's debut makes the cut",
+        "Jazz, soul and hip-hop picks sit alongside the rock"
+      ],
+      "src": "SPIN",
+      "site": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/the-26-best-albums-you-probably-didnt-hear-this-year/",
+      "min": 9,
+      "img": "img/2026-12-23/s09.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "New list",
+      "h": "Phoebe Bridgers' Lost Weekend is the critics' album of 2026",
+      "why": "Indie rock wins the year",
+      "sum": [
+        "Add up nearly 100 year-end lists and Phoebe Bridgers comes out on top. Lost Weekend, her third solo album, leads the running tally kept by albumoftheyear.org with 365 points as of 22 December, including 13 first places. Tinashe's Popstar is close behind on 335, and Olivia Rodrigo is third on 331.",
+        "Fontaines D.C. are fourth with Dopamine Chamber, while Boards of Canada's Inferno is eighth. PISS, The Line of Best Fit's own album of the year winners, reach the top 10 with a debut. Two of the year's biggest sellers, by Noah Kahan and Harry Styles, miss the top 50 entirely."
+      ],
+      "pts": [
+        "365 points and 13 number-one placings",
+        "Fontaines D.C. land at No. 4",
+        "Kahan and Styles are outside the top 50"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/news/phoebe-bridgers-lost-weekend-is-the-music-critics-album-of-the-year-for-2026",
+      "min": 2,
+      "q": "Phoebe Bridgers Lost Weekend",
+      "img": "img/2026-12-23/s10.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Sad13 shares a Christmas song about working too much",
+      "why": "Indie-pop from the Speedy Ortiz leader",
+      "sum": [
+        "Speedy Ortiz leader Sadie Dupuis has released \"Bank Holiday\", a new Christmas single under her solo name Sad13. She says she made it in about 20 hours over the weekend. It is quirky electronic indie-pop about money stress spoiling the season, and about regretting holidays spent working instead of resting with loved ones.",
+        "The B-side, \"Dr. Christmas\", is about surprise medical bills and had already been on her SoundCloud for a year. Both are on Bandcamp at a name-your-price rate. They add to her habit of writing a Christmas song each year, and follow her July solo album 1331, a set of roughly one-minute tracks."
+      ],
+      "pts": [
+        "Two songs, name your price on Bandcamp",
+        "Made in roughly 20 hours",
+        "Follows July's solo album 1331"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2636112/sad13-bank-holiday/music/",
+      "min": 1,
+      "q": "Sad13 Bank Holiday",
+      "img": "img/2026-12-23/s11.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Sorry give their Christmas song a full release",
+      "why": "London indie with a tender side",
+      "sum": [
+        "North London experimental band Sorry have put \"Merry Christmas C'est La Vie\" on streaming services, with a lo-fi video styled like home movies. The song is a tribute to singer Asha Lorenz's mother, who died earlier this year, and the band also dedicated it to anyone who has lost someone close.",
+        "It first appeared on Ass, the surprise mixtape they released last week as a free download. The mixtape itself is still only on Bandcamp. It is their first new collection since the 2025 album Cosplay, and their first mixtape since 2018."
+      ],
+      "pts": [
+        "Now on streaming, with a video",
+        "Written for Asha Lorenz's late mother",
+        "The mixtape Ass stays Bandcamp-only"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/news/sorry-release-merry-christmas-cest-la-vie-single",
+      "min": 1,
+      "q": "Sorry Merry Christmas C'est La Vie",
+      "img": "img/2026-12-23/s12.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Vira Talisa's Primavera heads to vinyl with a Japanese label",
+      "why": "Indonesian indie you can order now",
+      "sum": [
+        "Vira Talisa's 2019 debut album Primavera is getting a 12-inch vinyl edition. Indonesian label and distributor demajors is releasing it with Think! Records, part of Japan's Diskunion, whose 46 shops will help carry the album to listeners there. The LP has nine songs, adding \"Into Dust\" to the eight on the digital version.",
+        "The album mixes bossa nova, samba, 1960s pop and waltz, and Bilal Indrajaya is involved. Pre-orders run until 15 January 2027 at Rp550,000 through demajors, rising to Rp650,000 afterwards. Shipping is due to start in March 2027."
+      ],
+      "pts": [
+        "Pre-order at Rp550,000 until 15 January",
+        "One extra song, \"Into Dust\"",
+        "Ships from March 2027"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/vira-talisa-gandeng-label-jepang-untuk-rilis-piringan-hitam-primavera/",
+      "min": 2,
+      "q": "Vira Talisa Primavera",
+      "img": "img/2026-12-23/s13.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Petey USA finishes his album with a surprise last song",
+      "why": "Indie-emo album, now playable in full",
+      "sum": [
+        "Emo-pop artist Petey USA has completed his self-produced album oooo by sharing its tenth and final track, \"Lighthouse\". Instead of a normal album campaign, he let the record out piece by piece through 2026, which left fans asking whether the track order would keep changing.",
+        "The closing song was co-produced with Luke Burgoyne, who has worked with Sea Girls and MUNA. Petey also spent part of the year playing deliberately small shows with a new band in Los Angeles, New York and Chicago, and performed with The Lumineers at the US Open."
+      ],
+      "pts": [
+        "oooo is now complete at 10 tracks",
+        "Released in pieces through 2026",
+        "Co-producer has credits with MUNA"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/news/petey-usa-adds-surprise-final-song-to-new-album",
+      "min": 1,
+      "q": "Petey USA Lighthouse",
+      "img": "img/2026-12-23/s14.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Sky Ferreira speaks out over Charli xcx soundtrack credits",
+      "why": "Alt-pop's biggest credits dispute",
+      "sum": [
+        "Sky Ferreira has posted at length on Reddit and Instagram about Charli xcx's Wuthering Heights soundtrack, on which she features. She says she was treated badly over the project, that her songwriting is repeatedly discredited, and that her single \"Downhill Lullaby\" was being played as inspiration for \"House\" when she arrived at the studio. She also criticised abusive fan behaviour.",
+        "Charli's team has disputed the wider complaint. In a statement responding to Ferreira's posts in April, it said credits and splits were agreed in writing and approved by everyone involved before release. The soundtrack is up for a Grammy, as is \"House\"."
+      ],
+      "pts": [
+        "Ferreira says her songwriting gets dismissed",
+        "Charli's side says credits were agreed",
+        "The soundtrack is Grammy-nominated"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2638476/sky-ferreira-says-she-was-treated-like-garbage-over-wuthering-heights-soundtrack/news/",
+      "min": 6,
+      "img": "img/2026-12-23/s15.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Rumi Carter narrates Jay-Z's Super Bowl halftime trailer",
+      "why": "Beyoncé's family, and her video director",
+      "sum": [
+        "The first trailer for Jay-Z's Super Bowl halftime show is a family affair. Rumi, his nine-year-old daughter with Beyoncé, narrates The Distance, a black-and-white short filmed at the Brooklyn housing complex where he grew up. It follows his path from selling music out of his car to the biggest stage in sport.",
+        "Melina Matsoukas, who made Beyoncé's \"Formation\" video, directs, with an instrumental of \"Dead Presidents\" underneath. The show is on 14 February at SoFi Stadium in Los Angeles, after a year of concerts marking 30 years of Reasonable Doubt. Mariah Carey will sing the national anthem."
+      ],
+      "pts": [
+        "Halftime show is on 14 February",
+        "Directed by the \"Formation\" video's maker",
+        "No word on Beyoncé taking part"
+      ],
+      "src": "SPIN",
+      "site": "spinmagazine.com",
+      "url": "https://www.spinmagazine.com/2026/12/jay-z-super-bowl-trailer/",
+      "min": 2,
+      "img": "img/2026-12-23/s16.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "music",
+      "kind": "Your artists",
+      "h": "Nothing new from Beyoncé or Kendrick Lamar today",
+      "why": "Checked every morning",
+      "sum": [
+        "No releases, tour dates, features or announcements in the last 24 hours."
+      ],
+      "pts": [],
+      "src": "Watchlist",
+      "site": "checked daily",
+      "url": null,
+      "min": 0
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "A Few Good Kids gives the Air Force 1 a leafy green coat",
+      "why": "Colourful sneaker from a niche label",
+      "sum": [
+        "Chinese streetwear label A Few Good Kids, founded by rappers Ma Siwei and Zhang Chi, makes its Nike debut on 26 December. Its Air Force 1 '01 has the rounder toe and chunkier shape of early-2000s pairs.",
+        "The green leather is printed all over with darker leaves and stalks, a nod to the ivy climbing Chengdu's highway overpasses. Gold Swooshes, a red terry lining and a black midsole with yellow Air lettering add contrast. Spare red and yellow laces come in the box, and the two tongues carry different slogans."
+      ],
+      "pts": [
+        "Out 26 December via Nike, $150",
+        "Green, gold, red and black colourway",
+        "Extra red and yellow laces included"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/a-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info",
+      "min": 2,
+      "img": "img/2026-12-23/s18.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Needles and Wildside Yohji put purple roses on fuzzy mohair",
+      "why": "Rock-leaning, baggy and a bit whimsical",
+      "sum": [
+        "Needles and Wildside Yohji Yamamoto release three black pieces on Christmas Day. The standout is a mohair cardigan with two pale butterflies down one side and Wildside's roses, recoloured in Needles' purple, down the other.",
+        "The matching sweatshirt and sweatpants shrink the same motifs into small embroidered clusters. The crewneck is pre-worn, with faded patches and little holes, while the trousers take the wide, bowed shape of Needles' H.D. Pant. Purple-striped tracksuits seen in the campaign are a separate release due in January."
+      ],
+      "pts": [
+        "Online 25 December, noon Japan time (10am Jakarta)",
+        "Cardigan ¥48,400; sweatshirt ¥55,000; pants ¥57,200",
+        "In-store at Wildside in Osaka, Harajuku and Shibuya Parco"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/wildside-yohji-yamamoto-needles-purple-rose-mohair-cardigan-christmas-release-info",
+      "min": 2,
+      "img": "img/2026-12-23/s19.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Sonic gets his own Timberland boots, out today in Japan",
+      "why": "Playful, chunky and very tomboy",
+      "sum": [
+        "Timberland and Sega's third collaboration marks 35 years of Sonic and goes on sale in Japan today, 23 December. It centres on new artwork of Classic Sonic wearing the brand's yellow boots.",
+        "The 6-inch waterproof boots are engraved with that Sonic drawing and logo, and come with Sonic-blue laces and a matching hangtag. Only 150 pairs exist worldwide. Easier to get are the heavyweight cotton T-shirts in black or white, with the artwork printed large across the back and both logos on the front."
+      ],
+      "pts": [
+        "Boots ¥39,600, limited to 150 pairs",
+        "T-shirts ¥10,450 in black or white",
+        "Sold at Timberland shops in Japan and its online store"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/timberland-sega-3rd-collabo-release-info",
+      "min": 2,
+      "img": "img/2026-12-23/s20.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Converse adds sheep eyelets and lucky charms for Lunar New Year",
+      "why": "Whimsical, colourful Chucks",
+      "sum": [
+        "Converse has unveiled a limited Year of the Sheep collection full of small lucky details. The Chuck 70 X comes in off-white or as a red low-top, with sheep-shaped eyelets, doubled laces, zodiac embroidery and good-luck charms you can take off.",
+        "Two chunkier pairs join it. The Run Star Crush mixes its jagged shark-tooth sole with gold hardware, and the red platform Chuck Taylor Lift has a jacquard pocket at the ankle plus metal gourd-and-coin trims. There is no US date yet, but the shoes should arrive in the weeks before Lunar New Year."
+      ],
+      "pts": [
+        "Three styles: Chuck 70 X, Run Star Crush, All Star Lift",
+        "Detachable charms and sheep-shaped eyelets",
+        "No US release date yet"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/converse-lunar-new-year-of-the-sheep-collection-release-date-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-23/s21.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "fashion",
+      "kind": "Collab",
+      "h": "Fidan Novruzova laces up the Stan Smith three times over",
+      "why": "Quirky shoe from a niche label",
+      "sum": [
+        "Moldova-based label Fidan Novruzova is working with adidas Originals on the Stan Smith Lo Pro, the slim, thin-soled take on the classic tennis shoe. Hypebeast has the first look.",
+        "The pair is all black, so attention goes to the odd part: three separate rows of laces run across the front of the shoe, a joke on the brand's Three Stripes. Price and exact date are still to be confirmed. It is expected in 2027 through adidas online and selected shops, including Billy's Ent."
+      ],
+      "pts": [
+        "Three rows of laces stand in for the Three Stripes",
+        "All black, with a thin low-profile sole",
+        "Expected 2027; price not confirmed"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
+      "min": 1,
+      "img": "img/2026-12-23/s22.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "fashion",
+      "kind": "Style note",
+      "h": "Aaron Esh is trying to make AllSaints cool for young people again",
+      "why": "Rock-influenced style, leather included",
+      "sum": [
+        "Dazed profiles Aaron Esh, the London designer now running creative at AllSaints, the British high-street chain known for biker jackets and skinny jeans. He took the job less than five years after finishing his Central Saint Martins MA, and his first collection arrived in September.",
+        "Esh's own label became linked with the indie revival through tight leather trousers and skinny scarves. At AllSaints he wants to avoid copying old indie-sleaze looks and focus on what appeals to young people now. The autumn/winter campaign, shot by Alasdair McLellan, casts shop workers, students and stylists alongside underground rapper SINN6r."
+      ],
+      "pts": [
+        "AllSaints has more than 300 stores worldwide",
+        "Esh is wary of trends that quickly turn cringe",
+        "He grew up in Islington with a musician father"
+      ],
+      "src": "Dazed",
+      "site": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview",
+      "min": 6,
+      "img": "img/2026-12-23/s23.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "News",
+      "h": "Evisu turns mahjong night into streetwear, with a denim tile set",
+      "why": "Playful graphics, easy casual shapes",
+      "sum": [
+        "Japanese denim label Evisu has unveiled Mahjong Social Club, a capsule built around the tile game. A black sweatshirt has tiles stacked down the back to spell the brand name in red, green and blue. There is also a white T-shirt with green club lettering, oversized hoodies, and boxer shorts covered in tiles.",
+        "The showpiece is a limited mahjong set in a denim-wrapped case. Its tiles are denim blue with gold graphics, and Evisu's seagull takes over the traditional one-bamboo tile. No release date has been announced."
+      ],
+      "pts": [
+        "Sold at select Evisu stores and evisu.jp",
+        "Limited mahjong set comes in a denim case",
+        "Release date still to be announced"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/evisu-unveils-its-mahjong-social-club-capsule-collection",
+      "min": 2,
+      "img": "img/2026-12-23/s24.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "fashion",
+      "kind": "Accessories",
+      "h": "Charles & Keith goes tomato red with sheep charms",
+      "why": "Colourful bags and whimsical charms",
+      "sum": [
+        "Charles & Keith's Lunar New Year collection, Gather in Bloom, takes its cue from spring. The colours are bright tomato red, soft cream and earthy neutrals, with sheep-shaped charms and an exclusive lily-of-the-valley print.",
+        "The popular Tricha and Hazel bags return with festive updates, alongside new bag and shoe shapes. Selected stores will also run a wind chime activity from 5 January to 20 February, where members who make a qualifying purchase can decorate a keepsake with a sheep charm, coloured cords and tassels. The collection reaches shops and the website in January."
+      ],
+      "pts": [
+        "In stores and online from January 2027",
+        "Tricha and Hazel bags get festive versions",
+        "Wind chime customising, 5 January to 20 February"
+      ],
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/charles-keith-lunar-new-year-sheep-collection-campaign-accessories-bags-where-to-buy",
+      "min": 2,
+      "img": "img/2026-12-23/s25.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "6PM quilts its first Nike, with a see-through pink sole",
+      "why": "Playful sneaker with a pop of pink",
+      "sum": [
+        "German streetwear label 6PM has its first Nike collaboration, an Air Max 90 called Pink Rise. The upper is soft white leather, with padded quilted panels at the toe and around the ankle.",
+        "Pink is used sparingly on top, on the shared tongue tag and the ankle logo. The fun is underneath: a translucent pink outsole with a slogan printed across it in white. 6PM has previously teamed up with the NFL, True Religion, Call of Duty and Slawn. The shoe is due in spring 2027 from 6PM and Nike, with no price yet."
+      ],
+      "pts": [
+        "Due spring 2027; price not confirmed",
+        "White quilted leather with pink accents",
+        "Translucent pink outsole with printed slogan"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/6pm-nike-air-max-90-pink-rise-ja5603-121-collab-release-info",
+      "min": 2,
+      "img": "img/2026-12-23/s26.jpg",
+      "published": "2026-12-21"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israeli army seals off Balata camp, arrests dozens",
+      "why": "West Bank camps and forced displacement",
+      "sum": [
+        "Israeli forces surrounded the Balata refugee camp near Nablus early on Tuesday, taking over at least 10 homes as military posts and blocking roads. Al Jazeera's reporter outside says more than 35,000 people are trapped indoors. The army says it is acting against terrorism. The Palestinian Red Crescent says one of its ambulance crews was assaulted and detained, and medics are struggling to reach patients who need dialysis.",
+        "The head of the camp's Popular Committee says the aim is to push residents out, as happened in Jenin, Tulkarem and Nur Shams. UNRWA says over 33,000 people from those camps are still displaced."
+      ],
+      "pts": [
+        "More than 90 people arrested across the West Bank overnight, about 40 of them in Balata, per Al Jazeera",
+        "The Palestinian Prisoner's Society counts 700+ arrests in 10 days",
+        "Troops also removed one illegal settler outpost near Sinjil"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids",
+      "min": 3,
+      "img": "img/2026-12-23/s27.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Ex-UN housing experts: make Israel let mobile homes into Gaza",
+      "why": "Gaza winter and pressure on governments",
+      "sum": [
+        "Four former UN special rapporteurs on housing have written an open letter urging governments to press Israel to admit thousands of mobile homes into Gaza. It follows the deaths of five children from cold this winter. They call the deaths a foreseeable result of keeping durable shelter out, and ask the US, Egypt, Qatar and Turkey, as ceasefire guarantors, to act.",
+        "About 5,000 units donated by Egypt and Qatar are waiting on the Egyptian side, according to a recovery plan by Gaza's administration committee. Israel's military classes caravans as dual-use items that Hamas could exploit. The experts say emergency housing must not make displacement permanent."
+      ],
+      "pts": [
+        "Nearly 1.4 million people live in tents and makeshift shelters, says OCHA",
+        "Flooding has hit over 45,000 households since early December",
+        "Signed by Rajagopal, Farha, Rolnik and Kothari"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/un-housing-experts-urge-world-leaders-force-israel-let-mobile-homes-gaza",
+      "min": 4,
+      "img": "img/2026-12-23/s28.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "France says Gaza blockade is lifted; Israel denies it",
+      "why": "Europe normalising with Israel's new government",
+      "sum": [
+        "French Foreign Minister Jean-Noel Barrot announced on Monday that he had entered Gaza and that the blockade was over. An Israeli foreign ministry official rejected both claims, saying Barrot only reached a point inside the Karem Abu Salem crossing, and that no blockade ever existed. The UN has repeatedly condemned one.",
+        "The dispute comes as Paris warms to Gadi Eisenkot's new government. Barrot said France would drop the settlement sanctions it announced in September with the UK and Canada, and judge Israel on whether it keeps its commitments. Middle East Eye reports at least 57 Palestinians killed in Gaza since Eisenkot took office."
+      ],
+      "pts": [
+        "Unicef says it sees no significant change in access or aid volume",
+        "Aid officials told Reuters that food and medicine shortages persist",
+        "Israeli tanks moved into parts of Deir al-Balah on Sunday"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/israel-rejects-french-foreign-ministers-account-entering-gaza-blockade-lifted",
+      "min": 3,
+      "img": "img/2026-12-23/s29.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Italian activists want probe of scrap metal they say came from Gaza",
+      "why": "Solidarity activists following the supply chain",
+      "sum": [
+        "A solidarity committee in Brindisi has asked prosecutors to investigate scrap metal shipped from Israel's Ashdod port. It alleges the material was taken from destroyed Palestinian homes and buildings in Gaza, which would make it stolen goods. The group also warns of possible contamination and says human remains could be mixed in.",
+        "Italy has become the top buyer of Israeli ferrous scrap since Turkey suspended trade in May 2024. Euro-Med Human Rights Monitor reported in August that Israeli forces and private firms were systematically removing rubble from Gaza. Once shredded or mixed with domestic scrap in Israel, its origin may be hard to trace."
+      ],
+      "pts": [
+        "Italy bought 125,000 tonnes in the first half of 2026, up from 73 tonnes in all of 2023",
+        "The complaint was filed on 14 December",
+        "Activists are also in court to obtain customs documents"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/gaza-rubble-looted-israel-and-shipped-italy-could-contain-human-remains-activists-warn",
+      "min": 2,
+      "img": "img/2026-12-23/s30.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "UN seeks $4.6bn for Palestinians, says Israeli curbs raise costs",
+      "why": "The state of Gaza aid in numbers",
+      "sum": [
+        "The UN is asking donors for $4.6bn for Gaza and the West Bank in 2027, over 10 percent more than this year. It says Israeli access barriers are making relief work more expensive. Humanitarian coordinator Ramiz Alakbarov said requests to Israel's new government to ease entry have not yet changed policy. Israel says it has facilitated large-scale aid.",
+        "The 2026 appeal has received only 37 percent of what was needed. The UN says military encroachment has squeezed Gaza's people into a third of the prewar territory, causing extreme overcrowding."
+      ],
+      "pts": [
+        "More than 1.4 million people are still in tents, over a year into the ceasefire",
+        "About half live within 500 metres of known unexploded bomb sites, says the UN",
+        "Gaza's Hamas-run media office says killings rose and aid fell under Eisenkot"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
+      "min": 2,
+      "img": "img/2026-12-23/s31.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Semende farmers fear losing land beside South Sumatra geothermal plant",
+      "why": "Land rights versus 'green' energy",
+      "sum": [
+        "Families in Rantau Dedap, in the Semende highlands, say they have no secure claim to homes and farms around a 91.2 MW geothermal plant run by PT Supreme Energy Rantau Dedap. Residents hold Segamit village ID cards, but newer boundaries place most of the settlement in Swarna Dwipa. A 1987 land reform document lists 166 recipients, yet a community leader says nobody holds an ownership certificate.",
+        "The company's access road also brought newcomers and more coffee farms. Forest group HaKI says it worsened illegal logging. The company says it follows its forest permits, works with forestry agencies and is open to official inspection."
+      ],
+      "pts": [
+        "About 437 hectares of forest and other vegetation converted from 2013 to 2025, per Mongabay's MapBiomas analysis",
+        "About 1,400 people live there",
+        "Walhi wants boundaries checked with residents and land rights guaranteed"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/22/rantau-dedap-dalam-bayang-bayang-ekspansi-panas-bumi/",
+      "min": 14,
+      "img": "img/2026-12-23/s32.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Regional cuts for free meals squeeze puskesmas",
+      "why": "Who pays for Prabowo's flagship programme",
+      "sum": [
+        "Community health centres are being given more targets with less money, argues a health policy lecturer at UIN Syarif Hidayatullah Jakarta. The central government cut regional transfers from Rp919.8 trillion in 2025 to Rp693 trillion in 2026 to help pay for the free meals programme (MBG). A later top-up still left the total far below last year's.",
+        "Many regions rely on these transfers for health workers' pay and clinic operations, so outreach and disease prevention suffer first. The author wants a protected minimum operating fund for every clinic, realistic targets, and local governments to cut clinic budgets last."
+      ],
+      "pts": [
+        "More than 10,000 puskesmas face the squeeze",
+        "Some clinics in Siak, Riau, stopped handing out mother-and-child health books",
+        "Minimum health spending rules were scrapped in 2023"
+      ],
+      "src": "The Conversation",
+      "site": "theconversation.com",
+      "url": "https://theconversation.com/dana-daerah-dipangkas-untuk-mbg-puskesmas-terancam-pencegahan-penyakit-terhambat-297859",
+      "min": 5,
+      "img": "img/2026-12-23/s33.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Shrimp farms block Lombok fishers' route to sea",
+      "why": "Small fishers defending coastal space",
+      "sum": [
+        "Fishers in North Lombok say pipes laid for coastal shrimp farms force detours of up to a kilometre to reach their fishing grounds, and that nobody consulted them. In East Lombok, lobster farmers blame untreated shrimp-farm waste for a mass die-off in early 2025 that cost them tens of millions of rupiah each.",
+        "Fishers' groups accuse the government of issuing permits quickly and leaving residents to do the monitoring. The provincial fisheries head says a new regulation allows administrative sanctions, but his office can only recommend revoking permits. He promised to follow up on the pipes."
+      ],
+      "pts": [
+        "Residents say they aren't against investment, only its harm to locals",
+        "A local university study linked untreated waste to pollution above seawater standards",
+        "The environment office did not respond to Mongabay"
+      ],
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/22/tambak-udang-ganggu-akses-nelayan-lombok/",
+      "min": 5,
+      "img": "img/2026-12-23/s34.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Indonesia",
+      "h": "Coal came to Lahat, but jobs for young women didn't",
+      "why": "Feminist view of extractive industry",
+      "sum": [
+        "Dewi, a 22-year-old graduate from Muara Maung in Lahat, South Sumatra, has applied repeatedly for office jobs at the coal companies around her village and been turned down. A male mine employee told her that women would complain about field work. She says she knows no female friend employed at the mines or the coal power plant.",
+        "The writer, a law lecturer at Sriwijaya University, says locals carry the pollution while the industry offers them little work. Some of Dewi's friends sell snacks or marry after high school. Dewi wants companies to prioritise local people, women included."
+      ],
+      "pts": [
+        "Mining and the coal plant arrived around 2012",
+        "Villagers report respiratory and skin problems and avoid the river",
+        "The name Dewi is a pseudonym"
+      ],
+      "src": "Magdalene",
+      "site": "magdalene.co",
+      "url": "https://magdalene.co/story/perempuan-gen-z-diskriminasi-ekonomi-lingkar-tambang/",
+      "min": 7,
+      "img": "img/2026-12-23/s35.jpg",
+      "published": "2026-12-22"
+    },
+    {
+      "t": "politics",
+      "kind": "Investigation",
+      "h": "Trump officials discussed Cuba regime change at Mar-a-Lago",
+      "why": "US imperialism in Latin America",
+      "sum": [
+        "Senior US officials, including Joint Chiefs chair Dan Caine and Stephen Miller, discussed Cuba during unreported visits to Trump's Florida club, three anonymous government officials told The Intercept. They said any attack would probably come in early 2027. Two stressed that no decision has been made and the meetings don't signal imminent action.",
+        "A Pentagon meeting last week reviewed plans for a possible attack, and more special operations forces are heading to the region. A White House official said the administration wants fundamental change in Cuba, without describing a US role. Democrats, who take over Congress next year, plan legislation to block funding for a war."
+      ],
+      "pts": [
+        "Hundreds of Marines are due at Guantánamo Bay for exercises, one official said",
+        "Sources say Washington is trying to win over Cuban government insiders",
+        "One official said Trump may move early to avoid Congress"
+      ],
+      "src": "The Intercept",
+      "site": "theintercept.com",
+      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
+      "min": 8,
+      "img": "img/2026-12-23/s36.jpg",
+      "published": "2026-12-22"
+    }
+  ]
+}
