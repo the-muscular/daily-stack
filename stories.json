@@ -1,357 +1,306 @@
 {
-  "date": "2026-12-29",
-  "generated": "2026-12-29T08:07:30.947300+07:00",
+  "date": "2026-12-30",
+  "generated": "2026-12-30T09:15:59.907594+07:00",
   "stories": [
     {
       "t": "movies",
-      "kind": "Box office",
-      "h": "Jumanji opens to $114m as Doomsday passes $1.5bn",
-      "why": "The global holiday chart at a glance",
-      "sum": [
-        "Avengers: Doomsday stayed on top worldwide with $262.6m over 25-27 December, lifting it to about $1.5bn. It is now 2026's third-biggest film, behind Spider-Man: Brand New Day and The Odyssey. Jumanji: Open World started second with $114m, split almost evenly between North America and 46 other markets.",
-        "Dune: Part Three added $90m for roughly $349m so far. Shah Rukh Khan's King, co-starring his daughter Suhana, took $38.3m in its first four days. Robert Eggers' Werwulf made $20m from North America alone, while The Angry Birds Movie 3 has $26m with 31 markets still to open."
-      ],
-      "pts": [
-        "Doomsday fell 68% in its second North American weekend",
-        "Seven new titles entered the global top 10",
-        "King is chasing Pathaan's $112.6m total"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article",
-      "min": 5,
-      "q": "Jumanji: Open World",
-      "img": "img/2026-12-29/s01.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "movies",
-      "kind": "News",
-      "h": "Screen's team picks its favourite films of 2026",
-      "why": "A ready-made year-end watchlist",
-      "sum": [
-        "Nineteen Screen Daily editors and correspondents each named five favourite films of the year, plus a scene that stuck with them. Two titles turn up most often, on seven lists each: You Can See Everything and The Invite. Spanish drama La Bola Negra follows on six.",
-        "Lee Chang-dong's Possible Love and Ryusuke Hamaguchi's All of a Sudden lead the Asian picks with four mentions apiece. Asia editor Silvia Wong went more regional, choosing Singapore animation The Violinist and The Sea Speaks His Name among her five. Blockbusters are scarce, though Project Hail Mary, The Odyssey and Dune: Part Three all get a vote."
-      ],
-      "pts": [
-        "You Can See Everything and The Invite tie for most mentions",
-        "Possible Love and All of a Sudden lead the Asian titles",
-        "The lists are personal picks, not a ranked poll"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/features/team-screens-top-films-of-2026/5223404.article",
-      "min": 6,
-      "img": "img/2026-12-29/s02.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "movies",
-      "kind": "Streaming",
-      "h": "Harry Potter series breaks HBO's premiere record",
-      "why": "The holiday's big streaming launch",
-      "sum": [
-        "HBO's new Harry Potter and the Philosopher's Stone series drew 46.8 million viewers worldwide in its first three days, the biggest premiere HBO and HBO Max have had. The two opening episodes arrived everywhere at once on Christmas Day.",
-        "That beats House of the Dragon's 28.8 million by more than 60%, and more than doubles The Last of Us. HBO Max also had its best 24 hours for new sign-ups, and viewing of the original Potter films on the service doubled. Francesca Gardiner wrote the show, with Mark Mylod directing several episodes."
-      ],
-      "pts": [
-        "46.8 million viewers in three days",
-        "Record one-day sign-ups for HBO Max",
-        "Viewing of the original films doubled"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/news/harry-potter-series-sets-global-premiere-viewing-record-for-hbo-and-hbo-max/5223683.article",
-      "min": 2,
-      "q": "Harry Potter and the Philosopher's Stone HBO series",
-      "img": "img/2026-12-29/s03.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "movies",
       "kind": "Review",
-      "h": "Werwulf: Eggers goes darker and gorier",
-      "why": "Auteur horror with strong reviews",
+      "h": "Coward: Lukas Dhont strikes gold in the trenches",
+      "why": "Tender arthouse romance",
       "sum": [
-        "Robert Eggers takes the werewolf story back to 14th-century England. Aaron Taylor-Johnson plays a mute farmer who changes with the moon, putting his wife (Lily-Rose Depp) and children in danger. Then a royal wolf hunter, played by Willem Dafoe, forces him to join the hunt.",
-        "Little White Lies calls it a savage reinvention of the genre, bloodier than the director's earlier films. The review praises Taylor-Johnson's physical commitment, the stark look modelled on early black-and-white film stock, and the Middle English dialogue. Under the violence it finds a story about inherited trauma and abuse."
+        "Lukas Dhont, who made Girl and Close, sets his third feature on the Belgian front line in the First World War. Pierre, a quiet new conscript, is drawn to Francis, a confident soldier who keeps the company going with pantomimes and elaborate stage shows. Working together slowly turns into a cautious romance.",
+        "Critic Hannah Strong praises leads Emmanuel Macchia, a first-time actor, and Valentin Campagne, and a love story built on glances and small touches. She finds Dhont more restrained than before, holding back on both the violence and the punishment of his characters."
       ],
       "pts": [
-        "Scored 5 for anticipation, 4 for enjoyment, 5 in retrospect",
-        "Out in the US now; UK release is 1 January",
-        "Grim and gory, so not a casual holiday watch"
+        "Release date listed as 1 January 2027",
+        "Scores: anticipation 3, enjoyment 4, in retrospect 4",
+        "Francis is accepted on stage, but not in the wider world"
       ],
       "src": "Little White Lies",
       "site": "lwlies.com",
-      "url": "https://www.lwlies.com/reviews/werwulf",
+      "url": "https://www.lwlies.com/reviews/coward",
       "min": 3,
-      "q": "Werwulf",
+      "q": "Coward Lukas Dhont",
       "score": "4/5",
       "scoreNote": "Little White Lies (enjoyment)",
-      "img": "img/2026-12-29/s04.jpg",
-      "published": "2026-12-23"
+      "img": "img/2026-12-30/s01.jpg",
+      "published": "2026-12-28"
+    },
+    {
+      "t": "movies",
+      "kind": "Interview",
+      "h": "Mike Leigh says Tender Loving Care is probably his last film",
+      "why": "A great director's farewell",
+      "sum": [
+        "Mike Leigh, 83, tells Screen he isn't planning another film after Tender Loving Care, his 15th feature. He has myositis, a degenerative muscle disease that makes shooting physically hard, and says he will spend time with his grandchildren and write.",
+        "The film follows Amy (Kate O'Flynn) and Rosie (Alice Bailey Johnson), close friends and social workers nearing 40, along with Amy's retired parents. Money was tight: 12 weeks of rehearsal and a six-week shoot, against the six months of rehearsal he often had before. Venice turned it down, but it won San Sebastián's top prize."
+      ],
+      "pts": [
+        "Out in the UK on 12 February; the US date was 4 December",
+        "Won three San Sebastián awards, including the Golden Shell",
+        "His first feature, Bleak Moments, came out in 1971"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/mike-leigh-on-tender-loving-care-and-bowing-out-of-directing-its-not-the-end-of-the-world/5223371.article",
+      "min": 8,
+      "q": "Tender Loving Care Mike Leigh",
+      "img": "img/2026-12-30/s02.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "movies",
       "kind": "Review",
-      "h": "Jumanji: Open World runs low on fresh ideas",
-      "why": "Check before booking a family outing",
+      "h": "La Gradiva: a promising debut that does too much at the end",
+      "why": "Coming-of-age in Italy",
       "sum": [
-        "The third film in the rebooted series starts right after The Next Level. This time the game's jungle spills into the real world and animals overrun a small New Hampshire town, so the friends go back in to save both places. The body-swapping returns, with new people inside the familiar avatars.",
-        "Screen Daily's critic is unimpressed, finding too few jokes, little tension and so many character switches that the plot gets muddled. The hard-working cast earns some credit, especially Dwayne Johnson channelling an overprotective mum. The production design comes off best, but the review feels the series has run its course."
+        "Marine Atlan's first feature follows Parisian teenagers on a school trip to Naples and the ruins nearby. Toni, the class troublemaker, wants to trace his family's roots in the area. He also has secret feelings for his best friend James, a gifted student with a reputation as a womaniser.",
+        "David Jenkins likes the film's scope, its eye for detail and the way it catches students drifting apart before university. He is less sure of the last act, which he finds contrived and melodramatic, with too much happening too late. His verdict is a wistful, thoughtful debut with a personal voice."
       ],
       "pts": [
-        "Verdict: flat, and weaker than the earlier two",
-        "Best parts: the world-building and Johnson's comic turn",
-        "Runs 121 minutes; global rollout began 23 December"
+        "Release date listed as 1 January 2027",
+        "Scores: 3 for anticipation, enjoyment and in retrospect",
+        "A new review; the director's interview ran here on 27 December"
       ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/reviews/jumanji-open-world-review-flat-fantasy-adventure-fails-to-level-up-the-video-game-franchise/5223596.article",
-      "min": 3,
-      "q": "Jumanji: Open World",
-      "img": "img/2026-12-29/s05.jpg",
-      "published": "2026-12-22"
-    },
-    {
-      "t": "movies",
-      "kind": "Interview",
-      "h": "How OpenAI's boardroom drama became Artificial",
-      "why": "Tech-world drama from a major director",
-      "sum": [
-        "Luca Guadagnino's Artificial dramatises the 2023 firing and quick return of OpenAI boss Sam Altman, played by Andrew Garfield. Writer Simon Rich had been trying to raise the alarm about AI after warnings from a childhood friend in the field, and the boardroom fight gave him his story. He pitched it as comedy sliding into horror.",
-        "Guadagnino pushed for accuracy, hiring a researcher and consultants who knew the company. Most of the 35-day shoot took place in Italy, with the offices rebuilt as sets. Amazon then decided not to release the finished film, and Neon picked it up."
-      ],
-      "pts": [
-        "Yura Borisov plays Ilya Sutskever; Monica Barbaro is Mira Murati",
-        "Limited US release 25 December, wider on 8 January",
-        "Golden Globe nods for Garfield, Borisov and Damon Albarn's score"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/features/its-a-comedy-that-turns-into-a-horror-movie-how-openais-boardroom-drama-created-the-impetus-for-cautionary-tale-artificial/5223664.article",
-      "min": 5,
-      "q": "Artificial Luca Guadagnino",
-      "img": "img/2026-12-29/s06.jpg",
-      "published": "2026-12-24"
-    },
-    {
-      "t": "movies",
-      "kind": "Interview",
-      "h": "Singapore's The Violinist makes an Oscar push",
-      "why": "A Southeast Asian film breaking out",
-      "sum": [
-        "Hand-drawn Singapore animation The Violinist is campaigning for an Oscar after a remarkable awards run. It won the top prize at Annecy in June, then best animated film at the Asia Pacific Screen Awards and two Golden Horse Awards, and is up for a Goya.",
-        "Directors Ervin Han and Raul Garcia follow two musicians whose childhood bond stretches across decades of 20th-century Singapore. The film grew out of Han's 2015 short and took around ten years, slowed by Covid and funding. It still has no US distributor, and the team sees itself as an underdog."
-      ],
-      "pts": [
-        "Made by studios in Singapore, Spain and Italy",
-        "Won Annecy's top prize, the Cristal",
-        "Han wrote the ending first and never changed it"
-      ],
-      "src": "Screen Daily",
-      "site": "screendaily.com",
-      "url": "https://www.screendaily.com/features/the-directors-of-singapore-animation-the-violinist-on-hitting-the-high-notes-with-their-award-winning-feature/5223661.article",
-      "min": 4,
-      "q": "The Violinist animation Singapore",
-      "img": "img/2026-12-29/s07.jpg",
-      "published": "2026-12-24"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Madra Salach share a live “Tunnel Tigers” before their debut album",
-      "why": "A loud new band to know before the album",
-      "sum": [
-        "Irish folk-punk six-piece Madra Salach have released a live video of “Tunnel Tigers”, filmed at Dublin's Vicar Street earlier this month. Ewan MacColl wrote the song in 1966 for a documentary about the mostly Irish labourers who dug much of Britain's underground infrastructure, including London's Victoria Line. The band play it at nearly double the original speed.",
-        "It is the only cover on their debut album, Gorta, out 15 January on Island. They arrive with momentum: 2026 brought a first North American headline tour, four sold-out New York shows and a Rolling Stone breakthrough award."
-      ],
-      "pts": [
-        "Debut album Gorta is out 15 January 2027",
-        "“Tunnel Tigers” is its only cover",
-        "They also appear on a Shane MacGowan tribute compilation"
-      ],
-      "src": "The Line of Best Fit",
-      "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/news/madra-salach-release-new-live-video-for-tunnel-tigers",
-      "min": 2,
-      "q": "Madra Salach Tunnel Tigers",
-      "img": "img/2026-12-29/s08.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Pixies at 40: how they became teenagers' gateway band",
-      "why": "Alt-rock roots, straight from the band",
-      "sum": [
-        "SPIN's Charles Moss watched his 16-year-old son fall for Pixies this year, then called guitarist Joey Santiago to ask why the band keeps reaching new kids. The piece argues they now do for high schoolers what the Beatles, Led Zeppelin and R.E.M. did for earlier generations.",
-        "It credits the quiet-to-loud dynamics, Santiago's restrained guitar, the lack of any fixed image, and Fight Club, whose ending took “Where Is My Mind?” to the mainstream. Santiago also admits he expected the 2004 reunion to last only two to five years. More touring is planned for 2027."
-      ],
-      "pts": [
-        "Bossanova and Trompe le Monde remasters came out in September",
-        "Santiago's tip for beginners: learn chords, then trace the music's roots",
-        "More tour dates are planned for 2027"
-      ],
-      "src": "SPIN",
-      "site": "spinmagazine.com",
-      "url": "https://www.spinmagazine.com/2026/12/40-years-later-pixies-have-become-your-kids-gateway-band/",
-      "min": 6,
-      "q": "Pixies Where Is My Mind",
-      "img": "img/2026-12-29/s09.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Dating return with the big shoegaze single “kindofwhitetiger”",
-      "why": "Huge guitars from a tiny indie project",
-      "sum": [
-        "Dating, a one-man shoegaze project from Sweden, has put out a new single called “kindofwhitetiger”. The project is known for long silences between releases, but this one follows the previous single, “Lesbians”, by only about a month.",
-        "Stereogum's Tom Breihan describes a vast, oceanic song about being trapped in your own head. He finds the riffs and melodies far bigger than the odd title or the project's low-key, do-it-yourself Bandcamp page would lead you to expect."
-      ],
-      "pts": [
-        "One-person shoegaze project from Sweden",
-        "Second single in about a month"
-      ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2659346/dating-kindofwhitetiger/music/",
+      "src": "Little White Lies",
+      "site": "lwlies.com",
+      "url": "https://www.lwlies.com/reviews/la-gradiva",
       "min": 1,
-      "q": "Dating kindofwhitetiger",
-      "img": "img/2026-12-29/s10.jpg",
+      "q": "La Gradiva Marine Atlan",
+      "score": "3/5",
+      "scoreNote": "Little White Lies (enjoyment)",
+      "img": "img/2026-12-30/s03.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "movies",
+      "kind": "Box office",
+      "h": "Disney is the first studio past $6bn in 2026",
+      "why": "The year's box office in one read",
+      "sum": [
+        "Disney's films have now taken more than $6bn worldwide this year. No other studio has reached that mark in 2026, and it is the sixth time Disney has done it. Avengers: Doomsday leads with an estimated $1.5bn, ahead of Toy Story 5 on $1.15bn.",
+        "The Devil Wears Prada 2 has made $693.5m, more than double the first film's entire run, and Pixar's Hoppers has $389.7m. Cinemas are feeling it too: AMC, which also owns Odeon, says it set all-time revenue records on Christmas Eve, Christmas Day and the day after."
+      ],
+      "pts": [
+        "Doomsday fell 68% in its second US weekend, to $118m",
+        "AMC and Odeon drew over 6.2m people from 24 to 27 December",
+        "Disney has been the top Hollywood studio in ten of the last 11 years"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/disney-crosses-6bn-global-box-office-milestone-for-2026/5223682.article",
+      "min": 2,
+      "img": "img/2026-12-30/s04.jpg",
       "published": "2026-12-28"
     },
     {
-      "t": "music",
-      "kind": "News",
-      "h": "Ethel Cain answers an alleged Lana Del Rey diss track",
-      "why": "The indie world's loudest feud right now",
+      "t": "movies",
+      "kind": "Interview",
+      "h": "Andrew Haigh and Clio Barnard compare notes on British film",
+      "why": "From the All of Us Strangers director",
       "sum": [
-        "A full song said to be Lana Del Rey's diss of Ethel Cain leaked online over the weekend. Stereogum could not confirm it is real and notes a deepfake is possible. The track, reportedly titled “All About Ethel”, claims Del Rey invented Cain's look and mocks her Southern Gothic style. Del Rey first teased a snippet almost a year and a half ago.",
-        "Cain replied on Tumblr that she loved Del Rey's early albums at 16 but now finds her boring. She denied ever bullying or contacting her, said she hopes the song is AI-made, and said she won't engage further."
+        "Two of Britain's best-regarded directors talk shop. Haigh, who made All of Us Strangers, has A Long Winter coming: a Colm Tóibín story moved from the Pyrenees to a remote 1950s Colorado smallholding, with Fred Hechinger, Ebon Moss-Bachrach and Caitriona Balfe. Barnard's I See Buildings Fall Like Lightning follows five young people in the Midlands.",
+        "Haigh says challenging films have become harder and costlier to make, and that steady backing matters more than one debut. Both discuss how place shapes characters, and both find watching their own films with an audience terrifying."
       ],
       "pts": [
-        "The leaked track is unverified",
-        "Cain says she is done responding",
-        "Del Rey has teased more music for New Year's Eve"
+        "A Long Winter reaches UK and Irish cinemas on 15 January via Mubi",
+        "Barnard's film won five British Independent Film Awards, including best film",
+        "Haigh's debut, Greek Pete, cost about £6,000"
       ],
-      "src": "Stereogum",
-      "site": "stereogum.com",
-      "url": "https://stereogum.com/2655744/ethel-cain-responds-to-lana-del-reys-alleged-full-diss-track/news/",
-      "min": 4,
-      "img": "img/2026-12-29/s11.jpg",
-      "published": "2026-12-28"
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/features/in-conversation-clio-barnard-and-andrew-haigh-on-their-career-trajectories-and-the-state-of-the-uk-film-industry/5223420.article",
+      "min": 10,
+      "q": "A Long Winter Andrew Haigh",
+      "img": "img/2026-12-30/s05.jpg",
+      "published": "2026-12-26"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "The film buyer behind Neon's hit run is leaving",
+      "why": "The label behind many arthouse hits",
+      "sum": [
+        "Jeff Deutchman, Neon's president of acquisition, production and development, leaves at the end of the year. He joined when the US indie company launched in 2017 and helped build a slate that includes best picture winners Parasite and Anora, plus Anatomy of a Fall, The Worst Person in the World and Sentimental Value.",
+        "The move comes six months after Department M bought a significant stake in Neon. Founder Tom Quinn stayed on as chief executive, while Department M's Michael Schaefer became chief content officer and will now run Deutchman's department."
+      ],
+      "pts": [
+        "Neon's Fjord won the Palme d'Or in May, its seventh in a row",
+        "Its current awards hopefuls include Artificial and Paper Tiger",
+        "Deutchman worked at IFC Films and Paramount before Neon"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/jeff-deutchman-leaving-neon-after-nine-years-with-indie-powerhouse/5223684.article",
+      "min": 2,
+      "img": "img/2026-12-30/s06.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "movies",
+      "kind": "News",
+      "h": "Push for a US film tax break rolls into 2027",
+      "why": "Could change where films get made",
+      "sum": [
+        "A plan for a national tax incentive to bring film and TV shoots back to the US ran out of time when Congress finished just before Christmas. Senator Adam Schiff of California, one of its main backers, says momentum is still strong and the odds are better next year.",
+        "The idea had support from President Trump and from film names including Christopher Nolan, Ron Howard and Jeremy Renner, but no law was passed. It now depends on the new Congress, which meets from 3 January with Democrats taking control of both chambers."
+      ],
+      "pts": [
+        "Schiff says the work resumes in January",
+        "He names President Trump and Senator Tim Scott among his partners",
+        "The aim is to bring American film and TV jobs home"
+      ],
+      "src": "Screen Daily",
+      "site": "screendaily.com",
+      "url": "https://www.screendaily.com/news/us-incentive-plan-has-even-greater-chance-of-success-in-2027-says-california-senator/5223685.article",
+      "min": 2,
+      "img": "img/2026-12-30/s07.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "music",
       "kind": "New list",
-      "h": "SPIN picks the ten acts who owned 2026",
-      "why": "A quick catch-up on the year's rock names",
+      "h": "Stereogum's 200 most anticipated albums of 2027",
+      "why": "Your 2027 indie release calendar",
       "sum": [
-        "SPIN's year-end feature profiles ten acts it says defined 2026. Olivia Rodrigo is there for a blockbuster album and her charity-minded Daisy Chain Fields festival, alongside Flea for his jazz-leaning solo debut Honora, and Karol G for her Coachella headline set.",
-        "Rock does well. Masked Canadian math-rock duo Angine de Poitrine won the Polaris Prize, Irish band Cardinals drew acclaim for their debut Masquerade, and Mexican trio The Warning topped the mainstream rock airplay chart. Atlanta's The Paradox became the first all-Black band to lead Billboard's Alternative Airplay. George Clinton, Sara Landry and Ella Langley complete the ten."
+        "Stereogum has mapped out next year's releases in an unranked list, split into albums with dates, albums teased for 2027, educated guesses, and a wish list of long shots. Dated picks include Chvrches on 22 January, Cloud Nothings on 29 January, Julien Baker on 12 February, and Everything But The Girl on 19 February.",
+        "Björk is confirmed for 2027, The Cure say another album is done, and Big Thief have already played a 29-song triple album live. Beyoncé is filed under educated guesses: the site expects any album to arrive as a surprise, and notes fans reading a golden guitar in a recent video as an Act III hint."
       ],
       "pts": [
-        "Start with Cardinals' Masquerade and Angine de Poitrine",
-        "CD sales rose 16%, and vinyl grew too",
-        "About 70% of new music was released independently"
-      ],
-      "src": "SPIN",
-      "site": "spinmagazine.com",
-      "url": "https://www.spinmagazine.com/2026/12/who-did-2026-belong-to/",
-      "min": 8,
-      "q": "Cardinals Masquerade",
-      "img": "img/2026-12-29/s12.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Cloud Nothings' Dylan Baldi empties his demo drawer",
-      "why": "Indie rock with the workings showing",
-      "sum": [
-        "Dylan Baldi of Cloud Nothings has released What Can I Even Do With These, a set of 25 demos from roughly the past four years. He says they are neither finished nor unlistenable, and he doesn't expect to complete any of them. Some have lyrics, others barely a melody, but each had something that kept him interested.",
-        "He put it together for fans curious about how songs begin, and says it feels good to move on. It also fills the wait for the next Cloud Nothings album, What Kind Of Hell Did You Survive?, due at the end of January."
-      ],
-      "pts": [
-        "25 unfinished songs, shared on Bandcamp",
-        "New Cloud Nothings album due at the end of January",
-        "Phoebe Bridgers and Dijon also shared demo sets recently"
+        "Blondie's High Noon is due 26 February",
+        "The Cure also have a poppier album in the works",
+        "Reissues, live albums and EPs are left out"
       ],
       "src": "Stereogum",
       "site": "stereogum.com",
-      "url": "https://stereogum.com/2644701/cloud-nothings-dylan-baldi-shares-demos-comp-what-can-i-even-do-with-these/music/",
-      "min": 1,
-      "q": "Dylan Baldi What Can I Even Do With These",
-      "img": "img/2026-12-29/s13.jpg",
-      "published": "2026-12-25"
+      "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+      "min": 15,
+      "img": "img/2026-12-30/s08.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "GTA 6's lead actor names Fat Dog his album of the year",
-      "why": "Chaotic dance-punk with a famous new fan",
+      "h": "Mazzy Star founding member Suki Ewers dies at 66",
+      "why": "A founder of a dream-pop essential",
       "sum": [
-        "Dylan Rourke, who voices Jason Duval in GTA 6, has picked Fat Dog's Cancel Me (I'm Tired) as his favourite album of 2026. He told the outlet PHILM that he loves its songs, describing a wild cross between electronic music, post-punk and disco.",
-        "It is the second album from the South London dance-punk band led by Joe Love. It came out in October and split critics. Fat Dog play nine UK dates in early 2027, then tour the US and Canada from 2 April in Portland to 8 May in Florida."
+        "Suki Ewers, who played keyboards, rhythm guitar and bass in Mazzy Star, has died at 66. The band announced it on Facebook on Monday and gave no cause of death.",
+        "Originally from Seattle, she moved to Los Angeles in the mid-1980s and answered a newspaper ad placed by David Roback and Kendra Smith. Their band became Opal, then Mazzy Star once Hope Sandoval replaced Smith. Ewers also led the dream-pop band Anemone and made two solo albums, the latest in 2025. With drummer Keith Mitchell and Roback already gone, Sandoval is the last surviving member of the original lineup."
       ],
       "pts": [
-        "Second Fat Dog album, released in October",
-        "Critics were divided on it",
-        "UK and North American tours in 2027"
+        "Opal's only album was Happy Nightmare Baby (1987)",
+        "Her last solo album was Strange Lullaby (2025)"
+      ],
+      "src": "Stereogum",
+      "site": "stereogum.com",
+      "url": "https://stereogum.com/2659752/mazzy-stars-suki-ewers-dead-at-66/news/",
+      "min": 2,
+      "img": "img/2026-12-30/s09.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "PJ Harvey shares her 35-song playlist of 2026",
+      "why": "Alt-rock great picks Fontaines D.C.",
+      "sum": [
+        "PJ Harvey has published Call For Winter, a 35-song playlist of music she loved or discovered this year. Fontaines D.C. are on it with “Marianne” from Dopamine Chamber, alongside Kim Gordon, Haruomi Hosono, Shabaka and Kali Malone. Older finds include The Comet Is Coming's 2015 debut EP.",
+        "It is her nineteenth playlist, and she put the longest pieces at the end. In the note that came with it, Harvey said she is still writing her next album and a book, that the work is slow and seems to get harder each time, and that more collaborations are coming next year."
+      ],
+      "pts": [
+        "The playlist is on Spotify and her website",
+        "A new album and a book are both in progress"
       ],
       "src": "The Line of Best Fit",
       "site": "thelineofbestfit.com",
-      "url": "https://www.thelineofbestfit.com/news/jason-from-gta-6s-favourite-album-of-the-year-is-by-fat-dog",
-      "min": 2,
-      "q": "Fat Dog Cancel Me (I'm Tired)",
-      "img": "img/2026-12-29/s14.jpg",
+      "url": "https://www.thelineofbestfit.com/news/fontaines-d-c-kim-gordon-haruomi-hosono-and-more-feature-on-pj-harveys-2026-playlist",
+      "min": 3,
+      "q": "PJ Harvey Call For Winter playlist",
+      "img": "img/2026-12-30/s10.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Finn Wolfhard leaves Stranger Things behind for rock",
+      "why": "Indie rock with a Replacements obsession",
+      "sum": [
+        "SPIN profiles Finn Wolfhard as a full-time musician. His second solo album, Fire from the Hip, came out in July and mixes 1970s country rock with 1980s alternative. He recorded it live to 24-track tape with his touring band, over two weeks at Pachyderm studio in Minnesota.",
+        "The songs deal with the awkwardness of growing up in public. The video for “Good Morning”, the third single, shows him as a stiff animatronic pianist, a nod to how fame can freeze a person into a character. He tours Japan, Australia and the US in 2027, and has co-written a film script about the Replacements with his father."
+      ],
+      "pts": [
+        "He sang, played guitar and keys, and co-produced",
+        "He hopes to start shooting the Replacements film in early 2028"
+      ],
+      "src": "SPIN",
+      "site": "spin.com",
+      "url": "https://www.spinmagazine.com/2026/12/for-finn-wolfhard-summer-camp-is-over-now-his-real-life-begins/",
+      "min": 7,
+      "q": "Finn Wolfhard Fire from the Hip",
+      "img": "img/2026-12-30/s11.jpg",
       "published": "2026-12-28"
     },
     {
       "t": "music",
       "kind": "News",
-      "h": "Bilal Indrajaya's new single is a birthday gift to his son",
-      "why": "A tender one from the Indonesian scene",
+      "h": "Mastodon say T-shirts, not albums, pay their bills",
+      "why": "How rock bands really earn money",
       "sum": [
-        "Bilal Indrajaya has released “Ulang Tahun Kita” (“Our Birthday”) for his first child, who was born on the singer's own 30th birthday, 19 December 2025. The single came out exactly a year later, about a month after his previous one, “Sah!”.",
-        "He wrote it before the baby arrived, to capture loving someone he had not met yet. The chorus draws on the tense wait for a first cry and the relief that followed. Rendy Pandugo produced it, chosen partly because he is a father too. Bilal hopes his son will one day play it himself."
+        "Mastodon bassist and singer Troy Sanders says most of the band's living comes from merchandise. Speaking on The Bob Lefsetz Podcast, he explained that bands once toured to sell albums, while now the album works as a flyer for the show, where fans buy a T-shirt.",
+        "He is glad people stream the songs, but says the payouts make no dent in the members' mortgages or car payments. He thinks most touring rock and metal bands are in the same position. Mastodon do get inventive: a limited pressing of their new album Marrow Deep, with ground-up mastodon fossils in the vinyl, sold out immediately."
       ],
       "pts": [
-        "Father and son share a 19 December birthday",
-        "Produced by Rendy Pandugo",
-        "Streaming now, with a lyric video"
-      ],
-      "src": "Pophariini",
-      "site": "pophariini.com",
-      "url": "https://pophariini.com/sehidup-semusik/bilal-indrajaya-persembahkan-ulang-tahun-kita-untuk-putra-pertamanya/",
-      "min": 2,
-      "q": "Bilal Indrajaya Ulang Tahun Kita",
-      "img": "img/2026-12-29/s15.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "music",
-      "kind": "News",
-      "h": "Califone surprise-release their first Deceleration in 23 years",
-      "why": "Calm, strange indie for a slow morning",
-      "sum": [
-        "Chicago experimental band Califone put out Deceleration Three at Christmas without warning. The series collects their instrumental, partly improvised music for silent and short films, and the last volume dates from 2003. Leader Tim Rutili calls the new one a meditative record that helped quiet his thoughts.",
-        "It has two long pieces, about half an hour in total. “Vanishing Rudy Davis” honours his grandfather, with looped guitar over night insects taped on his porch. “Drops” sets pump organ against rain falling into a barrel, recorded on a tour stop in Sligo, Ireland."
-      ],
-      "pts": [
-        "Two instrumental tracks, around 30 minutes",
-        "Recorded in November and December 2026",
-        "Vinyl ships in April with a bonus track"
+        "Sanders says tour profit came from “cotton”",
+        "Baroness' John Baizley joined them on tour this year"
       ],
       "src": "Stereogum",
       "site": "stereogum.com",
-      "url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+      "url": "https://stereogum.com/2659753/troy-sanders-mastodons-livelihood-depends-on-cotton-merch-sales/news/",
+      "min": 2,
+      "q": "Mastodon Marrow Deep",
+      "img": "img/2026-12-30/s12.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Garbage and Tom Morello condemn US strike on Cuba",
+      "why": "Alt-rock voices on a big story",
+      "sum": [
+        "Musicians are speaking out after the US military struck Havana early on Monday, destroying a military facility and a naval shipyard. President Trump claimed Cuba was building and testing weapons there. Cuba's president, Miguel Díaz-Canel, denies having offensive weapons.",
+        "Garbage's Shirley Manson, who spent time in Havana in 2016, said she was heartbroken and called the attack illegal. Tom Morello of Rage Against the Machine called for Trump's arrest, and Roger Waters urged the US to leave Cuba alone. Poet aja monet, who describes herself as a granddaughter of the Cuban Revolution, argued the bombing exploits Cubans' hardship rather than freeing them."
+      ],
+      "pts": [
+        "The strike took place on 28 December",
+        "Most of the statements were posted on Instagram"
+      ],
+      "src": "The Line of Best Fit",
+      "site": "thelineofbestfit.com",
+      "url": "https://www.thelineofbestfit.com/news/aja-monet-garbage-tom-morello-and-more-respond-to-us-military-attack-on-cuba",
       "min": 5,
-      "q": "Califone Deceleration Three",
-      "img": "img/2026-12-29/s16.jpg",
-      "published": "2026-12-25"
+      "img": "img/2026-12-30/s13.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "music",
+      "kind": "News",
+      "h": "Pee Wee Gaskins sing about divorce as fathers",
+      "why": "Indonesian band, grown-up themes",
+      "sum": [
+        "Indonesian band Pee Wee Gaskins released “Tunjuk Bintang Utara” on 26 December, one of the most emotional songs from their upcoming album Amor Fati. It is written as a conversation between a child trying to understand why two parents are separating and a father who wants to answer honestly. The North Star stands for direction when someone feels lost.",
+        "After nearly 20 years together, the band has moved from songs about young people finding themselves to responsibility and family. Live cello and violin give the song a warm but fragile sound."
+      ],
+      "pts": [
+        "The message: parting is not abandoning a child",
+        "Amor Fati is about accepting life as it comes"
+      ],
+      "src": "Pophariini",
+      "site": "pophariini.com",
+      "url": "https://pophariini.com/sehidup-semusik/pee-wee-gaskins-angkat-perspektif-seorang-ayah-lewat-singel-terbaru-tunjuk-bintang-utara/",
+      "min": 2,
+      "q": "Pee Wee Gaskins Tunjuk Bintang Utara",
+      "img": "img/2026-12-30/s14.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "music",
@@ -369,422 +318,412 @@
     },
     {
       "t": "fashion",
-      "kind": "Collab",
-      "h": "Nude Project puts a cherry charm on Sebago’s boat shoe",
-      "why": "Boyish shoe, playful colours",
+      "kind": "Sneaker drops",
+      "h": "Onitsuka Tiger's Mexico 66 grows woolly red stripes",
+      "why": "Playful, fuzzy sneaker",
       "sum": [
-        "Barcelona streetwear label Nude Project and American heritage shoemaker Sebago are back for a second collab, after a first round in 2025. They return to the Ranger, a classic boat shoe, and recolour it in warm brown, burgundy and soft pink.",
-        "The fun detail is a cherry-shaped charm, a motif from Nude Project’s own world. The campaign copies old print ads, with a retro poster joking that the shoe spans your dad’s 1980s wardrobe and your crush’s in 2027. It is on sale now through Nude Project’s website."
+        "Onitsuka Tiger is marking New Year 2027 with a fluffy take on its slim Mexico 66 trainer, playing on the Year of the Goat. The white upper has a texture inspired by goatskin, while the brand's crossed side stripes and the heel are covered in deep red plush pile that looks like sheep's wool.",
+        "The joke carries on inside, with a crimson sockliner printed with curling sheep horns, plus red accents on the outsole and white embroidery on the fuzzy heel tab. It is on sale now through Onitsuka Tiger's website for HK$1,420, or about $181."
       ],
       "pts": [
-        "Brown, burgundy and soft pink palette",
-        "Comes with a cherry-shaped charm",
-        "Out now on Nude Project’s site"
+        "White textured upper with plush red stripes and heel",
+        "Sheep-horn print hidden on the sockliner",
+        "Out now, HK$1,420 (about $181)"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+      "min": 2,
+      "img": "img/2026-12-30/s16.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "SP5DER gives the adidas Superstar a snakeskin look",
+      "why": "Loud take on a casual classic",
+      "sum": [
+        "SP5DER has reworked the shell-toe adidas Superstar with a nod to Atlanta and Southern hip-hop, where exotic textures have long been a style signature. The upper wears a snakeskin-style graphic finish, with no real snake involved.",
+        "The pair first appeared on Christmas Day, when Minnesota Timberwolves forward Jaden McDaniels wore it on his way into a game. It is now on sale only through SP5DER's own website, as part of the label's holiday shopping event, which runs from 26 December to 3 January. Hypebae's story does not list a price."
+      ],
+      "pts": [
+        "Snakeskin-style graphic on a classic Superstar",
+        "Debuted in an NBA tunnel on Christmas Day",
+        "Sold only on SP5DER's site"
       ],
       "src": "Hypebae",
       "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/sebago-nude-project-ranger-boat-shoe-collaboration-barcelona-pink-info-where-to-buy",
+      "url": "https://hypebae.com/2026/12/sp5der-adidas-superstar-snakeskin-collab-yung-thug-atlanta-info-where-to-buy",
       "min": 2,
-      "img": "img/2026-12-29/s18.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "fashion",
-      "kind": "Accessories",
-      "h": "TOGA and Tabio’s new socks go western and studded",
-      "why": "Studs and western, rock-leaning",
-      "sum": [
-        "Tokyo label TOGA and sock maker Tabio have a seventh joint capsule arriving on New Year’s Day. Three of the four pairs are unisex: an embroidered argyle in green and mustard, a block check, and a ribbed style with TOGA’s western imagery in grey, white and black.",
-        "The fourth is the show-off: a women’s-only pair covered in studs. Prices run from ¥2,420 to ¥8,580, roughly $15 to $53. TOGA’s online store gets them first on January 1, with selected Tabio shops and Tabio’s web store following at the end of January."
-      ],
-      "pts": [
-        "Online at TOGA from January 1",
-        "Three unisex pairs, one studded women’s pair",
-        "About $15 to $53"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/toga-x-tabio-socks-vol-7-collab-release-info",
-      "min": 2,
-      "img": "img/2026-12-29/s19.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Vans Authentics covered in hand-placed pearls and rhinestones",
-      "why": "Punky, whimsical take on Vans",
-      "sum": [
-        "Designer Mattias Gollin has turned the plain Vans Authentic into a jewelled collector’s piece. The pack has two designs, each in black or off-white, with star patterns on the upper built by hand from pearl and rhinestone studs.",
-        "“Stellissima” covers the whole shoe in sparkle. “Vissute” keeps the stones to certain areas and adds dirty, distressed finishing so it looks like an old favourite. Every pair is individually numbered and quantities are very small. They are available now from Mattias Gollin for €620 to €1,000, so this is more eye candy than everyday skate shoe."
-      ],
-      "pts": [
-        "Two designs, black or off-white",
-        "Numbered pairs, very limited",
-        "€620 to €1,000, out now"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info",
-      "min": 2,
-      "img": "img/2026-12-29/s20.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Nike’s Vomero 5 goes pink right down to the midsole",
-      "why": "Loud colour on a chunky runner",
-      "sum": [
-        "Nike has a nearly all-pink Zoom Vomero 5 coming in spring 2027. “Pink Spell” uses one shade for the base, overlays, laces and heel, then carries it into the midsole too, which this model rarely does. The layered runner ends up looking like a single block of colour.",
-        "Small chrome accents and a black outsole stop it from turning too sweet. It is listed in women’s sizing at $170, with no exact release day yet. Recent Vomero 5s have mostly leaned silver or pale neutral, so this is one of the louder options."
-      ],
-      "pts": [
-        "Spring 2027, women’s sizing",
-        "$170, style code IR4327-600",
-        "Chrome accents and black outsole"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info",
-      "min": 2,
-      "img": "img/2026-12-29/s21.jpg",
-      "published": "2026-12-28"
+      "img": "img/2026-12-30/s17.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "NEEDLES’ butterfly tracksuit gets remade in denim",
-      "why": "Slouchy tomboy tracksuit, niche label",
+      "h": "Paris studio JAH JAH runs a colour gradient over adidas' new Harden",
+      "why": "Colourful sneaker, niche studio",
       "sum": [
-        "NEEDLES and BEAMS have swapped the shiny tricot of the cult Track Jacket and Track Pant for light 10 oz selvedge denim from Japanese maker orSlow. The embroidered butterfly stays on the chest, and a stitched seam runs down each leg.",
-        "There are two washes. The darker one nods to 1950s jeans and keeps NEEDLES’ purple side stripes; the faded one looks to the 1970s with tonal blue stripes. Both go on sale January 2 at BEAMS JAPAN shops in Shinjuku, Shibuya and Kyoto. The jacket costs ¥58,960 and the pants ¥49,500, in sizes S to XL."
+        "Paris-based studio JAH JAH has one of the first collaborations on James Harden's newest signature shoe, the adidas Harden Vol. 11, and it brings Pan-African motifs to the basketball model. The base is dark, but the moulded cage wrapped around it fades through green, yellow, orange and red.",
+        "JAH JAH's branding sits beside adidas' on the side of the tongue, the pull tabs and the insoles. The shoe goes on sale through adidas on 1 January 2027 at $160, so it is one of the first colourful releases of the new year."
       ],
       "pts": [
-        "January 2, three BEAMS JAPAN shops",
-        "Dark wash has purple stripes",
-        "Jacket ¥58,960, pants ¥49,500"
+        "Green-to-red gradient over a black base",
+        "Pan-African motifs from a Paris studio",
+        "Out 1 January at adidas, $160"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/needles-orslow-beams-japan-denim-track-jacket-pant-release-info",
+      "url": "https://hypebeast.com/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
       "min": 2,
-      "img": "img/2026-12-29/s22.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "Converse gives Chucks sheep-shaped eyelets for Lunar New Year",
-      "why": "Whimsical details on everyday Chucks",
-      "sum": [
-        "Converse’s Year of the Sheep collection reworks three shoes with lucky symbols and touches of gold. The Chuck 70 X comes in off-white, plus a festive red low-top, with sheep-shaped eyelets, double laces, small zodiac embroidery and good-luck charms you can take off.",
-        "The chunky Run Star Crush keeps its shark-tooth sole and gains shiny gold hardware. The platform Chuck Taylor Lift is a red high-top with a jacquard ankle pocket and gourd-coin details. Hypebae had no US date, only that it should land in the weeks before Lunar New Year. The report doesn’t mention Indonesia."
-      ],
-      "pts": [
-        "Sheep eyelets and removable charms",
-        "Three styles, mostly red and off-white",
-        "US date still unannounced"
-      ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/converse-lunar-new-year-of-the-sheep-collection-release-date-where-to-buy",
-      "min": 2,
-      "img": "img/2026-12-29/s23.jpg",
-      "published": "2026-12-22"
-    },
-    {
-      "t": "fashion",
-      "kind": "Sneaker drops",
-      "h": "A Japanese car tuner builds its own adidas Superstar",
-      "why": "Silver, graphic and a bit odd",
-      "sum": [
-        "Custom-car house Liberty Walk has teamed up with adidas Originals and Tokyo sneaker shop atmos on a Superstar 82 modelled on a widebody Nissan GT-R. The leather is metallic silver with a black shell toe, a royal blue tongue, and blue and black racing graphics along the side.",
-        "The two shoes deliberately don’t match: tongue tags and heel tabs swap between adidas and partner logos, and the heel text is katakana on one side, English on the other. It launches at Tokyo Auto Salon on January 15, then at Liberty Walk and atmos on January 23. Liberty Walk’s web orders ship only within Japan."
-      ],
-      "pts": [
-        "January 15 at Tokyo Auto Salon",
-        "Wider release January 23",
-        "Price not announced"
-      ],
-      "src": "Hypebeast",
-      "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/adidas-originals-liberty-walk-atmos-superstar-82-collaboration-info",
-      "min": 2,
-      "img": "img/2026-12-29/s24.jpg",
-      "published": "2026-12-28"
+      "img": "img/2026-12-30/s18.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "fashion",
       "kind": "Collab",
-      "h": "Madhappy raids Spyder’s ski archive for starry puffers",
-      "why": "Relaxed unisex shapes, playful prints",
+      "h": "Havaianas makes a split-toe flip-flop with P. Andrade",
+      "why": "Odd, casual and Jakarta-weather friendly",
       "sum": [
-        "Los Angeles label Madhappy and ski brand Spyder have a second collection together, built from old Spyder graphics, prints and shapes recut in Madhappy’s relaxed fits.",
-        "The serious pieces are a waterproof jacket and matching cargo snow pants. The fun ones are the puffers: a unisex jacket with star quilting all over, and a women’s down bomber in black or plaid. There are also polar fleeces, a softshell zip-up, and snug beanies with wave and cheetah patterns. It is sold on both brands’ websites and at selected retailers. In Jakarta, the beanies and fleeces make more sense than the snow gear."
+        "Havaianas has teamed up with P. Andrade for the first time, on a flip-flop called the Top Cut. Its front is cut open into a split toe, a tribute to the Japanese zori sandals that inspired the original Havaianas. Pedro Andrade and Paula Kim led the design.",
+        "It comes in black and in an aged beige that is meant to look already worn in, rather than the usual bright white. The sandal was first shown during Paris Fashion Week in P. Andrade's spring/summer 2027 men's presentation. It arrives in January 2027 in limited numbers at selected Havaianas stores worldwide; no price is given yet."
       ],
       "pts": [
-        "Unisex puffer with star quilting",
-        "Wave and cheetah beanies",
-        "Sold on both brands’ websites"
+        "Split toe inspired by Japanese zori",
+        "Black or worn-in beige",
+        "Limited release in January 2027"
       ],
-      "src": "Hypebae",
-      "site": "hypebae.com",
-      "url": "https://hypebae.com/2026/12/madhappy-spyder-winter-skiwear-collection-puffer-jackets-info-where-to-buy",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/havaianas-p-andrade-top-cut-tabi-fip-flop-collaboration-release-info",
       "min": 2,
-      "img": "img/2026-12-29/s25.jpg",
-      "published": "2026-12-28"
+      "img": "img/2026-12-30/s19.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "fashion",
       "kind": "News",
-      "h": "#FR2, the naughty-rabbit streetwear label, is being bought",
-      "why": "Cheeky niche label changing hands",
+      "h": "Keith Haring's art lands on jiu-jitsu gear",
+      "why": "Bright pop art on sporty basics",
       "sum": [
-        "Daidoh, the company that runs Brooks Brothers in Japan, plans to pay ¥7.61 billion for the group behind #FR2. It has agreements covering 98.89% of the holding company, including founder Ryo Ishikawa’s 30%, and expects to close on January 29.",
-        "Ishikawa started #FR2 in 2014 and made its rabbit logo a souvenir that changes from city to city; the Yokohama Chinatown shop has one riding a golden dragon. Daidoh estimates tourists made up about 60% of 2025 sales. It says the label will keep its creative independence while it looks for more collabs and licensing deals."
+        "The Keith Haring Pop Shop and jiu-jitsu label Albino & Preto have released a capsule that puts the artist's outlined figures on training kit and everyday clothes. There is a gi, along with rash guards, shorts and T-shirts, so it works both on and off the mat.",
+        "The range goes beyond clothing too, with rollout mats and a 4x4 rug handmade in Nepal. Everything is available now through Albino & Preto's website and app. Hypebeast's story does not list prices, so check the shop before getting attached to anything."
       ],
       "pts": [
-        "¥7.61 billion deal",
-        "Closing planned for January 29",
-        "New owner promises creative independence"
+        "Gi, rash guards, shorts and tees",
+        "Also includes a rug handmade in Nepal",
+        "Available now on Albino & Preto's site and app"
       ],
       "src": "Hypebeast",
       "site": "hypebeast.com",
-      "url": "https://hypebeast.com/2026/12/daidoh-fr2-ceno-acquisition-japan-ryo-ishikawa",
+      "url": "https://hypebeast.com/2026/12/keith-haring-pop-shop-albino-preto-collaboration-collection-release-info",
       "min": 2,
-      "img": "img/2026-12-29/s26.jpg",
+      "img": "img/2026-12-30/s20.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "fashion",
+      "kind": "News",
+      "h": "Carhartt WIP splatters its Ravon jacket with paint",
+      "why": "Tomboy workwear with some mess",
+      "sum": [
+        "Carhartt WIP has made a Japan-only version of its archive Ravon jacket for the country's New Year first sales. Flecks of paint are scattered over the whole thing, as if it had come straight from a workshop.",
+        "Underneath the mess it is a proper winter work jacket: a heavyweight cotton canvas shell, a diamond-quilted lining, a zip that opens from either end, a kangaroo pocket outside and a chest pocket inside. It goes on sale on 2 January 2027 at Carhartt WIP stores in Japan, its Japanese online shop and its app. The price is not listed."
+      ],
+      "pts": [
+        "All-over paint splatter on cotton canvas",
+        "Quilted lining and two-way zip",
+        "Japan only, from 2 January"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/carhartt-wip-2027-jp-ravon-jacket-release-info",
+      "min": 2,
+      "img": "img/2026-12-30/s21.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "New Balance skips the red for its Year of the Goat pack",
+      "why": "Easy, casual pairs with hidden fun",
+      "sum": [
+        "New Balance's Lunar New Year 2027 collection has 10 pairs, and most avoid the usual festive red. The palette leans towards earth tones, taking its cue from the goat's natural habitat, with long-pile fabrics and embroidery inspired by quilting adding texture.",
+        "The line-up includes the 574 and 880R in brown and grey suede, all-black 1890 and moccasin-like 1890A pairs, a leather MT10, and the 204L in red, grey and navy suede. The holiday shows up in small details, such as crimson stitching on the tongue tag and insoles that look like red envelopes. They go on sale on 1 January, only through atmos in Japan, for $90 to $180."
+      ],
+      "pts": [
+        "Ten pairs, mostly in earth tones",
+        "Red-envelope insoles as a quiet nod",
+        "Only at atmos in Japan from 1 January"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/new-balance-lunar-new-year-2027-collection-release-info",
+      "min": 3,
+      "img": "img/2026-12-30/s22.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "fashion",
+      "kind": "Sneaker drops",
+      "h": "Nike's Mind 001 mule goes bright blue and neon",
+      "why": "Bold colour, zero effort",
+      "sum": [
+        "Nike's Mind 001, the one-piece slip-on mule made for rest days, has a much louder colourway on the way. The sculpted upper is a saturated Racer Blue, while the raised nodes under the foot are bright Volt yellow-green, so the contrast flashes from inside the shoe.",
+        "The shape stays minimal, with cutouts and textured surfaces, and Hypebeast describes it as light and breathable. It is due in spring 2027 through Nike for $95, with no exact day announced, so this is one to bookmark rather than buy this week."
+      ],
+      "pts": [
+        "Bright blue upper with neon nodes underfoot",
+        "Slip-on mule made for rest days",
+        "Due spring 2027, $95"
+      ],
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/nike-mind-001-racer-blue-volt-ja7753-489-release-info",
+      "min": 2,
+      "img": "img/2026-12-30/s23.jpg",
       "published": "2026-12-28"
     },
     {
       "t": "fashion",
-      "kind": "Style note",
-      "h": "Matières Fécales mocks the super-rich with live pigs",
-      "why": "Dark, rebellious niche label",
+      "kind": "Sneaker drops",
+      "h": "This slim Air Jordan is a different colour on each side",
+      "why": "Quirky colour-blocking, slim shape",
       "sum": [
-        "Paris label Matières Fécales has released a holiday campaign that skips the festive cheer. Designers Hannah Rose and Steven Raj return to their autumn/winter 2026 One Percent collection, which parodied tycoons, debutantes and old-money types.",
-        "This time a wealthy family poses in a cold parlour with real pigs, standing in for greed and corruption. The pigs came from a French farm through an animal agency, and muse Dragoness Lola von Flame turned out to adore them. It caps a big year in which the label dressed Zendaya, Lady Gaga and Demi Moore. The designers say they want people to question the one percent, not admire it."
+        "The Air Jordan '72 SP is a slim sneaker with a seam running down the middle of the toe, so each side can be its own colour. The Legion Green pair is olive on one side and burgundy on the other, with navy laces over a tan tongue. Gum Yellow splits tan and navy, while the black pair relies on contrast stitching.",
+        "There is no Swoosh on either side, just a small 23 on the heel. The reported release date is 15 January 2027 at $145, but Jordan Brand has not confirmed either."
       ],
       "pts": [
-        "Real pigs stand in for greed",
-        "Based on the One Percent collection",
-        "Label dressed Zendaya and Lady Gaga"
+        "Two-tone split down a centre seam",
+        "Three versions: green, yellow and black",
+        "15 January and $145 are unconfirmed"
       ],
-      "src": "Dazed",
-      "site": "dazeddigital.com",
-      "url": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent",
-      "min": 3,
-      "img": "img/2026-12-29/s27.jpg",
-      "published": "2026-12-23"
-    },
-    {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Indigenous Peoples Bill clears a DPR hurdle after 18 years",
-      "why": "Land rights, DPR, indigenous movements",
-      "sum": [
-        "After roughly 18 years of stalling, Indonesia's Indigenous Peoples Bill was approved in a DPR plenary on 8 December, with eight factions agreeing. It is not law yet: the DPR must send the draft to the president, who has up to 60 days to assign a minister for joint deliberation.",
-        "The indigenous alliance AMAN says the wait has been costly. It counted 135 seizures of customary land in 2025, covering 3.8 million hectares, and more than 120 criminalisation cases from January to July 2026. Advocates want free recognition procedures, the return of taken land, and explicit rights for indigenous women."
-      ],
-      "pts": [
-        "Approved in plenary, but still needs deliberation with the government",
-        "AMAN: 3.8 million hectares of customary land seized in 2025",
-        "Coalition wants the DPR to send its letter quickly"
-      ],
-      "src": "Mongabay Indonesia",
-      "site": "mongabay.co.id",
-      "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-menanti-kehadiran-uu-masyarakat-adat/",
-      "min": 8,
-      "img": "img/2026-12-29/s28.jpg",
+      "src": "Hypebeast",
+      "site": "hypebeast.com",
+      "url": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
+      "min": 2,
+      "img": "img/2026-12-30/s24.jpg",
       "published": "2026-12-28"
     },
     {
-      "t": "politics",
-      "kind": "Indonesia",
-      "h": "Bali farmers squeezed by tourism as coalition seeks climate justice law",
-      "why": "Land, climate justice, tourism capital",
+      "t": "fashion",
+      "kind": "Guide",
+      "h": "Is polyester really the villain? Hypebae says it depends",
+      "why": "Useful for sporty, casual wardrobes",
       "sum": [
-        "Farmers in Bali describe shifting planting seasons, long dry spells, blocked irrigation and pesticide contamination, while rice fields keep giving way to development. Coalition Pulihkan Bali says the island lost 6,522 hectares of paddy between 2019 and 2024, and blames tourism, property and foreign investment for much of it.",
-        "The coalition wants a regional climate justice regulation that would protect residents, reduce disaster risk, and guarantee public participation and climate funding. It is also suing over the September 2025 flash flood, which killed 18 people, and calling for a halt to building in protected areas."
+        "An online row over Rhode's $148 windbreaker, which has a nylon shell and polyester lining, prompted Hypebae to ask whether synthetic fabric deserves its bad name. It accepts the environmental case: polyester does not biodegrade, and fast fashion uses far too much of it.",
+        "But some clothes need it. Windbreakers have to block air, sportswear has to dry and stretch, and Issey Miyake's Pleats Please relies on polyester to hold its folds. Cotton gets heavy with sweat, and merino costs more. The health fears are not settled by research either. The advice is to buy for a garment's purpose and wear it for a long time."
       ],
       "pts": [
-        "Bali lost about 1,087 hectares of rice fields a year",
-        "Gianyar had the largest loss, about 1,746 hectares",
-        "Coalition also wants a development moratorium in protected areas"
+        "Synthetics suit windbreakers, sportswear and pleats",
+        "Lyocell and viscose come from plants, not plastic",
+        "How long you wear it matters most"
       ],
-      "src": "Mongabay Indonesia",
-      "site": "mongabay.co.id",
-      "url": "https://mongabay.co.id/2026/12/28/petani-bali-makin-rentan-koalisi-dorong-perda-keadilan-iklim/",
+      "src": "Hypebae",
+      "site": "hypebae.com",
+      "url": "https://hypebae.com/2026/12/polyester-synthetic-fabrics-versus-natural-fibers-activewear-rhode-windbreaker-sustainability-info",
       "min": 5,
-      "img": "img/2026-12-29/s29.jpg",
+      "img": "img/2026-12-30/s25.jpg",
       "published": "2026-12-28"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "How Israel-backed militias are pushing Gaza's Yellow Line west",
-      "why": "Gaza occupation, on-the-ground reporting",
+      "kind": "Indonesia",
+      "h": "Courts gave Indonesia's land defenders some rare wins in 2026",
+      "why": "Land defenders and protesters in court",
       "sum": [
-        "At least five armed Palestinian groups operating under Israeli military protection are using raids, abductions and intimidation to drive residents out and shift the Yellow Line westward, +972 reports, drawing on residents' accounts. Israeli-controlled territory is reported to have grown from about 53% of Gaza in October 2025 to nearly 70% by mid-2026.",
-        "The largest group, the Popular Forces, is now led by Ghassan Al-Duhaini after founder Yasser Abu Shabab was shot dead in December 2025. Some leaders present themselves as civil authorities and advertise jobs. A local council head told Reuters that raids and Israeli attacks displaced about 5,000 people within weeks near Al-Maghazi camp."
+        "Mongabay's year-end review counts several court victories for communities. On 9 December the Supreme Court sided with 11 South Sumatra residents and Greenpeace, holding three plantation companies strictly liable for peat-fire damage and ordering them to restore the peat. Greenpeace calls it a first for Indonesia. In October the same court made final the acquittal of Delpedro Marhaen and three others charged over the August 2025 protests.",
+        "The losses were real too. A Jayapura court rejected five Malind residents' challenge to a 135 km road through customary forest in South Papua, and 11 Maba Sangaji residents jailed over a nickel mine protest are still seeking a judicial review."
       ],
       "pts": [
-        "Netanyahu confirmed in June 2025 that Israel armed anti-Hamas groups",
-        "One resident says militias helped move the line's concrete blocks",
-        "The author and several witnesses use pseudonyms"
+        "Padang's administrative court annulled a mining permit in Nagari Kasang in November",
+        "SETARA's 2026 index scores freedom of expression at 0.9 out of 7"
       ],
-      "src": "+972 Magazine",
-      "site": "972mag.com",
-      "url": "https://www.972mag.com/how-israel-backed-militias-are-redrawing-gaza-map/",
-      "min": 9,
-      "img": "img/2026-12-29/s30.jpg",
-      "published": "2026-12-28"
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/30/catatan-akhir-tahun-harapan-keadilan-di-tengah-krisis-lingkungan/",
+      "min": 14,
+      "img": "img/2026-12-30/s26.jpg",
+      "published": "2026-12-30"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Gaza hospitals near collapse as generators fail",
-      "why": "Gaza siege and healthcare",
+      "kind": "Indonesia",
+      "h": "Makassar residents say they were sidelined on a waste-burning plant",
+      "why": "Community against a top-down project",
       "sum": [
-        "Gaza's health ministry warned on Sunday that the remaining health services could collapse after generators broke down at three hospitals within days. The latest failure was at al-Aqsa Martyrs Hospital in Deir al-Balah, now running on an undersized backup. Nasser Medical Complex and al-Rantisi, Gaza City's children's hospital, were also hit.",
-        "The ministry blames shortages of fuel, engine oil and spare parts under Israel's siege, and says patched-up machines can no longer cope. Intensive care, premature babies and dialysis patients are most exposed. Supplies were meant to flow under the October 2025 ceasefire, but Middle East Eye reports that Israel still blocks much of the equipment."
+        "People in Mula Baru, a neighbourhood in Makassar, have spent about a year opposing a waste-to-energy incinerator planned behind a three-metre wall next to their homes. Many first thought it was a cardboard recycling factory. Some had been told their houses would be bought, then learned at a mosque meeting in July 2025 that no such plan existed.",
+        "The city signed the contract with PT Sarana Utama Synergy, a consortium that includes a Shanghai company, in September 2024. A zoning change that month named the area as the site, without residents knowing, according to Mongabay. They fear round-the-clock smoke and toxic ash. The company did not answer Mongabay's questions before publication."
       ],
       "pts": [
-        "Three hospitals lost generators in recent days",
-        "Al-Rantisi recovered only after a small oil delivery",
-        "Ministry seeks urgent international pressure for parts and fuel"
+        "The project stems from a 2016 presidential regulation covering seven cities",
+        "Residents protested at the city council in August 2025"
       ],
-      "src": "Middle East Eye",
-      "site": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails",
-      "min": 3,
-      "img": "img/2026-12-29/s31.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Jordan Valley herders lose water, then the right to plow",
-      "why": "West Bank land defence and displacement",
-      "sum": [
-        "The herding community of Ras al-Ahmar, in the northern Jordan Valley, says the Israeli army is now stopping it from plowing during the short winter sowing season, citing a military zone. Residents say the army had already destroyed their water pipeline and, in September, banned water tankers. Of 47 families, 24 have left.",
-        "In November residents won an Israeli Supreme Court ruling allowing two 15-minute windows a day to bring in water and goods, which they say barely covers the basics. Meanwhile, they say, a nearby settler plows freely. A military road under construction across the Atouf Plain is also taking large tracts of farmland."
-      ],
-      "pts": [
-        "Only 23 of 47 families remain",
-        "Without sowing, herders lose next year's animal feed",
-        "Court win eased access but did not secure farming"
-      ],
-      "src": "Mondoweiss",
-      "site": "mondoweiss.net",
-      "url": "https://mondoweiss.net/2026/12/first-the-water-now-the-land-how-israel-is-slowly-strangling-a-palestinian-herding-community-in-the-jordan-valley/",
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/29/proyek-pembangkit-listrik-sampah-di-makassar-minim-partisipasi-warga/",
       "min": 7,
-      "img": "img/2026-12-29/s32.jpg",
-      "published": "2026-12-28"
+      "img": "img/2026-12-30/s27.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "politics",
-      "kind": "Free Palestine",
-      "h": "Moroccans protest as Rabat names first ambassador to Israel",
-      "why": "Anti-normalisation movement",
+      "kind": "Indonesia",
+      "h": "Dayak Desa community seeks legal rights to its customary forest",
+      "why": "Indigenous land rights",
       "sum": [
-        "Morocco's 14 December appointment of Zineb Bentahila as its first ambassador to Israel has revived protests against normalisation, including a 22 December demonstration in Tetouan. Israel plans to open an embassy in Rabat and a consulate in Dakhla, in disputed Western Sahara, in August 2027.",
-        "The Arab Opinion Index found 89% of Moroccan respondents opposed recognising Israel, with support down to 6% from 20% in 2022–23. The government says ties offer practical channels for humanitarian aid and that it still backs a Palestinian state. Western Sahara is central: US recognition of Moroccan sovereignty there came alongside the 2020 deal."
+        "In Sintang, West Kalimantan, 33 Dayak Desa families share the Ensaid Panjang longhouse and live from the forest around it, which supplies food, medicine and dyes for their weaving. Local regulations already protect five forest areas totalling 153 hectares. The community now wants Bukit Rentap, currently state-designated protection forest, recognised as its customary forest.",
+        "Official recognition of the community itself has to come first. Oil palm plantations nearby threaten their living space, Mongabay reports. The harvest of tengkawang, a forest nut processed into butter for cosmetics, has fallen from about 1,000 tons a season to about 100, blamed on a changing climate and land turned over to oil palm."
       ],
       "pts": [
-        "Ties were restored in 2020 under the Abraham Accords",
-        "89% of Moroccans polled oppose recognising Israel",
-        "Protesters promise more boycotts and marches"
+        "The longhouse is home to 106 people",
+        "Cutting the sacred kiarak trees brings customary sanctions"
       ],
-      "src": "Al Jazeera",
-      "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
-      "min": 6,
-      "img": "img/2026-12-29/s33.jpg",
+      "src": "Mongabay Indonesia",
+      "site": "mongabay.co.id",
+      "url": "https://mongabay.co.id/2026/12/29/cerita-komunitas-dayak-desa-berdaulat-hidup-dari-jaga-hutan/",
+      "min": 5,
+      "img": "img/2026-12-30/s28.jpg",
       "published": "2026-12-29"
     },
     {
       "t": "politics",
       "kind": "Free Palestine",
-      "h": "Israel joins Unicef board while on UN child-violations blacklist",
-      "why": "Accountability at the UN",
+      "h": "Storm floods Gaza's tent camps, 230,000 families at risk",
+      "why": "Gaza under siege in winter",
       "sum": [
-        "Israel's UN ambassador Danny Danon said on Sunday that his country will use its new seat on Unicef's executive board to share expertise on children's mental health and trauma. Its military remains on the UN secretary-general's list of parties responsible for grave violations against children.",
-        "Middle East Eye puts the number of Palestinian children killed in Gaza since October 2023 at nearly 22,000. Unicef recently reported 387 child deaths since the October 2025 ceasefire, almost one a day. A June UN report attributed 9,465 grave violations against children in 2025 to Israeli forces."
+        "A new storm flooded dozens of displacement camps across Gaza on Tuesday and blew away hundreds of tents, according to the territory's Winter Emergency Committee. About 1.4 million people, 65 percent of the population, live in tents or makeshift shelters. The committee counts 22 deaths since the winter storms began, including five children who died from the cold.",
+        "It is asking for mobile homes, drainage pumps and fuel, and accuses Israel of blocking supplies. Israeli attacks continued during the storm. Gaza's Health Ministry says more than 75,000 people have been killed since the war began, 1,851 of them since the October 2025 ceasefire."
       ],
       "pts": [
-        "Danon calls the board seat a diplomatic achievement",
-        "Unicef: 387 children killed since the ceasefire",
-        "More than a million Gaza children need protection and support"
-      ],
-      "src": "Middle East Eye",
-      "site": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza",
-      "min": 2,
-      "img": "img/2026-12-29/s34.jpg",
-      "published": "2026-12-28"
-    },
-    {
-      "t": "politics",
-      "kind": "World",
-      "h": "US bombs Cuba; legal experts call it unlawful",
-      "why": "US imperialism, anti-war politics",
-      "sum": [
-        "US F-35s bombed Cuban sites on Monday that Washington says stored drones and missiles. Donald Trump called the strikes precise and warned more could follow if talks with Havana disappoint. Marco Rubio described a direct security threat, though Trump acknowledged finding no Cuban statement of intent to attack.",
-        "Legal experts told Al Jazeera there was no imminent threat to justify self-defence under the UN Charter, nor approval from Congress. UN chief Antonio Guterres also called it a breach of international law, and France, Norway and Mexico criticised it. Democrats, who take control of Congress on 3 January, promise a war powers resolution, which Trump could veto."
-      ],
-      "pts": [
-        "Experts see no imminent threat from Cuba",
-        "Schumer denies leaders were told beforehand",
-        "Some Democrats also want Pentagon funds withheld"
+        "More than 50,000 people live in homes at risk of collapse, the committee says",
+        "Sewage in the floodwater raises the risk of disease"
       ],
       "src": "Al Jazeera",
       "site": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
-      "min": 6,
-      "img": "img/2026-12-29/s35.jpg",
-      "published": "2026-12-28"
+      "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+      "min": 4,
+      "img": "img/2026-12-30/s29.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "politics",
-      "kind": "Investigation",
-      "h": "Declassified file: Blair's office drafted media line on Islam",
-      "why": "Islamophobia, media and state power",
+      "kind": "Free Palestine",
+      "h": "Settlers return to West Bank outposts hours after they are cleared",
+      "why": "Promises against facts on the ground",
       "sum": [
-        "A newly declassified Downing Street file from July 2006 appears to show Tony Blair's government drafting guidance on how the media should cover \"Islamic terrorism\". It claims extremists had infiltrated the religion, faults journalists for not exposing them, and ties the issue to European sympathy for Palestinians during Israel's war on Lebanon.",
-        "A note signed \"Margaret\", possibly then foreign secretary Margaret Beckett, accompanies it. Blair appears to have written that it should go to Rupert Murdoch. Middle East Eye could not establish whether it was sent, and found that several examples in it seem factually wrong. Blair's institute and Murdoch's News UK declined to comment."
+        "Israel's new government promised to dismantle about 30 illegal settler outposts in the West Bank. Israeli forces cleared at least three between 22 and 24 December, but settlers were back at two of them the same day. The Palestinian Authority's Colonization and Wall Resistance Commission says settlers have returned to 13 of the 18 outposts evacuated in 2026.",
+        "The EU meanwhile agreed on 23 December to a roadmap to reset relations with Israel, which includes a pledge to prosecute settler violence. Al Jazeera's weekly review finds the changes largely cosmetic so far. In Gaza, the Health Ministry reported 41 Palestinians killed in the week to 28 December, above the average since the ceasefire."
       ],
       "pts": [
-        "Released last week by the UK National Archives",
-        "No proof that Murdoch received the document",
-        "Beckett's office did not respond"
+        "Three settlers held near Salfit were freed with 45-day area bans",
+        "An Israeli commander told the High Court the army is failing on settler violence"
+      ],
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+      "min": 5,
+      "img": "img/2026-12-30/s30.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israeli teenagers choose prison over the army",
+      "why": "Antizionist refusal from inside Israel",
+      "sum": [
+        "+972 profiles two 18-year-olds refusing to enlist. Bar Tzvirin declared refusal on 21 December at a recruitment centre near Tel Aviv, backed by dozens of activists from the refuser network Mesarvot and the Communist youth movement Banki. Lihi, who withheld a surname, was sentenced last week to 20 days in military prison for refusing in protest at the occupation and the genocide in Gaza.",
+        "Tzvirin faced threats and violence at school after burning draft notices in 2025, and eventually dropped out. Both say the change of government has not changed their minds. Tzvirin sees the core problem as Zionism and its institutions, not who is prime minister."
+      ],
+      "pts": [
+        "The army says it intends to exempt Tzvirin, who never asked for that",
+        "Earlier refuser Itamar Greenberg served nearly 200 days"
+      ],
+      "src": "+972 Magazine",
+      "site": "972mag.com",
+      "url": "https://www.972mag.com/israeli-teenagers-military-refusal/",
+      "min": 9,
+      "img": "img/2026-12-30/s31.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Sanctions may be slowing a key Israeli settlement",
+      "why": "Evidence that sanctions can bite",
+      "sum": [
+        "Britain's first sanctions package, issued in November, targeted eight Israeli companies that plan and build settlements. Campaigners told The Intercept it may have helped stall E-1, a project east of Jerusalem that would cut the West Bank in two. Bidding on more than 2,000 homes there has been pushed back to April, according to the group Ir Amim.",
+        "The pressure could now ease, because the EU says it may shelve some sanctions as Israel's new government repairs ties. In the US Congress, two bills compete: one would sanction companies that build settlements, while a milder one backed by Democratic leaders targets only violent settlers."
+      ],
+      "pts": [
+        "The tougher Stop Settlements Act has 86 House co-sponsors, the milder bill 175",
+        "Other settlement projects around Jerusalem are still moving ahead"
+      ],
+      "src": "The Intercept",
+      "site": "theintercept.com",
+      "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
+      "min": 9,
+      "img": "img/2026-12-30/s32.jpg",
+      "published": "2026-12-29"
+    },
+    {
+      "t": "politics",
+      "kind": "Free Palestine",
+      "h": "Israel plans a robot army built on its war in Gaza",
+      "why": "Gaza as a weapons testing ground",
+      "sum": [
+        "Israel's military announced a new branch for autonomous warfare on Monday, saying it wants to keep its soldiers out of combat. It plans to acquire one million drones, 10,000 ground robots and 1,000 autonomous naval vessels by the end of 2028. Military chief Eyal Zamir pointed to the destruction of Gaza City as an example of what automation offers.",
+        "Middle East Eye links the move to a manpower crisis: the army says it is 12,000 soldiers short. It also notes that a UN commission of inquiry reported in June that Israeli forces had deliberately targeted Palestinian children with drones."
+      ],
+      "pts": [
+        "The branch will rank alongside the army, navy and air force",
+        "Its head, Dan Goldfus, led the division that attacked Khan Younis"
       ],
       "src": "Middle East Eye",
       "site": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/blairs-uk-government-crafted-guidance-media-islamic-terrorism-documents-suggest",
-      "min": 6,
-      "img": "img/2026-12-29/s36.jpg",
-      "published": "2026-12-28"
+      "url": "https://www.middleeasteye.net/news/israel-draws-lessons-gaza-genocide-build-army-branch-autonomous-robots",
+      "min": 3,
+      "img": "img/2026-12-30/s33.jpg",
+      "published": "2026-12-29"
     },
     {
       "t": "politics",
       "kind": "World",
-      "h": "US judge blocks detention of immigrants at Guantánamo",
-      "why": "Civil liberties, migrant rights",
+      "h": "German town takes prayer space from Muslims after far-right motion",
+      "why": "Islamophobia, and neighbours pushing back",
       "sum": [
-        "A US federal judge has struck down the Trump administration's policy of holding immigrants with deportation orders at Guantánamo Bay. In an 80-page opinion, Judge Sparkle Sooknanan found that immigration law gives no authority to detain people outside the United States, and that officials never properly explained the policy or weighed alternatives.",
-        "The ACLU says more than 800 people have been sent there since February 2025, far from families and lawyers. The Center for Constitutional Rights, which has long challenged the detention of Muslim men at the base, expects the ruling to survive an appeal. Homeland Security's top lawyer attacked the judge's reasoning online."
+        "About 40 Muslims in Velten, near Berlin, are set to lose the community centre room they use for Friday prayers and children's lessons. The town declined to renew their lease after the council passed a resolution, requested by the far-right AfD, restricting regular worship in public spaces. The mayor argued it was discriminatory, but the district authority rejected that objection in October.",
+        "The community's spokesman, a senior hospital doctor, calls it religious discrimination. Local Christian leaders have also objected, and the Protestant parish has offered its own hall, though it may be too small. The group has applied again and expects an answer in January."
       ],
       "pts": [
-        "Policy vacated on two separate legal grounds",
-        "Over 800 immigrants sent there, says the ACLU",
-        "Lawyers expect the government to try other methods"
+        "Its applications for premises of its own have so far been rejected",
+        "The AfD recently took power in the state of Saxony-Anhalt"
       ],
-      "src": "Democracy Now!",
-      "site": "democracynow.org",
-      "url": "https://www.democracynow.org/2026/12/28/immigrants_detained_at_guantanamo_bay",
-      "min": 10,
-      "img": "img/2026-12-29/s37.jpg",
+      "src": "Al Jazeera",
+      "site": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
+      "min": 3,
+      "img": "img/2026-12-30/s34.jpg",
+      "published": "2026-12-30"
+    },
+    {
+      "t": "politics",
+      "kind": "World",
+      "h": "Why much of the Global South is standing with Cuba",
+      "why": "Anti-imperialist history behind today's news",
+      "sum": [
+        "South Africa was among the first countries to condemn Monday's US air strikes on Cuba, calling them aggression that disregards the UN Charter. Ghana, Mexico, Iran, China and Brazil followed, and the African Union Commission called for de-escalation. Washington says it hit military sites holding offensive weapons. Cuba denies that, and Middle East Eye says the US has offered little proof.",
+        "The article traces the solidarity to Cuba's record. Havana denounced apartheid in 1961, gave South African activists passports, and sent tens of thousands of fighters to Angola, where they faced apartheid South Africa's forces. Nelson Mandela travelled there in 1991 to thank Cubans in person."
+      ],
+      "pts": [
+        "The governments of Argentina and Colombia welcomed the strikes",
+        "India urged restraint and arrested students protesting against the bombing"
+      ],
+      "src": "Middle East Eye",
+      "site": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/apartheid-american-aggression-why-south-africa-stands-cuba",
+      "min": 7,
+      "img": "img/2026-12-30/s35.jpg",
       "published": "2026-12-28"
     }
   ]
